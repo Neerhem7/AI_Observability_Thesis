@@ -1,0 +1,9 @@
+{
+  "superseded": true,
+  "schema": "hybrid-human-review-v1",
+  "superseded_by": [
+    "human_annotation_record_schema.json",
+    "adjudication_record_schema.json"
+  ],
+  "reason": "Milestone 7M protocol v2 (2026-12-16): humans annotate blind; AI proposals are revealed only after the human record is locked, so the 'review an AI proposal' format is no longer used. No record was ever written in this format."
+}

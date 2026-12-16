@@ -1,0 +1,80 @@
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / tooling caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ---------------------------------------------------------------
+# Secrets / environment files (never commit real keys)
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------
+# Datasets (raw, processed and experimental data are not versioned)
+# The directory skeleton is kept via .gitkeep files.
+# ---------------------------------------------------------------
+data/raw/**
+data/processed/**
+data/experimental/**
+!data/raw/*/
+!data/processed/*/
+!data/**/.gitkeep
+
+# Hugging Face local caches (if redirected into the project)
+.cache/
+hf_cache/
+
+# ---------------------------------------------------------------
+# Generated results and logs
+# ---------------------------------------------------------------
+results/metrics/*
+results/figures/*
+results/tables/*
+results/experiments/*
+results/evaluations/*
+results/evaluation/*
+results/detection/*
+results/faults/*
+results/observability/*
+!results/**/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# ---------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local download folder (Overleaf zips)
+Claude outputs/

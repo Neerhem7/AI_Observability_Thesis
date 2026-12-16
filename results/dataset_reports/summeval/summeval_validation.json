@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "n_checks": 14,
+  "n_failed": 0,
+  "checks": [
+    {
+      "check": "record_counts_match_documentation",
+      "status": "pass",
+      "detail": {
+        "expected": {
+          "summary_records": 1600,
+          "documents": 100,
+          "systems": 16
+        },
+        "observed": {
+          "summary_records": 1600,
+          "documents": 100,
+          "systems": 16
+        }
+      }
+    },
+    {
+      "check": "all_raw_lines_accounted_for",
+      "status": "pass",
+      "detail": {
+        "raw_lines": 1600,
+        "records": 1600,
+        "excluded": 0
+      }
+    },
+    {
+      "check": "required_fields_present",
+      "status": "pass",
+      "detail": "id, model_id, decoded, filepath on every converted record"
+    },
+    {
+      "check": "no_missing_ratings",
+      "status": "pass",
+      "detail": {
+        "missing_individual_ratings": 0,
+        "note": "missing ratings would be kept as null, never imputed"
+      }
+    },
+    {
+      "check": "ratings_within_documented_scale",
+      "status": "pass",
+      "detail": {
+        "scale": [
+          1,
+          5
+        ],
+        "out_of_range": 0
+      }
+    },
+    {
+      "check": "every_annotation_has_all_dimensions",
+      "status": "pass",
+      "detail": [
+        "coherence",
+        "consistency",
+        "fluency",
+        "relevance"
+      ]
+    },
+    {
+      "check": "expert_annotators_per_summary_consistent",
+      "status": "pass",
+      "detail": {
+        "expected": 3,
+        "observed": {
+          "3": 1600
+        }
+      }
+    },
+    {
+      "check": "crowd_annotators_per_summary_consistent",
+      "status": "pass",
+      "detail": {
+        "expected": 5,
+        "observed": {
+          "5": 1600
+        }
+      }
+    },
+    {
+      "check": "no_duplicate_record_keys",
+      "status": "pass",
+      "detail": {
+        "duplicates": 0
+      }
+    },
+    {
+      "check": "every_record_has_a_document",
+      "status": "pass",
+      "detail": {
+        "documents": 100
+      }
+    },
+    {
+      "check": "every_document_has_text",
+      "status": "pass",
+      "detail": {
+        "documents_without_text": 0
+      }
+    },
+    {
+      "check": "documents_have_equal_system_coverage",
+      "status": "pass",
+      "detail": {
+        "summaries_per_document": {
+          "16": 100
+        }
+      }
+    },
+    {
+      "check": "preprocessing_reproducible",
+      "status": "pass",
+      "detail": {
+        "fingerprint": "d5205cabc8303f4cb1644589c3a54020357fffbc8bf2b7688441b20deda27111"
+      }
+    },
+    {
+      "check": "source_data_integrity",
+      "status": "pass",
+      "detail": {
+        "files_checked": 101,
+        "missing": [],
+        "hash_mismatch": [],
+        "annotations_md5_matches_published": true,
+        "story_files_in_manifest": 100,
+        "story_files_referenced": 100,
+        "ok": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "description": "official-train identical-context groups available per task x corpus (the pilot samples from these only; official test sources are never sampled)",
+  "groups": {
+    "Data2txt|Yelp": 883,
+    "QA|MARCO": 839,
+    "Summary|CNN/DM": 527,
+    "Summary|Recent News": 265
+  },
+  "official_test_sources_excluded": 450
+}

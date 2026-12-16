@@ -1,0 +1,107 @@
+% =====================================================================
+%  M599 Master's Dissertation (25 ECTS)
+%  AI Observability for Reliable LLM Applications
+%  Build:  latexmk -pdf main.tex      (or: pdflatex, bibtex, pdflatex x2)
+%  Word count (main chapters only):  python3 scripts/word_count.py
+%  NOTE: No official GISMA LaTeX template was found in the repository.
+%        Layout follows common academic conventions (A4, 12pt, 1.5 spacing);
+%        confirm against the official M599 guidance before submission.
+% =====================================================================
+\documentclass[12pt,a4paper,oneside]{report}
+
+% ---------- Encoding and fonts ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[british]{babel}
+\usepackage{csquotes}
+
+% ---------- Page layout ----------
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=3cm,right=2.5cm,headheight=15pt]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\parskip}{0.4em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% ---------- Tables, figures, lists ----------
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
+\usepackage{enumitem}
+\setlist{itemsep=0.2em,topsep=0.4em}
+\usepackage{siunitx}
+\sisetup{group-separator={,},group-minimum-digits=4}
+\usepackage{xcolor}
+\usepackage{amsmath}
+
+% ---------- Citations (natbib author-year; Harvard-like) ----------
+\usepackage[round,authoryear]{natbib}
+\setcitestyle{aysep={,}}
+
+% ---------- Hyperlinks and cross-references (load last) ----------
+\usepackage[hidelinks]{hyperref}
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+\usepackage{url}
+
+% ---------- Project macros ----------
+\newcommand{\RQ}[1]{\textbf{RQ#1}}
+\newcommand{\model}{\texttt{gpt-6.2-sol}}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+% ---------- Title page (GISMA layout: StylesAndSettings/uqtitle.sty) ----------
+\usepackage{StylesAndSettings/uqtitle}
+\title{AI Observability for Reliable LLM Applications}
+\author{Mehreen Sajid}
+\date{18th December 2026}
+\currentdegrees{Master in AI, Data Science and Digital Business}
+\school{GISMA University of Applied Sciences}
+\studentnumber{GH1046315}
+\modulecode{M599 Master's Thesis}
+\moduletitle{M599 Master's Thesis (WS0926)}
+\supervisor{Muhammad Tanveer}
+
+\begin{document}
+
+% =================== Front matter ===================
+\pagenumbering{roman}
+\maketitle
+\input{frontmatter/abstract}
+
+\tableofcontents
+\listoffigures
+\listoftables
+\input{frontmatter/abbreviations}
+
+% =================== Main chapters (word-counted) ===================
+\cleardoublepage
+\pagenumbering{arabic}
+\input{chapters/01_introduction}
+\input{chapters/02_literature_review}
+\input{chapters/03_methodology}
+\input{chapters/04_results_discussion}
+\input{chapters/05_conclusion}
+
+% =================== Back matter ===================
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{References}
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\input{appendices/appendix_a}
+\input{appendices/appendix_b}
+
+\end{document}

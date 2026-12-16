@@ -1,0 +1,18 @@
+# Local annotation app (Milestone 7N): loopback only, no usage statistics, no public sharing.
+[server]
+address = "127.0.0.1"
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = false
+
+[global]
+developmentMode = false

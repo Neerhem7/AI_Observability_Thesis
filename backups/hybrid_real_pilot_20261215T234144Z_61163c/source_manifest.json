@@ -1,0 +1,2735 @@
+{
+  "execution_order": {
+    "description": "Within each task, items are sorted by sha256('<seed>|pilot-execution-order-v1|<task>|<source_id>|<slot>') (ties impossible in practice; broken by source_id, slot); the tasks are then interleaved round-robin in sorted task-name order (Data2txt, QA, Summary), so any prefix of the order differs by at most one item per task. Inputs are the seed and item identifiers only: no labels, annotations, responses or historical outcomes. The order changes only WHEN an item is sent, never WHICH items are sent or their partitions.",
+    "keys": [
+      [
+        "Data2txt",
+        "14215",
+        0
+      ],
+      [
+        "QA",
+        "14469",
+        0
+      ],
+      [
+        "Summary",
+        "11950",
+        0
+      ],
+      [
+        "Data2txt",
+        "15002",
+        0
+      ],
+      [
+        "QA",
+        "14449",
+        0
+      ],
+      [
+        "Summary",
+        "11998",
+        0
+      ],
+      [
+        "Data2txt",
+        "13660",
+        0
+      ],
+      [
+        "QA",
+        "14295",
+        0
+      ],
+      [
+        "Summary",
+        "15650",
+        0
+      ],
+      [
+        "Data2txt",
+        "14189",
+        0
+      ],
+      [
+        "QA",
+        "12202",
+        0
+      ],
+      [
+        "Summary",
+        "11399",
+        0
+      ],
+      [
+        "Data2txt",
+        "14635",
+        0
+      ],
+      [
+        "QA",
+        "15249",
+        0
+      ],
+      [
+        "Summary",
+        "11895",
+        0
+      ],
+      [
+        "Data2txt",
+        "14554",
+        0
+      ],
+      [
+        "QA",
+        "12343",
+        0
+      ],
+      [
+        "Summary",
+        "15672",
+        0
+      ],
+      [
+        "Data2txt",
+        "15080",
+        0
+      ],
+      [
+        "QA",
+        "15393",
+        0
+      ],
+      [
+        "Summary",
+        "13484",
+        0
+      ],
+      [
+        "Data2txt",
+        "14768",
+        0
+      ],
+      [
+        "QA",
+        "14306",
+        0
+      ],
+      [
+        "Summary",
+        "11798",
+        0
+      ],
+      [
+        "Data2txt",
+        "13728",
+        0
+      ],
+      [
+        "QA",
+        "14456",
+        0
+      ],
+      [
+        "Summary",
+        "13494",
+        0
+      ],
+      [
+        "Data2txt",
+        "14290",
+        0
+      ],
+      [
+        "QA",
+        "15252",
+        0
+      ],
+      [
+        "Summary",
+        "13550",
+        0
+      ],
+      [
+        "Data2txt",
+        "14013",
+        0
+      ],
+      [
+        "QA",
+        "15376",
+        0
+      ],
+      [
+        "Summary",
+        "12005",
+        0
+      ],
+      [
+        "Data2txt",
+        "14525",
+        0
+      ],
+      [
+        "QA",
+        "15094",
+        0
+      ],
+      [
+        "Summary",
+        "12093",
+        0
+      ],
+      [
+        "Data2txt",
+        "14044",
+        0
+      ],
+      [
+        "QA",
+        "15297",
+        0
+      ],
+      [
+        "Summary",
+        "15646",
+        0
+      ],
+      [
+        "Data2txt",
+        "15070",
+        0
+      ],
+      [
+        "QA",
+        "14453",
+        0
+      ],
+      [
+        "Summary",
+        "11381",
+        0
+      ],
+      [
+        "Data2txt",
+        "14227",
+        0
+      ],
+      [
+        "QA",
+        "12438",
+        0
+      ],
+      [
+        "Summary",
+        "13537",
+        0
+      ],
+      [
+        "Data2txt",
+        "13752",
+        0
+      ],
+      [
+        "QA",
+        "14356",
+        0
+      ],
+      [
+        "Summary",
+        "13805",
+        0
+      ],
+      [
+        "Data2txt",
+        "13659",
+        0
+      ],
+      [
+        "QA",
+        "14419",
+        0
+      ],
+      [
+        "Summary",
+        "13514",
+        0
+      ],
+      [
+        "Data2txt",
+        "14583",
+        0
+      ],
+      [
+        "QA",
+        "12418",
+        0
+      ],
+      [
+        "Summary",
+        "15745",
+        0
+      ],
+      [
+        "Data2txt",
+        "14763",
+        0
+      ],
+      [
+        "QA",
+        "15264",
+        0
+      ],
+      [
+        "Summary",
+        "12018",
+        0
+      ],
+      [
+        "Data2txt",
+        "14678",
+        0
+      ],
+      [
+        "QA",
+        "14482",
+        0
+      ],
+      [
+        "Summary",
+        "11935",
+        0
+      ],
+      [
+        "Data2txt",
+        "14758",
+        0
+      ],
+      [
+        "QA",
+        "12303",
+        0
+      ],
+      [
+        "Summary",
+        "15738",
+        0
+      ],
+      [
+        "Data2txt",
+        "14225",
+        0
+      ],
+      [
+        "QA",
+        "12328",
+        0
+      ],
+      [
+        "Summary",
+        "11816",
+        0
+      ],
+      [
+        "Data2txt",
+        "14164",
+        0
+      ],
+      [
+        "QA",
+        "14415",
+        0
+      ],
+      [
+        "Summary",
+        "15626",
+        0
+      ],
+      [
+        "Data2txt",
+        "15043",
+        0
+      ],
+      [
+        "QA",
+        "15398",
+        0
+      ],
+      [
+        "Summary",
+        "13810",
+        0
+      ],
+      [
+        "Data2txt",
+        "14545",
+        0
+      ],
+      [
+        "QA",
+        "12285",
+        0
+      ],
+      [
+        "Summary",
+        "15609",
+        0
+      ],
+      [
+        "Data2txt",
+        "14838",
+        0
+      ],
+      [
+        "QA",
+        "15271",
+        0
+      ],
+      [
+        "Summary",
+        "15671",
+        0
+      ],
+      [
+        "Data2txt",
+        "14584",
+        0
+      ],
+      [
+        "QA",
+        "12355",
+        0
+      ],
+      [
+        "Summary",
+        "13957",
+        0
+      ],
+      [
+        "Data2txt",
+        "14608",
+        0
+      ],
+      [
+        "QA",
+        "15191",
+        0
+      ],
+      [
+        "Summary",
+        "12081",
+        0
+      ],
+      [
+        "Data2txt",
+        "13750",
+        0
+      ],
+      [
+        "QA",
+        "12200",
+        0
+      ],
+      [
+        "Summary",
+        "15776",
+        0
+      ],
+      [
+        "Data2txt",
+        "15072",
+        0
+      ],
+      [
+        "QA",
+        "12379",
+        0
+      ],
+      [
+        "Summary",
+        "13983",
+        0
+      ],
+      [
+        "Data2txt",
+        "14643",
+        0
+      ],
+      [
+        "QA",
+        "15156",
+        0
+      ],
+      [
+        "Summary",
+        "12075",
+        0
+      ],
+      [
+        "Data2txt",
+        "14688",
+        0
+      ],
+      [
+        "QA",
+        "12395",
+        0
+      ],
+      [
+        "Summary",
+        "15764",
+        0
+      ],
+      [
+        "Data2txt",
+        "13721",
+        0
+      ],
+      [
+        "QA",
+        "12385",
+        0
+      ],
+      [
+        "Summary",
+        "13497",
+        0
+      ],
+      [
+        "Data2txt",
+        "15083",
+        0
+      ],
+      [
+        "QA",
+        "14467",
+        0
+      ],
+      [
+        "Summary",
+        "13965",
+        0
+      ],
+      [
+        "Data2txt",
+        "14160",
+        0
+      ],
+      [
+        "QA",
+        "12194",
+        0
+      ],
+      [
+        "Summary",
+        "13835",
+        0
+      ],
+      [
+        "Data2txt",
+        "13627",
+        0
+      ],
+      [
+        "QA",
+        "15416",
+        0
+      ],
+      [
+        "Summary",
+        "15653",
+        0
+      ],
+      [
+        "Data2txt",
+        "14536",
+        0
+      ],
+      [
+        "QA",
+        "15444",
+        0
+      ],
+      [
+        "Summary",
+        "11882",
+        0
+      ],
+      [
+        "Data2txt",
+        "14148",
+        0
+      ],
+      [
+        "QA",
+        "12225",
+        0
+      ],
+      [
+        "Summary",
+        "13942",
+        0
+      ],
+      [
+        "Data2txt",
+        "14938",
+        0
+      ],
+      [
+        "QA",
+        "12460",
+        0
+      ],
+      [
+        "Summary",
+        "11427",
+        0
+      ],
+      [
+        "Data2txt",
+        "15077",
+        0
+      ],
+      [
+        "QA",
+        "12253",
+        0
+      ],
+      [
+        "Summary",
+        "13868",
+        0
+      ],
+      [
+        "Data2txt",
+        "14718",
+        0
+      ],
+      [
+        "QA",
+        "14364",
+        0
+      ],
+      [
+        "Summary",
+        "13595",
+        0
+      ],
+      [
+        "Data2txt",
+        "13727",
+        0
+      ],
+      [
+        "QA",
+        "15166",
+        0
+      ],
+      [
+        "Summary",
+        "13928",
+        0
+      ],
+      [
+        "Data2txt",
+        "14613",
+        0
+      ],
+      [
+        "QA",
+        "12294",
+        0
+      ],
+      [
+        "Summary",
+        "15803",
+        0
+      ],
+      [
+        "Data2txt",
+        "14259",
+        0
+      ],
+      [
+        "QA",
+        "14463",
+        0
+      ],
+      [
+        "Summary",
+        "12072",
+        0
+      ],
+      [
+        "Data2txt",
+        "14255",
+        0
+      ],
+      [
+        "QA",
+        "15477",
+        0
+      ],
+      [
+        "Summary",
+        "11382",
+        0
+      ],
+      [
+        "Data2txt",
+        "14579",
+        0
+      ],
+      [
+        "QA",
+        "12317",
+        0
+      ],
+      [
+        "Summary",
+        "13904",
+        0
+      ],
+      [
+        "Data2txt",
+        "14222",
+        0
+      ],
+      [
+        "QA",
+        "12242",
+        0
+      ],
+      [
+        "Summary",
+        "12044",
+        0
+      ],
+      [
+        "Data2txt",
+        "14628",
+        0
+      ],
+      [
+        "QA",
+        "14438",
+        0
+      ],
+      [
+        "Summary",
+        "15826",
+        0
+      ],
+      [
+        "Data2txt",
+        "13610",
+        0
+      ],
+      [
+        "QA",
+        "15499",
+        0
+      ],
+      [
+        "Summary",
+        "15712",
+        0
+      ],
+      [
+        "Data2txt",
+        "14001",
+        0
+      ],
+      [
+        "QA",
+        "15161",
+        0
+      ],
+      [
+        "Summary",
+        "13984",
+        0
+      ],
+      [
+        "Data2txt",
+        "13770",
+        0
+      ],
+      [
+        "QA",
+        "14330",
+        0
+      ],
+      [
+        "Summary",
+        "15698",
+        0
+      ],
+      [
+        "Data2txt",
+        "13735",
+        0
+      ],
+      [
+        "QA",
+        "15482",
+        0
+      ],
+      [
+        "Summary",
+        "12061",
+        0
+      ],
+      [
+        "Data2txt",
+        "14067",
+        0
+      ],
+      [
+        "QA",
+        "15284",
+        0
+      ],
+      [
+        "Summary",
+        "11385",
+        0
+      ],
+      [
+        "Data2txt",
+        "14180",
+        0
+      ],
+      [
+        "QA",
+        "15363",
+        0
+      ],
+      [
+        "Summary",
+        "15775",
+        0
+      ],
+      [
+        "Data2txt",
+        "14606",
+        0
+      ],
+      [
+        "QA",
+        "15289",
+        0
+      ],
+      [
+        "Summary",
+        "15718",
+        0
+      ],
+      [
+        "Data2txt",
+        "14707",
+        0
+      ],
+      [
+        "QA",
+        "12296",
+        0
+      ],
+      [
+        "Summary",
+        "11944",
+        0
+      ],
+      [
+        "Data2txt",
+        "14973",
+        0
+      ],
+      [
+        "QA",
+        "14335",
+        0
+      ],
+      [
+        "Summary",
+        "13845",
+        0
+      ],
+      [
+        "Data2txt",
+        "14841",
+        0
+      ],
+      [
+        "QA",
+        "12439",
+        0
+      ],
+      [
+        "Summary",
+        "11819",
+        0
+      ],
+      [
+        "Data2txt",
+        "14947",
+        0
+      ],
+      [
+        "QA",
+        "15242",
+        0
+      ],
+      [
+        "Summary",
+        "13802",
+        0
+      ],
+      [
+        "Data2txt",
+        "13635",
+        0
+      ],
+      [
+        "QA",
+        "15293",
+        0
+      ],
+      [
+        "Summary",
+        "11909",
+        0
+      ]
+    ],
+    "keys_sha256": "f86a5f923b4aa1f25b1a8aebc942a2808a5e674ac72bdbd49ea8a8f7c07462a4",
+    "n_items": 180,
+    "rule": "pilot-execution-order-v1",
+    "seed": 42
+  },
+  "items": [
+    {
+      "context_group": "b500a20b6e278c0d",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "dac68fd4c6230912795bf823870d404e572560134350d1c21a68583391f95c83",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13610",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "07f99bedb19b003a",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "e8f2a4c040ab849f14484ed2ba422916ef06f920531f87c51fc0dd0590150c61",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13660",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "82fec228564c3848",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "fb8e6256dc8f293c54656ade1446675a5f42126bac3ef8be53c199ef41d7668d",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13728",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "5d94c528fc9901c6",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "1d1b088891d970e37c2c8b77f7baf0ec016b1ecb946a3f0a6c69118ea2ed541a",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13735",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "5fb7acae6b2bdcf4",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "d964d84844fec80dbf3c03cb363cd35dcec2ca0281b1dc4efdf902b6c7bbed08",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14678",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "2457d2f9622ff73b",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "123b6d68d106eafa2fe3eadfb35b501dfd39c6a304dc4e1f4275e5c92d585bc7",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14688",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "fdd02e0579202941",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "4155a099a71338bfc1c77d294a17f8b3eb01d87ee65c37e74969f5f0d84ee30d",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14758",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "32c5fa57bd740385",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "8e807b55c363405f230a6b1e328141b9b8af860c9e74f593586ace00d86cb012",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14838",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "887cacbbe4759966",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "9d5d7384c2c42af62dc29398e969f6eed4341038237caa1f919cce2b5e728b58",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14973",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "14ec08ab32e1ea80",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "2f700671dcc1171405afd335a9576333891091c2340c02b7ed8a467ad489a0af",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "15070",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "6b54b8cb44a7ad58",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "991298d76ba646814b1ecc1e46f1e1992e25916d96f69f2e6d7612754e44a1b8",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "15072",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "90f488e602d82ebb",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "17b10c59a455bb55f0dea81bf4ca043b36094db20dbc7face56c402375f79e11",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "15080",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "1cc7cdae5630a15c",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a17015926f12da10a280b5c54f8fe280317f3f09a019e05f626262b40370abbc",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13627",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "e2e1c672874c9044",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "edf62e9b307a26ff6439dec4e1a73b4dad55a858de929f7286f114c488b1ea6f",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13659",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "fc6b6d734c1c4d15",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "37754967dd2962c114105698d6f2ce23f1a1cf15294716fa04e5eb5d8670e8eb",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13721",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "a259a7350dda601a",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "88120938a0c0d55a184d4acc6181048eefde5197bbb84a99c5ce6c2e740f675b",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13752",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "9068a845592be8b0",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "2bc189c6b3d63950dee0b20f544844b31c779767d9137d8fbf32d9c437244fb1",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13770",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "2b728ba12b128cd5",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "360c86110ee4b89ad4d10a6b25b4910356eedf0a89ae89af3901a9c918e097ed",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14001",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "7196ca173855c47a",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "f8923e9f14331b9fc5bac2bd5e20565beefcdadea7de7f4555b4b97aa52a14dd",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14044",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "18c5ee348b7d6d74",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "91795f965cfb7248426589c3fad9b6730318c86bd87251a0c38c1d2692aada90",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14067",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "7e60face58175241",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "67e963246d56343e494b57c4d9cd25f663bb2e64d8536b6bb9e312f42e1b62cf",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14148",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "754129bd6861fe7e",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "97b0e31f6f02fd6ff76d3cf9f055e74f56c3197d02254471792c326f24c85d3e",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14160",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "f40b47a144d4baad",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "6c154e899b2ed9336a8df82b1b93d0e4c9882c1f9636a20844cc5f93b6ba6f92",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14180",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "860cf5883319fab0",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "64a5db4b96db280f2047f8ba895e1ee8173e8a1a411150fc83e8192fa62ff0be",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14189",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "2b4e35e2ab5c3b62",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "82dc12dd2c0217dd92db568ee8bd88bd0b090341ef70eb8071a08586d9094011",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14215",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "7cd1c1467397692a",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "f715765c4ab766d4b15014eaa96910da565e7c51d5d8769e4db50065f8a13ca2",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14225",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "c976e8265e6c1c94",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "1144a9e3a2977b3a2d5b57d99a55134cd71a869c21a5f0e0518750f3283c997c",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14227",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "1109841a30a87121",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "1e35d1aa926f4ff944622f37b27d9452fb8ef6cee55dff8be8e28ece5bbb480b",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14255",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "2a1722527e4b0990",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "43151a08217f1c3dfd1ec38b35c94490486954dd30c67adeb2ad08751fa558dd",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14259",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "3c6d36f035444569",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "aad048bd7cc943bb62a6a2cea3c4b091311efca7eb4def715cb4c2fc17acb7d0",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14290",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "8675a5d5e3c7966b",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "4e2691bfa9e7fda8e17e69a27ba976d17c464f6ae1f2b3cddb024659fc56f502",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14525",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "bb68c055d529007a",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "058019240a190353f765e222af41d83e4f7b57f1e6fddc78df1658c6b4d1badb",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14536",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "5e3b9c11f34b9436",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "5b5fd2ec017f580c1880d931c57b0089d5e3f0b1263eb2aa56464281c399b847",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14545",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "fcc0a4e1a5df88d0",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a562744119f76c41749cadb33d200307848a735bf34fb996ce3498ef61940ea9",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14554",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "1042a25855de62be",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "0adb4ee37e435e117a4573ae8335f4de98ae6b3152e0508f3a0759819bd06bca",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14584",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "3967e22c07283d05",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "913807b16901a97c4e790a754e21fa0fb71952aecf3a0b889d20d3658ba6577d",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14608",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "19156c6dafb93999",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "5862061caf7e44f0973fb105009e4bad5eb17820b4c4d73d82030e5ce3896391",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14613",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "4f1a4dc1eb99d4af",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "557beab984b0b568c8b8affdc1cb766a04588ce7a9a5d78217f79c90de0501a6",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14635",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "773fcf60d2854a61",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "70c7c07b3636edce7cff26b287db16bf7fb811fa54e5380a736ee97d18f80d31",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14643",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "c94129ce00d8f509",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "7548748aedb8343b34156c53bdad9943ac6199e383579caa62c8e39b383060e4",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14707",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "b548e1a1116edac0",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "78696ba1b3cd454a25730c875fb99c3ad05052fffcbfa49b31cc02f21c5c9c84",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14763",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "10373a0e1a7d222b",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "3647e36d8cb58583606deb24d360038219eaf629b400c751098d4380a3e5e7d7",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14768",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "22b085bdb46db306",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "812114d5fd0d8499d558b57176798272d1ff0d0683222a1a72e5cb66aa1b15cf",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14841",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "48d7266328c50beb",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "de423ad8a92bf3049a621aef2d074f0bc02c684b790c4ee751b748090795f6bf",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14947",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "eac6d18e8b2a57f7",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "d9061fe2b7631d375fcb4ef26737cbad7a11123276639a557745966b12c5257c",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "15002",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "4b99a4ff807758b5",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "1d4bf1137b42020ab5f2b495758806e1842d8927addfe5141156fe96ea8b2121",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "15043",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "9dc0675502add3eb",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "ae14dae52ecaf836319b8afc1c200751242ce822ff1dbee809c3cbd0cd478aaa",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "15077",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "5b337a75bb7dc704",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "e50385f5076935f67e35a15291c38b246e0e15cc1460a16429821a40c6d2bb4a",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "15083",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "39674a6bb67a016e",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "df7ee41b7654a9a3a3b21235475399cf5188adfdaeeaceb1b5c6dd34108cb642",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13635",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "4bc4bb262c8434e9",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "3590ed0dfe4c19def1a60a91bdde6ff6ac3d2cdfeebfd2ca8bd33e0b6a158975",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13727",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "f0bb230bf390b3c4",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "01c31f0b2eb923e2443a9ced1f632e0c21a1cd73b826955d4dc700722c87987b",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "13750",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "b73cb41ff4be9c8c",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "831a694fc940abb5df76418fcd7d33ba7038c7796b13f11315583ec5c15f4019",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14013",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "1620dba1f7324781",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "f88f6d3f687f913acee4259c5a6474aef88fa6d4e09a0ca41d1a83ddb12b0f3e",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14164",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "74c2998ec935cb84",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "1c4a7d467927782b4346e10dd632f88124d9526be114591a20d0cd496df67478",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14222",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "f8fa5896adb4bb2b",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "1749b02f28917702046ced7ebbcdfef1d2d07c0dac4a39b82971b45fa8108de7",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14579",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "51dcd51d072c8cf7",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "2df203d147257c87e9488d0b8a9a3d9606a83dd9879548a2dc18716bc33042bd",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14583",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "36140809c77ddbe8",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "cbbf9783fb44ee852e8e2af13f7f8efdae1c9eb0c4508710312acd11e2d1e6de",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14606",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "5e3bcd324ee7e05f",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "e54d5ba7e5a10b10d60fbab5ee79566eb2d60591e876b3f5eeba5195b22c5f94",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14628",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "a559f5c0e4c3ac27",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "bf860c961efca869c721ae937ba221039abd678194e99dbdcc890cf4d6c66ed1",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14718",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "ca0c43a361ef8a29",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "ee32430bbedf00ab02f4c59e3639376437a00a1a843eadeef37601d1a82ede66",
+      "slot": 0,
+      "source_corpus": "Yelp",
+      "source_id": "14938",
+      "task_type": "Data2txt"
+    },
+    {
+      "context_group": "f559465107517726",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "7588681615676da66061895958a8b7e1849368cda82e2ef3042c16cf7d7bd119",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12200",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "b4ffff77676ebfff",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "e4a3a2aeb12bb35cfc4d6af3f886e784fb6ede917f1db485aadf5382890556d5",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12225",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "845e68e230aa2204",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "d072a07e66c42da3f36e607228462eaae5683bb3661d5524363e7cc93355966e",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12285",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "0425f2e71da1c6c0",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "ff6653ebd1ee22ffd0ffd42ce732ff0fc5f2e32df71beb117a7630cfa7512701",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12317",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "5e4b488aa31cd020",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "6eb5a3818e3c22c1d868df5e4cad4c116bb2a2b463cabf43bece5705ed081e81",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12355",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "49bc025dec847e49",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "78bfdd6fd189dd1165167d6e1f8e47f38e444ed5613bc0c360f8dcf4fe3ae9ce",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12439",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "be04552da31d911c",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "94915ac03a541ba82a66c2b351b2fe91d187709a3eac90f8fed3e68de7a91665",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14449",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "cf73ea88b94ef4b7",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "35f9a732271993feba6b34785c57df0aa6027ecbb238ea425999aea70b96c5cb",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14453",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "a9a9fd705c4e0127",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "02d6a29e4ec64f283278fb47d778f9c7e755f52d7747fcaf1f6a3232904669e0",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14467",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "9442a655846a52c5",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "a7b8419628966b3590f50e7e9125525d3ec5aa8857ffc55234d731aa83d15759",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15156",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "edd332ee530516d4",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "4400839de59c0c2ef1f7d1f47094a09379002f254920caf789dbee4eb29318b6",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15242",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "3beeada437912bae",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "6ca58620d9c687b9811459481f3c2a53c372b645d314cb1e0a127549679ae582",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15249",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "3f2843ac3bf7a2b9",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "30cb68cee3119bc7555a924e8131d49b7eca9559f5ae03b89fbe4e5df82e8164",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12194",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "054e833f23c3a081",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "0ef58a8010eeaa13be3f9b9c63aa906f84e7bc63502448134a45df1c568bac2e",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12202",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "110234798238cdb3",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "71fb7ddd84b66b8909387c4577e05e948918c7f59525046e549570b8598ccb24",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12242",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "bf4701b99e0bd839",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a185ef0373a6c960264307db576aa43db724f7d0d890072fdc97a57bf13e22fe",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12294",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "24451c73e13000da",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "364756c1a87bb01130ca02ea895c38abaf7227a1fc82eace3a7c15340faab425",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12296",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "c76a99044dbec450",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "18b72f1a60894f14877c8a450632024d01966aa0923c7cce96ead3762eb509ee",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12303",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "ccf30420aa3d436d",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "dfe9e5620345f03ed5d9824b210fc093d695f8c84cfb229ff63f341ffcdfcc76",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12418",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "4ca7771ac601b91d",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "5065573d956c2a254d56b067a1a676a24d99eed82cd217316c8ef0e67707c66a",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12438",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "d2b27d50e43a0b7b",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "d7c5a92af6114297a3eede3ef24eb32aa01782e72ac89d7db03a7bb5c9d2c3f3",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12460",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "0c4a517ddfd02cba",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "186e8b4714789e27abff4ec35875952ad832f66566e10fbda3563a23634fa334",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14295",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "d4fdffe5933f70a2",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "1c84d750709172ac3938baa942bb914bc20a811b0e9a7725eec38371df5cfc4e",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14330",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "db46178d3b9746f5",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a726b54c3c38fae0a25973f49f60c5c8cc5f81691d7747add9cb4cb2eeaddc61",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14364",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "0146a383051bf091",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "d64f64d6233739ce49d4c9e0396f0346b977043a0c525bdfd408bf60672e2064",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14415",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "240a963affad9d81",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "9fd5725da2d8706b76facaef6707f8898e6fb66e223fed56752a89ada040e6a8",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14419",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "65449f4e237b7c76",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a6a0ffdfe86b579392856d50ac0ca9c08b1997e353a1e96a1a6a12f42487333b",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14438",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "1808f539db2cff8f",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "f5e7f6889274a4f1dc55f03754d9a90871f9cf7ed4b4c1e6411bd7f3f6166a50",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14463",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "fc94274dcbecae7f",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "823c167585b9b638915c3f4288123f27e48af18dcc989b84c380661dafe4ad15",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14469",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "84d3411850713860",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "0549d92134d4598154fadf50baa40a2a2108f60ac66e49d92a683587ef2c682b",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14482",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "d8e6991ec0a76065",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "820fbd1f09335d197385eff42e579e60722cf5fc7ab6ff1f489baea6782e6c90",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15161",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "71076bfd66e9c895",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "37ad7c6ebfccad1e48e198193f2ff21c10bab130762ed93705caefb98813f51e",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15166",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "f1ee48728c1b3180",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "980de2f9f950149a0eec4e9a05fd303ae27482dd58e5893700171e60e44b4da7",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15191",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "9b5db1b6cccf580e",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "e88f65d3bce19e6a629eceaad0eb2e56d371b550f005d6c195331b4773b1bc42",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15252",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "55f335160d45f4d3",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a1bc907b24e30d8dea45130aa177f923338ca8fb48fb243aac94fe2ca941be22",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15264",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "21c1bd8f6e5bd473",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a27568050438bfd4aac52b1dff7023160bbf59eba6836a9b8ca752d82e562c6e",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15271",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "bf336e23c94a5d27",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "014df616a56896873d810a167ed33b099e80ad7d42daa87a03ffc94604f0e76d",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15284",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "0fc9ef532b6c73eb",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "2ab1a58207ac9bd1f8cdb2bb1f5c8639e25b31561709e3e823a14063088fe074",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15289",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "c090dc61a60ffa0e",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "e3ef8ee7b05c3d7e126900f5a0f2da0c745209533399dda79f1acb3b005135fc",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15293",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "a506fbb673009755",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "eb8edad4efc6882cfc85fda9cfc0c2ca94455473527a65385d6339a4b77f0d95",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15297",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "29651dc19db9962e",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a3c255e711e0db86039ff948f9440f490ee5f9f279fbe6765e90ac26c0d5967c",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15363",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "13b4c9e81f605c51",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "23c5528efb591a6b0b37ab6f4e441e972459518b1287b79784ca06c5fc722b9c",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15376",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "4182649bd1f7de54",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "54cc2e2c1c1101cea330434d13c1c204b4a79d3826acab6e0550d0ccabddb798",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15393",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "9bb738b4929670b3",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "49ae24ebc025beb0724cf0114dc1a0f1c2c54e725b1ea5dfbbebaffcf16ae355",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15416",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "3d65461a2c0ae344",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "5df4e4d89840198dfd0974108dade5cd9be8ef6bc2934b3b27f982f96ca068c7",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15444",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "3ee08d3adb0d9a37",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "c360090b53e2020fa69361dd8b7befb4742f0dc214e8f52bf3c5c1fb0ff1988e",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15477",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "797145f6e78cad1b",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "5706505c4e3caff837b4d061e635fa76ebbd98aad2d72985277f7a46ef990985",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15482",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "05f8d204af3012fd",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "cf72cf0c738a14e85a587ec36cf4679e95f1263044c8813fdd7f434382275278",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15499",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "066c61cec06dbbf5",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "9898d7ab043d58b49952d15fe422f532129adfb032f02fb23b032cbc527e251c",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12253",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "69d8230206b669de",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "9ddbd0492dc52e3388b73a1c0feef922ad006ade7c6b63640323a34e9d840de5",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12328",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "c83f2f90f6cc9d95",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "b1ea73dd8b083e8b44fc6dedb83ee7fa443d9bb04352cf24e98d816b18a40e8c",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12343",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "4678306c9e045a5c",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "92b97d4203d900ebba1cee2a8b861ba309458f4e8422fb4e5bc31506e1b9796b",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12379",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "653ed86316169486",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "593f1404abcf2f5a294b494dea759daa37010db6f7d23a843f22bfbd298a1f04",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12385",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "1c8007a6172896b1",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "e213fe36f013036323ccf97a6f28a2044a80768bd2c78dd8a93a93f901bed1ab",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "12395",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "3a6fb2174537e2b2",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "524077939f5ac5dabbf90b65f2ea38ac44acd3e49436bbc85f5344cc984be8f8",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14306",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "e0f2fee3b721c907",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "bebdb9b53e9fafe7d72a680aaff240f7ca0f81286c3bf4d3e54c510d672bcf3f",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14335",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "19f95cf314deecc1",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "da37dc32ab532caf4d64975766f470771822d356035c60a1b8e0b04c6d1e2e44",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14356",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "c41435c9e9b1bce9",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "29be4ecf606c1954c1064aa03f820b3c3f3fc1c1e7f0582ef5462077b139ac83",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "14456",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "65b4c5c95043e178",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "3e44c128aa46cdf80680613c830a3874a88070c836857944c115e5c5f5821a6c",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15094",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "3203b0aecb82c6a1",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "7e350d1ba356ac2d52581dfb770b6c961735255b19585fa4450be72ee3c1957c",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15398",
+      "task_type": "QA"
+    },
+    {
+      "context_group": "bf5dca384a35498e",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "8cc452426cb56d8f84134fc1505bb7958846db10f7767445d6ca5b8d906ae883",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11895",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "c7e00d745cc23eb8",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "56c31b8963d03e3838f12f833c25a3463ece8b5ab74fe3eee0206027ccea6ad6",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11950",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "e6f886baeb3f3878",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "979c43521ed42331c51d15703c561664dc7d4be617b26ed0c97fa5c02fc6d21b",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12044",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "b588c85130aa04ba",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "9fd38aee011e6aa22d256d99bccb41963a0145767d7c4a57ea021a6d4699e3fa",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13514",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "bbbeb57a22e6727e",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "03b536cfa52ddeca2c97544596374be809a5afd272e3c77d456fb11c856777b1",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13805",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "15019e2ec2d87560",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "efe8d5b2d4c1d50ace290a266a148e444d4872ef97d7e96a28c9896497a3a7da",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13810",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "538d609edfa5ef7a",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "8114e95b4a4c4868ecca8221f999857033e574996c596f116710dea0b308f086",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13942",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "78b17aef2a56b9a0",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "c2fc36fcaf97bfdd02eb57b50723700edfe6852502ead552d718adb926ab95f1",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15609",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "759df9a5ccfa2b33",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "6706433e87d27a93ec84d350b11209e328ba3dbb453df77d7a793df682f12094",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15646",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "7644f7e34f06b68e",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "82730d4ac1a3b38fe68e1c0d111a8b10e66ba783f0801161969ce0e49879b904",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15653",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "8c66c519ab7a1e33",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "efe4ad7d5f5bae8335bd4970dbbcac8c76e203e9d92b5b8755d87ec63654b3b0",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15671",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "7465a09924da06fa",
+      "official_split": "train",
+      "pilot_partition": "test",
+      "prompt_sha256": "f3291f89dee2c118add4d4e7e2b0c357655ef259d152efab7f1a10192db40f6d",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15764",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "0189baf39b1947f1",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a8bf85c7a7cb69bfc34b3fcc6d840f822ebad5de2a8c36d5b0cbfb801a5b1601",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11381",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "986d8ad14f8274dd",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "30006d877980b63f23ca3fefbd3311dfa7392b23403b285aa895272b209b12b9",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11382",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "8ab7a0796fb8e81b",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "5155ba25c26cf987e300bdce945b3e9b96107519bb1acf75d10a6e4667afba73",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11385",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "7bdf8f319776dbe2",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "7e676d48fb3aba9f13346e389b902214d4ce67afccadbbd2508e321d3b4fd111",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11399",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "69d20310cd94728c",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "063f706f6eb1dd79966fef12c3a56846490b49ffd448b1bfeafbff4822ea1ece",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11427",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "07c290315dc1ce59",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "567bd0fbdce4922ff085e63604ab17918ee812c2330c605c1566c3b13e78e869",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11816",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "c5557cb6527fc282",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "eed55a5444b6e85bb4524417a92b12ed5e41a3fb6bbdc48332b99b9ae109056a",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11819",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "b915ef3c96bacc79",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "f522c290091cdfb7723a88103702e1df3c8e655adc21f99af4e503a8d71d19fe",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11882",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "1df37b80fddf268b",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "12e1e973bcb6351e0af428a50d6599cad8e59db1c6aa574a147a0d2e0c59d7f1",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11909",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "bbe7f80df4c8a61f",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "d3da9511eaf69b5124383ab51c79b7815df5edfbe1ef0bcc634866bfab063ac9",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11935",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "fb6fcf4c9347cd4c",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "6ebcde5c1b762977d7fc8cd1a46c2e3930f802b75a7b8766279c6c8ddb5b1a55",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11944",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "12460a22834a11db",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "622d6154318c619003a377548f88d91b038a1520465e62985c057e233583dcd2",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11998",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "1675d54530969988",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "f4f2eda59ffb0e5861ca2a4edd654051299858fd3ff639f7c273874061151dc2",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12018",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "5e1a1c0671c094ae",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "b75016b52f7d4cfab5f70e6c3e1b22107a9c04a2e4a11a8abf7938c15dd097b1",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12081",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "12065b9b84a76a7b",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "da2a7319600af1c732cbee2cd7c6352da628de3f4f86d36ae712dc0574de83c4",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13484",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "c5323f2973b0d365",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "1eee70aacd10938ff9ef62eadbd99c344bac3a73e2681e6f8596a13ec4f9c902",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13494",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "7094aea0f6478806",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "a108751c1eb02a10017027ce8f726bfb152d7c019846eec40d78dade1996f5dc",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13497",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "aef5d9f9ff2cb6fd",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "3ead4f1d66be7a194168a809c032ef6d8e2a8ae005068a5b85b1248e290f0fb7",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13537",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "86e4ced093a0e43c",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "1e846c116f1b216162604390d6a66d3bf1f00c8aadeaccd3cac4f3e1e027634c",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13595",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "c4966c28f9617c84",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "e4580bd4b46bafbb110d11005ad95c78e89aa20740c1479cc2c94c6c644c26cf",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13802",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "ba11790e1a19a451",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "6dc87f1a403360f33263853626d2d34d6c0eb20c2a023baa3782cdc06b7ddd5c",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13835",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "da26ce2159faa20a",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "220a52298622d3983a031a6f333e5acac8afe46e132a8a2c45e8298882f87cb7",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13845",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "6ddeda76eaf349c1",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "510075d10989e00c0205aadbde9b711299bcda88e76599385cb3106a98c4ccff",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13868",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "864bfa9d36c91c73",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "c232d67f9764909eb523f5e95bdc3c4ef191aeca97d44a6d9ca148385fdd1143",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13904",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "2c4fd7fd0b1ed118",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "d187ff3c5e9479d872ad81657a533e52e2e3327c49be7f3d57585deb92f3f8ff",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13928",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "6964b62278a653cf",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "cf0b3a60e6ceacfc685892c88a5033f8edfe9896ebd5c0ce600dd92bbad16c7d",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13965",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "a72c333138063649",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "326706d9f0ceb817d57f1d41f1f0517acfda662b547428c7a6f9a7260fbf0de6",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13983",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "c43fa7beb49eab2c",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "17b7c3e53218ab71649302fc19a0ea1902224f4130ffdbe0b899e62802c3a5aa",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13984",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "05b9973af72ea0a2",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "0e450b027ef367e5320415cf1503c5081bb1358cdb34026f980bd883ab79f442",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15626",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "359931b3904f3fa7",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "3929b7b09ac4fc5684430cecb5d8a051efec9188b853216938339ddfc1640958",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15650",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "97844fdb24f1d065",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "5a43714eb81996f4ea2c44fca15c41fb88b6a7987a40e1cbcac709bcaf84ea52",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15672",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "0bee9eb1d850294e",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "bde2ff56a6fc12dbadf5092388c561dcb1a1b76beb9db6ee9c241c36fe9493f8",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15698",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "3ff6cd3c0a2e7320",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "ff7e47815883acb1b36acec038755e7e60c2ce9769c13f7cf3ffc1b76c6b2588",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15718",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "130f36779930ca74",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "bd43697e77db13e335047d840fa774c765614f258376afc0dbc649866f825dea",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15745",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "eb184b6a13cb1443",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "7e75936ed543a7f0bb084bd46d4ec3f36434d92a5cc782e736c1b65f4c0b8937",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15775",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "5767217b157c5871",
+      "official_split": "train",
+      "pilot_partition": "train",
+      "prompt_sha256": "b68223a0080509883e0e5d9a977ddd600c16fdab9d5caadacfb9e7961bc587e3",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15776",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "a51be1798f22ceba",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "9bd78c3895773bec40aa9307fb2327f597fb843bcd284d29d89f1e86b8ff1c43",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "11798",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "bee51fa82ea97d8d",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "cc5c3d447cce7fda300c43b8c15f6361696d7a14d85260538b072727e0b01239",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12005",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "a8b8646627ca55f9",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "ef3f9573bc48be445bf7accbcc5e2c25c9dea430f1a74a52f5928d9521bc187c",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12061",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "b4e59864264bb899",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "9be9595da1624e8255a0dcd569d02b9f8f0a0c283c24896225ff955e0ddee3dc",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12072",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "6a1b353be124b1f4",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "ef81771ff10da3f716f60d603f08fd5e21063d0daec2d06a6d69b80638070b8e",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12075",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "17c6f6fa75e153ea",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "301a07420a0614bbd0e35ce1d5149447d4ad3cf0e07368621d08bbeef570dd9a",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "12093",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "03a84665e166aa62",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "a718beac06eda7d1a86d20b7e5cbcb93886c70af4803129646fe6d5e8a942830",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13550",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "2f49580c55fc66b3",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "39e993436e971dc47ab54b3da5511633423408e3238741892a4fdf14ed1a889a",
+      "slot": 0,
+      "source_corpus": "Recent News",
+      "source_id": "13957",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "c28f70a6d0d298e9",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "8ad4d525f276af68de8df71c730aa64f32beaf188ebea13961ae860d042334e0",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15712",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "8ec301b35d76299d",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "8517665b5c2c15f24fb4b3efa416ea8c1866b596b40f62254587531651963310",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15738",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "062a1be04286f766",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "cbe41d9667db44f266db202fce3047749e688ab876fdb68720a2cfef2dc420f2",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15803",
+      "task_type": "Summary"
+    },
+    {
+      "context_group": "bbd45b69729594c4",
+      "official_split": "train",
+      "pilot_partition": "validation",
+      "prompt_sha256": "c8913ac01500d5741bf78c97810965f25cc11c0c26dd0e996b95a1a6a0dc4ce4",
+      "slot": 0,
+      "source_corpus": "CNN/DM",
+      "source_id": "15826",
+      "task_type": "Summary"
+    }
+  ],
+  "n_items": 180,
+  "official_test_sources_used": 0,
+  "partition_counts_sources": {
+    "Data2txt": {
+      "test": 12,
+      "train": 36,
+      "validation": 12
+    },
+    "QA": {
+      "test": 12,
+      "train": 36,
+      "validation": 12
+    },
+    "Summary": {
+      "test": 12,
+      "train": 36,
+      "validation": 12
+    }
+  },
+  "prompt_version": "ragtruth-original-prompt-v1",
+  "seed": 42,
+  "spec_version": "hybrid-pilot-spec-v1"
+}

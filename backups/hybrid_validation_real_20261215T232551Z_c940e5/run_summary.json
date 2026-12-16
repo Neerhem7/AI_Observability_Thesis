@@ -1,0 +1,61 @@
+{
+  "annotation_export_items": 1,
+  "audit_passed": true,
+  "cost": {
+    "attempts_used": 1,
+    "committed_upper_bound": 0.001326,
+    "max_cost": 0.1,
+    "max_requests": 1,
+    "reconciled_cost": 0.001326,
+    "remaining_budget": 0.098674,
+    "unreconciled_bound": 0.0
+  },
+  "cumulative_validation_ledger": {
+    "attempts_used": 1,
+    "billing_confirmed_cost": null,
+    "billing_note": "no billing data is available to the runner; worst-case amounts stay charged until a documented billing reconciliation replaces them",
+    "committed_upper_bound": 0.001326,
+    "confirmed_usage_cost": 0.001326,
+    "entries": 5,
+    "head_sha256": "895908f3f2714ad1a36a9ac233a4e7746d41f7f00a555943909187174c16fa46",
+    "ledger_version": "validation-budget-ledger-v1",
+    "limits": {
+      "max_attempts": 1,
+      "max_cost": 0.1,
+      "max_sources": 1
+    },
+    "outstanding_reservations": 0,
+    "remaining_attempts": 0,
+    "remaining_budget": 0.098674,
+    "remaining_sources": 0,
+    "runs": {
+      "hybrid_validation_real_20261215T232551Z_c940e5": {
+        "attempts_used": 1,
+        "committed_upper_bound": 0.001326
+      }
+    },
+    "settled_without_usage_bound": 0.0,
+    "unique_sources_reserved": 1,
+    "unique_sources_succeeded": 1,
+    "usage_derived_cost": 0.001326,
+    "worst_case_reservation": 0.0,
+    "worst_case_total": 0.001326
+  },
+  "data_origin": "real",
+  "failed_outcomes": 0,
+  "kind": "real",
+  "mode": "validation",
+  "planned": 1,
+  "requests_sent_this_session": 1,
+  "run_id": "hybrid_validation_real_20261215T232551Z_c940e5",
+  "skipped_this_session": {
+    "done": 0,
+    "failed_kept": 0,
+    "uncertain_kept": 0
+  },
+  "status": "complete",
+  "stop_reason": null,
+  "succeeded": 1,
+  "unresolved_in_flight": 0,
+  "updated_utc": "2026-12-15T23:25:54.504201+00:00"
+}

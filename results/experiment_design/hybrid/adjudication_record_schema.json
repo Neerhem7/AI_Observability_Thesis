@@ -1,0 +1,275 @@
+{
+  "$defs": {
+    "AnnotatedSpan": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "minimum": 1,
+          "title": "End",
+          "type": "integer"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/SpanCategory"
+        },
+        "context_evidence": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Evidence"
+        },
+        "context_evidence_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Evidence Location"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "text",
+        "category"
+      ],
+      "title": "AnnotatedSpan",
+      "type": "object"
+    },
+    "Annotation": {
+      "additionalProperties": false,
+      "description": "One annotator's judgement of one response.",
+      "properties": {
+        "schema_version": {
+          "default": "hybrid-annotation-v1",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "request_id": {
+          "minLength": 8,
+          "title": "Request Id",
+          "type": "string"
+        },
+        "response_sha256": {
+          "maxLength": 64,
+          "minLength": 64,
+          "title": "Response Sha256",
+          "type": "string"
+        },
+        "annotator_id": {
+          "minLength": 1,
+          "title": "Annotator Id",
+          "type": "string"
+        },
+        "annotator_type": {
+          "$ref": "#/$defs/AnnotatorType"
+        },
+        "guidelines_version": {
+          "minLength": 1,
+          "title": "Guidelines Version",
+          "type": "string"
+        },
+        "annotated_at": {
+          "format": "date-time",
+          "title": "Annotated At",
+          "type": "string"
+        },
+        "decision": {
+          "$ref": "#/$defs/Decision"
+        },
+        "spans": {
+          "items": {
+            "$ref": "#/$defs/AnnotatedSpan"
+          },
+          "title": "Spans",
+          "type": "array"
+        },
+        "incorrect_refusal": {
+          "default": false,
+          "title": "Incorrect Refusal",
+          "type": "boolean"
+        },
+        "truncated": {
+          "default": false,
+          "title": "Truncated",
+          "type": "boolean"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 3,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        },
+        "is_synthetic": {
+          "title": "Is Synthetic",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "request_id",
+        "response_sha256",
+        "annotator_id",
+        "annotator_type",
+        "guidelines_version",
+        "annotated_at",
+        "decision",
+        "is_synthetic"
+      ],
+      "title": "Annotation",
+      "type": "object"
+    },
+    "AnnotatorType": {
+      "enum": [
+        "human"
+      ],
+      "title": "AnnotatorType",
+      "type": "string"
+    },
+    "Decision": {
+      "enum": [
+        "hallucinated",
+        "not_hallucinated",
+        "not_assessable"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "SpanCategory": {
+      "enum": [
+        "unsupported",
+        "contradicts_context",
+        "potentially_true_unsupported"
+      ],
+      "title": "SpanCategory",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "A separate adjudicated label. It cites the exact records it resolved; the originals are untouched.",
+  "properties": {
+    "schema_version": {
+      "const": "hybrid-adjudication-v1",
+      "default": "hybrid-adjudication-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "protocol_version": {
+      "const": "m7m-protocol-v2",
+      "default": "m7m-protocol-v2",
+      "title": "Protocol Version",
+      "type": "string"
+    },
+    "annotation_id": {
+      "pattern": "^ann_[0-9a-f]{16}$",
+      "title": "Annotation Id",
+      "type": "string"
+    },
+    "primary_record_sha256": {
+      "maxLength": 64,
+      "minLength": 64,
+      "title": "Primary Record Sha256",
+      "type": "string"
+    },
+    "secondary_record_sha256": {
+      "anyOf": [
+        {
+          "maxLength": 64,
+          "minLength": 64,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Secondary Record Sha256"
+    },
+    "ai_proposal_sha256": {
+      "anyOf": [
+        {
+          "maxLength": 64,
+          "minLength": 64,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Ai Proposal Sha256"
+    },
+    "adjudicated_at": {
+      "format": "date-time",
+      "title": "Adjudicated At",
+      "type": "string"
+    },
+    "reason": {
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    },
+    "annotation": {
+      "$ref": "#/$defs/Annotation"
+    }
+  },
+  "required": [
+    "annotation_id",
+    "primary_record_sha256",
+    "adjudicated_at",
+    "reason",
+    "annotation"
+  ],
+  "title": "AdjudicationRecord",
+  "type": "object"
+}

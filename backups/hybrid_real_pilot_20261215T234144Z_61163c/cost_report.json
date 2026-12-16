@@ -1,0 +1,1523 @@
+{
+  "by_task": {
+    "Data2txt": {
+      "input_tokens": 46041,
+      "output_tokens": 13057,
+      "reconciled_cost": 0.22265200000000007,
+      "requests": 60,
+      "requests_without_usage": 0,
+      "succeeded": 60
+    },
+    "QA": {
+      "input_tokens": 23303,
+      "output_tokens": 4313,
+      "reconciled_cost": 0.089736,
+      "requests": 60,
+      "requests_without_usage": 0,
+      "succeeded": 60
+    },
+    "Summary": {
+      "input_tokens": 42068,
+      "output_tokens": 8729,
+      "reconciled_cost": 0.17142599999999994,
+      "requests": 60,
+      "requests_without_usage": 0,
+      "succeeded": 60
+    }
+  },
+  "cumulative_pilot_ledger": {
+    "attempts_used": 180,
+    "billing_confirmed_cost": null,
+    "billing_note": "no billing data is available to the runner; worst-case amounts stay charged until a documented billing reconciliation replaces them",
+    "committed_upper_bound": 0.483814,
+    "confirmed_usage_cost": 0.483814,
+    "entries": 363,
+    "head_sha256": "5c89db1256ea5d643137c6de111ba26516d3f7cdc0efb72c174fcfaa03736576",
+    "ledger_version": "pilot-budget-ledger-v1",
+    "limits": {
+      "max_attempts": 180,
+      "max_cost": 9.0,
+      "max_sources": 180
+    },
+    "outstanding_reservations": 0,
+    "remaining_attempts": 0,
+    "remaining_budget": 8.516186,
+    "remaining_sources": 0,
+    "runs": {
+      "hybrid_real_pilot_20261215T234144Z_61163c": {
+        "attempts_used": 180,
+        "committed_upper_bound": 0.483814
+      }
+    },
+    "settled_without_usage_bound": 0.0,
+    "unique_sources_reserved": 180,
+    "unique_sources_succeeded": 180,
+    "usage_derived_cost": 0.483814,
+    "worst_case_reservation": 0.0,
+    "worst_case_total": 0.483814
+  },
+  "entries": [
+    {
+      "attempt_bound": 0.046694000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003762,
+      "request_id": "req_69b7d20094f6df648d91575c",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045282,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0014060000000000001,
+      "request_id": "req_9ae2b930261fbb064b7b9615",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.050762,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004404,
+      "request_id": "req_d8ab1f27b08e34ffe8d292d0",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046964000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00395,
+      "request_id": "req_3b0b4388ab53e38b4be1dcea",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04488400000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001426,
+      "request_id": "req_673ebe664afe95ad81fcae4d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.053044,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004156,
+      "request_id": "req_72ace1e324e8cdfab7978c80",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046096000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003608,
+      "request_id": "req_a9abc032c42f0be73e85c019",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044546,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001294,
+      "request_id": "req_16ab35f7fce35107530f3f5f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04685,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002682,
+      "request_id": "req_8d4d1967dedd783134fdaa4e",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047352000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0034980000000000002,
+      "request_id": "req_51eaa3167e25c207c64d4215",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.042994000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.000576,
+      "request_id": "req_9e7c6ff7a6301c6da310c961",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046978000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00249,
+      "request_id": "req_b26048954fd4b260bb1e3a27",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045072,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0029100000000000003,
+      "request_id": "req_cb563962c5b956bf889d55a7",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044654000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001136,
+      "request_id": "req_f8f5755036b1ba20b7237ce8",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.055836000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00532,
+      "request_id": "req_82ba4b9a5c7efb80b70949c9",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045568000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0033439999999999998,
+      "request_id": "req_f2a522ecfe6ca4ba3ef3d5ce",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043632000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001158,
+      "request_id": "req_31fceab89e6e4b39cb2e1a1d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046740000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002726,
+      "request_id": "req_4d694317d1b5642c7e341e9a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044656,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003018,
+      "request_id": "req_cbad4bfdeff15fcbc7d89f70",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043878,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001026,
+      "request_id": "req_c99eded3e7122f1b1f7db874",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046406,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00217,
+      "request_id": "req_7d5692503781e373de38bdb9",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045430000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0036320000000000002,
+      "request_id": "req_250d4530719b6e25c0b5ca21",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044872,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001666,
+      "request_id": "req_a7bae27c9060e64250aa3423",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.055510000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.005832,
+      "request_id": "req_dfac86de1624b5cc833e64aa",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045294,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003296,
+      "request_id": "req_96d1ca42043983f7f5645cae",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043870000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0010500000000000002,
+      "request_id": "req_4da3417beac751f8d16a5567",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045774,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002282,
+      "request_id": "req_93f4e26e39d85b67a0f03bb3",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04577200000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003562,
+      "request_id": "req_d4f29b4c8a9e98b92cc02eb9",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045102,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00165,
+      "request_id": "req_e1f60042897c8b0850dbcd4d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044658,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001684,
+      "request_id": "req_b9a98efdfe8ad27814e67b7d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04574400000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0036680000000000003,
+      "request_id": "req_77c2bef8f7bea335e1e5be27",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045574,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0020440000000000002,
+      "request_id": "req_2fb7c948c800ee91706a28b9",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045410000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002024,
+      "request_id": "req_f20d68c47b81823e448adcc7",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047294,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004092,
+      "request_id": "req_6a3476fdc505ebdad831f09f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045512000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001552,
+      "request_id": "req_13b2a8fae2e20668387e8661",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.05034,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0038799999999999998,
+      "request_id": "req_252a7d163ce1941d68c61fa2",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04746,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0038900000000000002,
+      "request_id": "req_5627f6bc1216df404335521b",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045956000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0013760000000000003,
+      "request_id": "req_69dad7c0d485a80c60d3cdcf",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04489800000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0017300000000000002,
+      "request_id": "req_026be6c3f8738ffb1e17f4f6",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046224,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003738,
+      "request_id": "req_259775654ad81d24d5d7569e",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044102,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0015639999999999999,
+      "request_id": "req_b0377cdab26f6baacccd8f89",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04660400000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0023959999999999997,
+      "request_id": "req_aa0ac158a09a232861ec9990",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04746,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004162,
+      "request_id": "req_9f10696a9fe3f68331d750d2",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045556000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0014780000000000001,
+      "request_id": "req_9142929e5eb084c5740c2999",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045576000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002154,
+      "request_id": "req_baee248814d234eb4ab3d622",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047246,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0037819999999999998,
+      "request_id": "req_b0ee2eec50a2f814451cc008",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044186,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.000974,
+      "request_id": "req_37aa21fb624da12d7d1ac31f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045918,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00206,
+      "request_id": "req_18068aa99eff7a4fb08982f0",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047558,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004056,
+      "request_id": "req_1f9b282bd201b6d0336e5461",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043894,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0022619999999999997,
+      "request_id": "req_a373551335f35a2045df2bca",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046332000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00249,
+      "request_id": "req_98eaaab7e6218a7526691849",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046192000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003714,
+      "request_id": "req_7e805e2299769c034a63c91d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043728,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001478,
+      "request_id": "req_253e0874b5a5c34a732c35ea",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.049568,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0037080000000000004,
+      "request_id": "req_5547b87f743030fb4dd68c54",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045696,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0035520000000000005,
+      "request_id": "req_caa55bd988749ac5225f8999",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04358,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001484,
+      "request_id": "req_7124074876adb97eee4bfc84",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.050800000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0043760000000000005,
+      "request_id": "req_ee2b82f79e1cbf464a436221",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045476,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003032,
+      "request_id": "req_4e3619653593fccb7517b8fb",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045792000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001962,
+      "request_id": "req_79f4c788872205b880fb513c",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.052828,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00449,
+      "request_id": "req_b15d305ba81ca22b5f70bb41",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04814,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003916,
+      "request_id": "req_81b82753511639933bfad7df",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045666000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0018720000000000002,
+      "request_id": "req_c34a64f0bb2f60c675320c45",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04304,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001062,
+      "request_id": "req_932a3c0bfd5291976d4ffacb",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.048806,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004412,
+      "request_id": "req_d0ae201197858c2537c01b58",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045728000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00181,
+      "request_id": "req_57ba6d68bd159418ee34b6a1",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.052088,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004765999999999999,
+      "request_id": "req_129354a7be0f03b33a150901",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.054252,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.005516,
+      "request_id": "req_2ed4ae1ce235eed149ad4566",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044936000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001688,
+      "request_id": "req_31e335fcf3d7b64d439285d2",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046596000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00277,
+      "request_id": "req_472e4498e1d4e7e5a4d0e0db",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046496,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003402,
+      "request_id": "req_b1b450824895b383e462ec95",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045778,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0021920000000000004,
+      "request_id": "req_b7fc2086bdcc8c48a16671a2",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045172000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001998,
+      "request_id": "req_c5a85f97e17bf32de92985aa",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047786,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00425,
+      "request_id": "req_be967212c758d6d8d292596c",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043634000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001232,
+      "request_id": "req_6b76e62c87727c14389f558a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.042940000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.000778,
+      "request_id": "req_9402e01de98fd447cecae198",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04741600000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00368,
+      "request_id": "req_2718efa7b5219f537aefe728",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043142,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001156,
+      "request_id": "req_70b1dfc71c50cd59d65a6061",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.053022,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.005102000000000001,
+      "request_id": "req_787ab65afaefa5ff709d18cb",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046592,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004006,
+      "request_id": "req_b57257cda41f704043c0b101",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045136,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001856,
+      "request_id": "req_e3d63793f821d78dae721974",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04497,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00167,
+      "request_id": "req_7f520b09bdd92e983d368198",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.048434000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004418,
+      "request_id": "req_99cb23da4555cbbe01cb9cec",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045290000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0016580000000000002,
+      "request_id": "req_d94cc11eaf45634d417ca015",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.051088,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0040680000000000004,
+      "request_id": "req_13b77d9a6c9c058e2a90ef0b",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046894000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0037600000000000003,
+      "request_id": "req_560cd983c0a1ea63aa163d72",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04354,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.000926,
+      "request_id": "req_53df374f2b334459fec8763b",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.051732,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0043479999999999994,
+      "request_id": "req_ac19a9294c92341a3b5b18df",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046292,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00396,
+      "request_id": "req_9bd67a2ff9764b3c88763439",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043472000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0009860000000000001,
+      "request_id": "req_0d9b36fc75c2390cb416fb20",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044646000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001888,
+      "request_id": "req_9f5e1b6212f5d44f081817dd",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.053998000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.005679999999999999,
+      "request_id": "req_8800106336e929806b25c4c0",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043664,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0011380000000000001,
+      "request_id": "req_4dad5ea4ae9cc92640b2e2e5",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.052948,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.005076,
+      "request_id": "req_821daf733f96fdeb4b6a16a1",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045034000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003156,
+      "request_id": "req_3aef00ddc5c722abc3e1ca4a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046180000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0027159999999999997,
+      "request_id": "req_efea5ad1f7454ac9a789d501",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047508,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003174,
+      "request_id": "req_7c86ba0175aa0326bf343704",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047424,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004036,
+      "request_id": "req_46eeb368600bb8524e809cd1",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046288,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0027359999999999997,
+      "request_id": "req_76762b474253c04637002992",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04571,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0018900000000000002,
+      "request_id": "req_e0ed33fac07972816a3c2f03",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.048496000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004158,
+      "request_id": "req_a6124796daba3c77ecc545e1",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045072,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001628,
+      "request_id": "req_04f69d43851c1feb7b88deaa",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04535,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0017259999999999999,
+      "request_id": "req_48a2e8b2cb8fe7e873c00c53",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047028,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00359,
+      "request_id": "req_583ec132c092cf1ece3ef5ec",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043296,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001142,
+      "request_id": "req_d37f26e2afb90845ba716289",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045684,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002146,
+      "request_id": "req_dceec4a2e4a241f30f843b81",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04870000000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004588,
+      "request_id": "req_58890ed0926896de48105f0b",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043612000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001388,
+      "request_id": "req_34ee8d45c133c14ffdfd2e31",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.048758,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003478,
+      "request_id": "req_f9f43d7759185d17297e7625",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045366000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0035220000000000004,
+      "request_id": "req_9596857c0a021a3d0a1b7e2e",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045382000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001548,
+      "request_id": "req_9af8f116d4da0212951a686d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045168,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0016520000000000003,
+      "request_id": "req_08db54befdf119792b5bb754",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045660000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0031520000000000003,
+      "request_id": "req_963758965f3729d74e4313a0",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04331,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.000562,
+      "request_id": "req_dbb7985a12a05e4a9cf548f6",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044556000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00142,
+      "request_id": "req_e07efe7c28db4a5fb56a8522",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04531,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003148,
+      "request_id": "req_7e6af68fe2fc2d305fabd86f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045996,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001604,
+      "request_id": "req_c3a47fcf00ad056b48f99951",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04476,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0018419999999999999,
+      "request_id": "req_7b1a17c05b49a45d11d8bfc5",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04537600000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003334,
+      "request_id": "req_de3a44aca9014b0b37b1a49c",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043382000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.000804,
+      "request_id": "req_f36a6475741a2300b2468c9f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046082000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0022440000000000003,
+      "request_id": "req_685ad79c5ea7370dddb9ea7e",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04731200000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003516,
+      "request_id": "req_c3c0277c0bf1655663b63004",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044208000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0018440000000000002,
+      "request_id": "req_aae02163136304b6b9e507d9",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047194,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002548,
+      "request_id": "req_a2de3acc037ffcf3a08aeb8c",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046842,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003992,
+      "request_id": "req_2f74d80671d5bba3d850f894",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043516000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001112,
+      "request_id": "req_913a4a9c281cf06b8c138d99",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045848,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002286,
+      "request_id": "req_f4174d55e71a4a586f9c4b21",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047098,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003668,
+      "request_id": "req_c2e894df672f3fdffe254c4a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04557800000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0016879999999999998,
+      "request_id": "req_398907e513a5311d994f74c7",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.042980000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00102,
+      "request_id": "req_d07a53fd0174b3885331968d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046562000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003732,
+      "request_id": "req_eca252ddd9c968d57d2ab36e",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043328000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0012339999999999999,
+      "request_id": "req_b880a5e7c17e0474aa8ce78a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.052354000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004268,
+      "request_id": "req_5d55e6a8c49d40fab2fa2cee",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045756000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003536,
+      "request_id": "req_2746b6287859eaaa126d7dd8",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044612000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001194,
+      "request_id": "req_5a26b712c2f427a0cf1af2dd",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045542000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0023680000000000003,
+      "request_id": "req_cdbeee5a7ad95e444e4651d7",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045028000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0032639999999999995,
+      "request_id": "req_1aa9c9c2c0dc1bc311a7fb43",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043856000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0018280000000000002,
+      "request_id": "req_3c4dda879796798cb8b1d82d",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046312000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00255,
+      "request_id": "req_1c0a52734b6d00ad3ef93954",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046316,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00349,
+      "request_id": "req_41fd27a03d89356fa2a0a7e3",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043188000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0009,
+      "request_id": "req_dcceae9c4ba483b7f64e88c2",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.06251000000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.006438000000000001,
+      "request_id": "req_6d3cd8115592a9a8a4b0f4b6",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045468,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003038,
+      "request_id": "req_8c79773b4ae239d3ea76ec46",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045442,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0014659999999999999,
+      "request_id": "req_e8cec3f09ecdee7e6e8724dc",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.050858,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00414,
+      "request_id": "req_6b3d8d6cdc7464e25cd5b1e0",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.048778,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.004144,
+      "request_id": "req_31f4ef1fab259f1f5af86809",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045110000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001598,
+      "request_id": "req_54ccc41f615f5fc47a208740",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043340000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001134,
+      "request_id": "req_6a15dd6489b7ca3def2675db",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045204,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0032619999999999997,
+      "request_id": "req_9f4bd554ebcd83d42975ed00",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043408,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00149,
+      "request_id": "req_6351567fbcb2c09bec382880",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044966000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00174,
+      "request_id": "req_bf481e793b3b614f3dd7a47e",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04908,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0045000000000000005,
+      "request_id": "req_36818b617f6c3a7e2ab457d3",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044112000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001774,
+      "request_id": "req_370d235abfb9f27859bb4301",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045912,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0024960000000000004,
+      "request_id": "req_55329a50886f023e9fde1f7a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.046406,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003528,
+      "request_id": "req_b1dd5c61473c782b5cdd1222",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04532800000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001702,
+      "request_id": "req_854d0d42495ce6617282861f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.055708,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0051719999999999995,
+      "request_id": "req_4abf8b8a0425c4eb27315809",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044996,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002966,
+      "request_id": "req_f000b4e5184a5c703f8a952a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043894,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001824,
+      "request_id": "req_3fda3ee7609f4e4f9ccd50f8",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045724,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002252,
+      "request_id": "req_c122f5c0bf292f633c2b7700",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04645200000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003142,
+      "request_id": "req_0f220e09d7e4c0f860ada454",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043578000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0021160000000000003,
+      "request_id": "req_baaa74057162a0b48f4d48b9",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04934,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0037080000000000004,
+      "request_id": "req_6b89ade524a4e57d398a8763",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045500000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003248,
+      "request_id": "req_c23452359441a466fc5fe81a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044266,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0011380000000000001,
+      "request_id": "req_5290b62925d37b1100fa949f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043716000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0012140000000000002,
+      "request_id": "req_5f13b380afff6bdbcb7d5ee0",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045748000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003582,
+      "request_id": "req_a9437d5d6f2d3a6960154a27",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043890000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001094,
+      "request_id": "req_68ad04e1b287484412fa6ad6",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045754,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00206,
+      "request_id": "req_859b2ca7a475200cfe678264",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04596600000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0034720000000000003,
+      "request_id": "req_5b147e76f883fd067477fe98",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044698,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002002,
+      "request_id": "req_03676fce679576730aab7e71",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04460600000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001572,
+      "request_id": "req_69f87650c2150c9a5d1711fd",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04513,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.002982,
+      "request_id": "req_9eaec64b8f0f15ff2168eda5",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.043564000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0013700000000000001,
+      "request_id": "req_67cff4552ffbd8eed7bd6270",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.047788000000000004,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0029,
+      "request_id": "req_7f1385629d445508fa205faa",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.049312,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003948,
+      "request_id": "req_a13c19dba4f80192352275d9",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.04487000000000001,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.0018700000000000001,
+      "request_id": "req_58cc5f1394e557bd8003a58f",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.044852,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001768,
+      "request_id": "req_19f0e35d0fd01ec01269f1c3",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045682,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.003692,
+      "request_id": "req_b079df082f056b990b6d7ca8",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.045126000000000006,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001288,
+      "request_id": "req_3bd488d96b23ed034e4fe91a",
+      "unreconciled_attempts": 0
+    },
+    {
+      "attempt_bound": 0.049912000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.00364,
+      "request_id": "req_44159d61ae7a209ae4ce0a58",
+      "unreconciled_attempts": 0
+    }
+  ],
+  "ledger": {
+    "attempts_used": 180,
+    "committed_upper_bound": 0.483814,
+    "max_cost": 9.0,
+    "max_requests": 180,
+    "reconciled_cost": 0.483814,
+    "remaining_budget": 8.516186,
+    "unreconciled_bound": 0.0
+  },
+  "note": "reconciled_cost = provider-reported usage x configured prices; unreconciled_bound = conservative bound charged for attempts without reported usage (they may or may not have been billed)",
+  "pricing": {
+    "applies_to_model": "gpt-6.2-sol",
+    "currency": "USD",
+    "effective_date": null,
+    "input_per_1k_tokens": 0.002,
+    "input_per_1m_tokens": 2.0,
+    "notes": "cached input (0.10/1M) is not used for cost: cost is an upper bound if caching occurs; no data residency surcharge assumed",
+    "output_per_1k_tokens": 0.01,
+    "output_per_1m_tokens": 10.0,
+    "retrieved": "2026-12-14",
+    "source": "https://developers.openai.com/api/docs/pricing (Standard, short context; retrieved 2026-12-14)"
+  }
+}

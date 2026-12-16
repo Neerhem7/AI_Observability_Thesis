@@ -1,0 +1,489 @@
+{
+  "schema_version": "hybrid-telemetry-v1",
+  "allowed_provenance_per_field": {
+    "request_start_utc": [
+      "measured"
+    ],
+    "request_end_utc": [
+      "measured"
+    ],
+    "end_to_end_latency_ms": [
+      "measured"
+    ],
+    "final_attempt_latency_ms": [
+      "measured",
+      "unavailable"
+    ],
+    "backoff_wait_ms": [
+      "derived"
+    ],
+    "time_to_first_token_ms": [
+      "measured",
+      "unavailable"
+    ],
+    "provider_processing_ms": [
+      "provider_reported",
+      "unavailable"
+    ],
+    "input_tokens": [
+      "provider_reported",
+      "unavailable"
+    ],
+    "output_tokens": [
+      "provider_reported",
+      "unavailable"
+    ],
+    "total_tokens": [
+      "derived",
+      "provider_reported",
+      "unavailable"
+    ],
+    "attempts": [
+      "measured"
+    ],
+    "retry_count": [
+      "derived"
+    ],
+    "failed_attempts": [
+      "measured"
+    ],
+    "request_success": [
+      "measured"
+    ],
+    "timed_out": [
+      "measured"
+    ],
+    "final_error_kind": [
+      "measured",
+      "unavailable"
+    ],
+    "http_status": [
+      "provider_reported",
+      "unavailable"
+    ],
+    "provider_response_id": [
+      "provider_reported",
+      "unavailable"
+    ],
+    "resolved_model": [
+      "provider_reported",
+      "unavailable"
+    ],
+    "finish_reason": [
+      "provider_reported",
+      "unavailable"
+    ],
+    "cost": [
+      "derived",
+      "unavailable"
+    ]
+  },
+  "always_unavailable_with_current_provider_layer": {
+    "time_to_first_token_ms": "non-streaming call: the provider interface returns the complete response only",
+    "provider_processing_ms": "provider processing time is a response header (e.g. openai-processing-ms); the current provider interface does not expose headers"
+  },
+  "json_schema": {
+    "$defs": {
+      "AttemptTelemetry": {
+        "additionalProperties": false,
+        "description": "One provider attempt (the first call or a retry).",
+        "properties": {
+          "attempt": {
+            "minimum": 1,
+            "title": "Attempt",
+            "type": "integer"
+          },
+          "start_utc": {
+            "format": "date-time",
+            "title": "Start Utc",
+            "type": "string"
+          },
+          "end_utc": {
+            "format": "date-time",
+            "title": "End Utc",
+            "type": "string"
+          },
+          "latency_ms": {
+            "minimum": 0.0,
+            "title": "Latency Ms",
+            "type": "number"
+          },
+          "success": {
+            "title": "Success",
+            "type": "boolean"
+          },
+          "error_kind": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Error Kind"
+          },
+          "http_status": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Http Status"
+          },
+          "retryable": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Retryable"
+          },
+          "provider_response_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Provider Response Id"
+          }
+        },
+        "required": [
+          "attempt",
+          "start_utc",
+          "end_utc",
+          "latency_ms",
+          "success"
+        ],
+        "title": "AttemptTelemetry",
+        "type": "object"
+      },
+      "DataOrigin": {
+        "enum": [
+          "real",
+          "simulated"
+        ],
+        "title": "DataOrigin",
+        "type": "string"
+      },
+      "Provenance": {
+        "enum": [
+          "measured",
+          "provider_reported",
+          "derived",
+          "unavailable"
+        ],
+        "title": "Provenance",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "schema_version": {
+        "default": "hybrid-telemetry-v1",
+        "title": "Schema Version",
+        "type": "string"
+      },
+      "data_origin": {
+        "$ref": "#/$defs/DataOrigin"
+      },
+      "run_id": {
+        "minLength": 1,
+        "title": "Run Id",
+        "type": "string"
+      },
+      "request_id": {
+        "minLength": 8,
+        "title": "Request Id",
+        "type": "string"
+      },
+      "provider": {
+        "minLength": 1,
+        "title": "Provider",
+        "type": "string"
+      },
+      "model": {
+        "minLength": 1,
+        "title": "Model",
+        "type": "string"
+      },
+      "provider_is_mock": {
+        "title": "Provider Is Mock",
+        "type": "boolean"
+      },
+      "request_start_utc": {
+        "format": "date-time",
+        "title": "Request Start Utc",
+        "type": "string"
+      },
+      "request_end_utc": {
+        "format": "date-time",
+        "title": "Request End Utc",
+        "type": "string"
+      },
+      "end_to_end_latency_ms": {
+        "minimum": 0.0,
+        "title": "End To End Latency Ms",
+        "type": "number"
+      },
+      "final_attempt_latency_ms": {
+        "anyOf": [
+          {
+            "minimum": 0.0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Final Attempt Latency Ms"
+      },
+      "backoff_wait_ms": {
+        "minimum": 0.0,
+        "title": "Backoff Wait Ms",
+        "type": "number"
+      },
+      "time_to_first_token_ms": {
+        "anyOf": [
+          {
+            "minimum": 0.0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Time To First Token Ms"
+      },
+      "provider_processing_ms": {
+        "anyOf": [
+          {
+            "minimum": 0.0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Provider Processing Ms"
+      },
+      "input_tokens": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Input Tokens"
+      },
+      "output_tokens": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Output Tokens"
+      },
+      "total_tokens": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Total Tokens"
+      },
+      "attempts": {
+        "minimum": 1,
+        "title": "Attempts",
+        "type": "integer"
+      },
+      "retry_count": {
+        "minimum": 0,
+        "title": "Retry Count",
+        "type": "integer"
+      },
+      "failed_attempts": {
+        "minimum": 0,
+        "title": "Failed Attempts",
+        "type": "integer"
+      },
+      "request_success": {
+        "title": "Request Success",
+        "type": "boolean"
+      },
+      "timed_out": {
+        "title": "Timed Out",
+        "type": "boolean"
+      },
+      "final_error_kind": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Final Error Kind"
+      },
+      "http_status": {
+        "anyOf": [
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Http Status"
+      },
+      "attempt_log": {
+        "items": {
+          "$ref": "#/$defs/AttemptTelemetry"
+        },
+        "title": "Attempt Log",
+        "type": "array"
+      },
+      "provider_response_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Provider Response Id"
+      },
+      "resolved_model": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Resolved Model"
+      },
+      "finish_reason": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Finish Reason"
+      },
+      "cost": {
+        "anyOf": [
+          {
+            "minimum": 0.0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Cost"
+      },
+      "cost_currency": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Cost Currency"
+      },
+      "pricing_source": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Pricing Source"
+      },
+      "provenance": {
+        "additionalProperties": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "title": "Provenance",
+        "type": "object"
+      },
+      "unavailable_reasons": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "title": "Unavailable Reasons",
+        "type": "object"
+      }
+    },
+    "required": [
+      "data_origin",
+      "run_id",
+      "request_id",
+      "provider",
+      "model",
+      "provider_is_mock",
+      "request_start_utc",
+      "request_end_utc",
+      "end_to_end_latency_ms",
+      "backoff_wait_ms",
+      "attempts",
+      "retry_count",
+      "failed_attempts",
+      "request_success",
+      "timed_out",
+      "attempt_log",
+      "provenance"
+    ],
+    "title": "OperationalTelemetry",
+    "type": "object"
+  }
+}

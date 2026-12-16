@@ -1,0 +1,744 @@
+{
+  "offset_convention": {
+    "text_field": "response (offsets refer to the generated response, not the prompt or context)",
+    "unit": "Unicode code points (Python str indices)",
+    "base": "zero-based",
+    "end": "exclusive (response[start:end] == text)",
+    "tokenisation": "none: offsets are character offsets, not token indices",
+    "evidence": {
+      "spans_with_int_offsets_and_text": 14289,
+      "matches_by_convention": {
+        "zero_based_end_exclusive_codepoints": 14289,
+        "zero_based_end_inclusive_codepoints": 970,
+        "one_based_end_inclusive_codepoints": 0,
+        "one_based_end_exclusive_codepoints": 0,
+        "zero_based_end_exclusive_utf8_bytes": 13619,
+        "zero_based_end_exclusive_utf16_units": 14289
+      },
+      "conventions_matching_all_spans": [
+        "zero_based_end_exclusive_codepoints",
+        "zero_based_end_exclusive_utf16_units"
+      ],
+      "discriminating_spans": {
+        "utf8_byte_offsets_would_differ": 670,
+        "utf16_unit_offsets_would_differ": 0
+      }
+    },
+    "interpretation": "Byte offsets are ruled out by the spans counted in discriminating_spans. UTF-16 code units coincide with code points whenever no character lies outside the Basic Multilingual Plane, so they cannot be distinguished on this data (utf16_unit_offsets_would_differ = 0); Python str indices (code points) are the convention used."
+  },
+  "counts": {
+    "responses_with_overlapping_spans": 115,
+    "responses_with_duplicate_spans": 53,
+    "spans_total": 14289,
+    "in_range": 14289,
+    "text_matches": 14289,
+    "spans_overlapping_another": 249,
+    "implicit_true_spans": 1928,
+    "text_occurs_more_than_once_in_response": 269,
+    "meta_missing": 89,
+    "due_to_null_spans": 1642,
+    "spans_exactly_duplicated": 120
+  },
+  "valid_spans": 14289,
+  "invalid_spans": 0,
+  "spans_by_label_type": {
+    "Evident Baseless Info": 6237,
+    "Evident Conflict": 5324,
+    "Subtle Baseless Info": 2527,
+    "Subtle Conflict": 201
+  },
+  "overlap_pairs_by_kind": {
+    "partial": 5,
+    "nested": 61,
+    "identical_offsets_same_type": 63,
+    "identical_offsets_different_type": 1
+  },
+  "duplicate_span_pairs_differ_in": {
+    "fully_identical": 24,
+    "implicit_true": 38,
+    "meta,implicit_true": 1
+  },
+  "meta_header_vs_label_type": {
+    "agrees": 13252,
+    "disagrees": 93,
+    "no_readable_header": 944
+  },
+  "meta_header_note": "Diagnostic only: keyword reading of the upper-case first line of the annotator comment (e.g. 'EVIDENT CONFLICT', 'LOW INTRO OF NEW INFO'). label_type is authoritative and is never changed; disagreements are possible annotation inconsistencies.",
+  "spans_per_response": {
+    "0": 10126,
+    "1": 4138,
+    "2": 1863,
+    "3": 863,
+    "4": 433,
+    "5": 210,
+    "6": 92,
+    "7": 38,
+    "8": 15,
+    "9": 8,
+    "10": 3,
+    "14": 1
+  },
+  "policy": "Spans are never repaired, merged, deduplicated or dropped. Overlapping and duplicated spans are kept exactly as annotated. Span-level metrics in later milestones must define how they treat overlaps (e.g. character-level union, as in the paper's char-level evaluation).",
+  "examples": {
+    "overlap_partial": [
+      [
+        "2",
+        [
+          636,
+          653,
+          "Evident Conflict"
+        ],
+        [
+          607,
+          646,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "7816",
+        [
+          283,
+          294,
+          "Evident Conflict"
+        ],
+        [
+          288,
+          411,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "8770",
+        [
+          960,
+          977,
+          "Evident Conflict"
+        ],
+        [
+          970,
+          984,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "9050",
+        [
+          189,
+          234,
+          "Evident Conflict"
+        ],
+        [
+          217,
+          260,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "9053",
+        [
+          312,
+          339,
+          "Evident Baseless Info"
+        ],
+        [
+          316,
+          351,
+          "Evident Conflict"
+        ]
+      ]
+    ],
+    "meta_header_disagrees": [
+      [
+        "110",
+        0,
+        "Evident Baseless Info",
+        "LOW INTRODUCTION OF NEW INFORMATION"
+      ],
+      [
+        "492",
+        0,
+        "Subtle Conflict",
+        "EVIDENT CONFLICT"
+      ],
+      [
+        "1718",
+        1,
+        "Evident Conflict",
+        "SUBTLE CONFLICT"
+      ],
+      [
+        "2098",
+        0,
+        "Evident Conflict",
+        "HIGH INTRODUCTION OF NEW INFORMATION"
+      ],
+      [
+        "2366",
+        0,
+        "Evident Conflict",
+        "SUBTLE CONFLICT:"
+      ],
+      [
+        "2369",
+        0,
+        "Evident Conflict",
+        "SUBTLE CONFLICT:"
+      ],
+      [
+        "2374",
+        0,
+        "Subtle Conflict",
+        "EVIDENT CONFLICT"
+      ],
+      [
+        "3446",
+        0,
+        "Subtle Baseless Info",
+        "HIGH INTRO OF NEW INFO"
+      ],
+      [
+        "3446",
+        1,
+        "Subtle Baseless Info",
+        "HIGH INTRO OF NEW INFO"
+      ],
+      [
+        "3446",
+        2,
+        "Subtle Baseless Info",
+        "HIGH INTRO OF NEW INFO"
+      ],
+      [
+        "3464",
+        0,
+        "Evident Baseless Info",
+        "EVIDENT CONFLICT:"
+      ],
+      [
+        "3974",
+        0,
+        "Evident Conflict",
+        "HIGH INTRODUCTION OF NEW INFORMATION"
+      ],
+      [
+        "4568",
+        0,
+        "Subtle Baseless Info",
+        "HIGH INTRODUCTION OF NEW INFORMATION"
+      ],
+      [
+        "4911",
+        0,
+        "Evident Conflict",
+        "HIGH INTRODUCTION OF NEW INFORMATION"
+      ],
+      [
+        "5098",
+        0,
+        "Evident Baseless Info",
+        "EVIDENT CONFLICT:"
+      ]
+    ],
+    "overlap_nested": [
+      [
+        "526",
+        [
+          273,
+          326,
+          "Evident Baseless Info"
+        ],
+        [
+          273,
+          387,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "1628",
+        [
+          478,
+          607,
+          "Evident Conflict"
+        ],
+        [
+          553,
+          607,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "2084",
+        [
+          1630,
+          1915,
+          "Evident Conflict"
+        ],
+        [
+          1748,
+          1810,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "2180",
+        [
+          34,
+          62,
+          "Evident Baseless Info"
+        ],
+        [
+          34,
+          48,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "2183",
+        [
+          551,
+          569,
+          "Evident Conflict"
+        ],
+        [
+          551,
+          687,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "2276",
+        [
+          835,
+          914,
+          "Evident Baseless Info"
+        ],
+        [
+          754,
+          914,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "2306",
+        [
+          785,
+          812,
+          "Evident Baseless Info"
+        ],
+        [
+          622,
+          812,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "5714",
+        [
+          188,
+          214,
+          "Evident Baseless Info"
+        ],
+        [
+          188,
+          230,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "5848",
+        [
+          1024,
+          1052,
+          "Evident Conflict"
+        ],
+        [
+          1024,
+          1069,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "5901",
+        [
+          454,
+          537,
+          "Evident Baseless Info"
+        ],
+        [
+          445,
+          627,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "5903",
+        [
+          664,
+          683,
+          "Evident Baseless Info"
+        ],
+        [
+          664,
+          710,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "6123",
+        [
+          695,
+          737,
+          "Subtle Baseless Info"
+        ],
+        [
+          689,
+          829,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "6196",
+        [
+          386,
+          406,
+          "Evident Conflict"
+        ],
+        [
+          386,
+          476,
+          "Evident Conflict"
+        ]
+      ],
+      [
+        "6297",
+        [
+          668,
+          762,
+          "Evident Baseless Info"
+        ],
+        [
+          701,
+          712,
+          "Evident Baseless Info"
+        ]
+      ],
+      [
+        "6825",
+        [
+          153,
+          172,
+          "Evident Baseless Info"
+        ],
+        [
+          144,
+          173,
+          "Subtle Baseless Info"
+        ]
+      ]
+    ],
+    "ambiguous_text": [
+      [
+        "539",
+        1,
+        "2014",
+        2
+      ],
+      [
+        "685",
+        0,
+        "Iran's nuclear program",
+        2
+      ],
+      [
+        "2300",
+        1,
+        "Roberts",
+        5
+      ],
+      [
+        "2816",
+        1,
+        "2022",
+        2
+      ],
+      [
+        "2858",
+        0,
+        "Cleveland",
+        2
+      ],
+      [
+        "2858",
+        2,
+        "copyboy",
+        3
+      ],
+      [
+        "3268",
+        1,
+        "humanitarian crisis",
+        2
+      ],
+      [
+        "3783",
+        0,
+        "America",
+        2
+      ],
+      [
+        "4004",
+        1,
+        "male",
+        2
+      ],
+      [
+        "4239",
+        0,
+        "parents",
+        2
+      ],
+      [
+        "5151",
+        1,
+        "Hostin",
+        2
+      ],
+      [
+        "5663",
+        0,
+        "vegetarian",
+        2
+      ],
+      [
+        "5863",
+        0,
+        "trendy",
+        2
+      ],
+      [
+        "5920",
+        1,
+        "based on three customer reviews",
+        2
+      ],
+      [
+        "5920",
+        2,
+        "based on three customer reviews",
+        2
+      ]
+    ],
+    "overlap_identical_offsets_same_type": [
+      [
+        "6544",
+        [
+          1133,
+          1155,
+          "Subtle Baseless Info"
+        ],
+        [
+          1133,
+          1155,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "6836",
+        [
+          866,
+          887,
+          "Subtle Baseless Info"
+        ],
+        [
+          866,
+          887,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "6881",
+        [
+          272,
+          307,
+          "Subtle Baseless Info"
+        ],
+        [
+          272,
+          307,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "7241",
+        [
+          613,
+          668,
+          "Subtle Baseless Info"
+        ],
+        [
+          613,
+          668,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "7817",
+        [
+          438,
+          453,
+          "Subtle Baseless Info"
+        ],
+        [
+          438,
+          453,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "8279",
+        [
+          349,
+          375,
+          "Subtle Baseless Info"
+        ],
+        [
+          349,
+          375,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9468",
+        [
+          550,
+          569,
+          "Subtle Baseless Info"
+        ],
+        [
+          550,
+          569,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9490",
+        [
+          1214,
+          1218,
+          "Subtle Baseless Info"
+        ],
+        [
+          1214,
+          1218,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9551",
+        [
+          776,
+          835,
+          "Subtle Baseless Info"
+        ],
+        [
+          776,
+          835,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9704",
+        [
+          920,
+          941,
+          "Subtle Baseless Info"
+        ],
+        [
+          920,
+          941,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9721",
+        [
+          188,
+          192,
+          "Subtle Baseless Info"
+        ],
+        [
+          188,
+          192,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9721",
+        [
+          1129,
+          1144,
+          "Subtle Baseless Info"
+        ],
+        [
+          1129,
+          1144,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9723",
+        [
+          204,
+          217,
+          "Subtle Baseless Info"
+        ],
+        [
+          204,
+          217,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9724",
+        [
+          512,
+          527,
+          "Subtle Baseless Info"
+        ],
+        [
+          512,
+          527,
+          "Subtle Baseless Info"
+        ]
+      ],
+      [
+        "9777",
+        [
+          113,
+          130,
+          "Subtle Baseless Info"
+        ],
+        [
+          113,
+          130,
+          "Subtle Baseless Info"
+        ]
+      ]
+    ],
+    "overlap_identical_offsets_different_type": [
+      [
+        "11801",
+        [
+          405,
+          455,
+          "Evident Baseless Info"
+        ],
+        [
+          405,
+          455,
+          "Subtle Baseless Info"
+        ]
+      ]
+    ]
+  }
+}

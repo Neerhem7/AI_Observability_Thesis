@@ -1,0 +1,50 @@
+# ---------------------------------------------------------------
+# Initial dependencies: AI Observability for Reliable LLM Applications
+# ---------------------------------------------------------------
+# Only what the initial setup needs. Later-phase dependencies are listed
+# (commented out) at the bottom and are added when their phase begins.
+# The exact versions installed are recorded in requirements-lock.txt.
+
+# Data processing
+numpy>=1.26,<3
+pandas>=2.2,<3
+
+# Configuration, validation and environment
+pydantic>=2.7,<3
+PyYAML>=6.0
+python-dotenv>=1.0
+
+# Statistics / ML
+scikit-learn>=1.5
+scipy>=1.13
+
+# Dataset loading (QASPER via Hugging Face; added in the dataset-analysis phase)
+datasets>=2.19
+
+# Summary evaluation (SummEval): Google's reference ROUGE implementation
+rouge-score>=0.1.2
+
+# LLM provider SDK (baseline QA experiments; used only with --provider openai)
+openai>=1.66
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29
+nbformat>=5.10
+
+# Testing
+pytest>=8.0
+
+# ---------------------------------------------------------------
+# Later phases (install when the phase begins; see pyproject extras)
+# ---------------------------------------------------------------
+# Local models (Phase: baseline experiments)
+#   transformers>=4.44
+#   torch
+# Application layer (Phase: application/API)
+#   fastapi>=0.111
+#   uvicorn>=0.30

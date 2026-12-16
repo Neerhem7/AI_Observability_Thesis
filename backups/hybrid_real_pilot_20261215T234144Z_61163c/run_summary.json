@@ -1,0 +1,61 @@
+{
+  "annotation_export_items": 180,
+  "audit_passed": true,
+  "cost": {
+    "attempts_used": 180,
+    "committed_upper_bound": 0.483814,
+    "max_cost": 9.0,
+    "max_requests": 180,
+    "reconciled_cost": 0.483814,
+    "remaining_budget": 8.516186,
+    "unreconciled_bound": 0.0
+  },
+  "cumulative_pilot_ledger": {
+    "attempts_used": 180,
+    "billing_confirmed_cost": null,
+    "billing_note": "no billing data is available to the runner; worst-case amounts stay charged until a documented billing reconciliation replaces them",
+    "committed_upper_bound": 0.483814,
+    "confirmed_usage_cost": 0.483814,
+    "entries": 363,
+    "head_sha256": "5c89db1256ea5d643137c6de111ba26516d3f7cdc0efb72c174fcfaa03736576",
+    "ledger_version": "pilot-budget-ledger-v1",
+    "limits": {
+      "max_attempts": 180,
+      "max_cost": 9.0,
+      "max_sources": 180
+    },
+    "outstanding_reservations": 0,
+    "remaining_attempts": 0,
+    "remaining_budget": 8.516186,
+    "remaining_sources": 0,
+    "runs": {
+      "hybrid_real_pilot_20261215T234144Z_61163c": {
+        "attempts_used": 180,
+        "committed_upper_bound": 0.483814
+      }
+    },
+    "settled_without_usage_bound": 0.0,
+    "unique_sources_reserved": 180,
+    "unique_sources_succeeded": 180,
+    "usage_derived_cost": 0.483814,
+    "worst_case_reservation": 0.0,
+    "worst_case_total": 0.483814
+  },
+  "data_origin": "real",
+  "failed_outcomes": 0,
+  "kind": "real",
+  "mode": "pilot",
+  "planned": 180,
+  "requests_sent_this_session": 180,
+  "run_id": "hybrid_real_pilot_20261215T234144Z_61163c",
+  "skipped_this_session": {
+    "done": 0,
+    "failed_kept": 0,
+    "uncertain_kept": 0
+  },
+  "status": "complete",
+  "stop_reason": null,
+  "succeeded": 180,
+  "unresolved_in_flight": 0,
+  "updated_utc": "2026-12-15T23:49:34.717682+00:00"
+}

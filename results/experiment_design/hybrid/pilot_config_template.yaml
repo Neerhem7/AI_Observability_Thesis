@@ -1,0 +1,37 @@
+# Template for the FUTURE real pilot (copied from configs/experiment_config.yaml: hybrid_experiment.pilot).
+# All real-run fields are unset. Filling them in does not start anything: a separate, user-approved
+# execution step is required. Required acknowledgement phrase (filled with the gate values):
+#   'I approve a paid inference run of at most {n} requests and {cost} {currency}'
+pilot:
+  name: ragtruth_hybrid_pilot
+  provider: null
+  model: null
+  api_key_env: null
+  prompt_version: ragtruth-original-prompt-v1
+  seed: null
+  sources_per_task:
+    QA: 60
+    Summary: 60
+    Data2txt: 60
+  partition_fractions:
+    train: 0.6
+    validation: 0.2
+    test: 0.2
+  responses_per_source: 1
+  generation:
+    temperature: null
+    top_p: null
+    max_output_tokens: 1024
+    timeout_seconds: 60
+  retry:
+    max_retries: 3
+    initial_backoff_seconds: 2.0
+    max_backoff_seconds: 60.0
+    jitter: 0.1
+  pricing: null
+  gate:
+    approved: false
+    max_requests: null
+    max_cost: null
+    currency: null
+    acknowledgement: null

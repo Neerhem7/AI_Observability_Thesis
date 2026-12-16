@@ -1,0 +1,307 @@
+[
+  {
+    "scenario": "success",
+    "passed": true,
+    "checks": {
+      "success": true,
+      "one_attempt": true,
+      "simulated": true,
+      "tokens_null": true,
+      "reason_documented": true,
+      "cost_null": true,
+      "latency_120ms": true
+    },
+    "observed": {
+      "attempts": 1,
+      "retry_count": 0,
+      "failed_attempts": 0,
+      "request_success": true,
+      "timed_out": false,
+      "final_error_kind": null,
+      "http_status": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost": null,
+      "end_to_end_latency_ms": 120.0,
+      "final_attempt_latency_ms": 120.0,
+      "backoff_wait_ms": 0.0,
+      "finish_reason": "completed"
+    }
+  },
+  {
+    "scenario": "timeout_then_success",
+    "passed": true,
+    "checks": {
+      "success": true,
+      "attempts_2": true,
+      "retry_1": true,
+      "failed_1": true,
+      "not_timed_out_overall": true,
+      "first_attempt_timeout": true,
+      "backoff_measured": true,
+      "e2e_is_attempts_plus_backoff": true
+    },
+    "observed": {
+      "attempts": 2,
+      "retry_count": 1,
+      "failed_attempts": 1,
+      "request_success": true,
+      "timed_out": false,
+      "final_error_kind": null,
+      "http_status": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost": null,
+      "end_to_end_latency_ms": 2237.768741,
+      "final_attempt_latency_ms": 50.0,
+      "backoff_wait_ms": 2137.768741,
+      "finish_reason": "completed"
+    }
+  },
+  {
+    "scenario": "transient_errors_then_success",
+    "passed": true,
+    "checks": {
+      "success": true,
+      "attempts_3": true,
+      "failed_2": true,
+      "original_kinds_kept": true,
+      "statuses_kept": true,
+      "retry_after_respected": true
+    },
+    "observed": {
+      "attempts": 3,
+      "retry_count": 2,
+      "failed_attempts": 2,
+      "request_success": true,
+      "timed_out": false,
+      "final_error_kind": null,
+      "http_status": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost": null,
+      "end_to_end_latency_ms": 7425.723144,
+      "final_attempt_latency_ms": 10.0,
+      "backoff_wait_ms": 7395.723144,
+      "finish_reason": "completed"
+    }
+  },
+  {
+    "scenario": "fatal_error",
+    "passed": true,
+    "checks": {
+      "failed": true,
+      "no_retry": true,
+      "kind_kept": true,
+      "status_kept": true,
+      "tokens_null": true,
+      "cost_null": true
+    },
+    "observed": {
+      "attempts": 1,
+      "retry_count": 0,
+      "failed_attempts": 1,
+      "request_success": false,
+      "timed_out": false,
+      "final_error_kind": "authentication",
+      "http_status": 401,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost": null,
+      "end_to_end_latency_ms": 5.0,
+      "final_attempt_latency_ms": 5.0,
+      "backoff_wait_ms": 0.0,
+      "finish_reason": null
+    }
+  },
+  {
+    "scenario": "retry_exhaustion",
+    "passed": true,
+    "checks": {
+      "failed": true,
+      "attempts_3": true,
+      "retries_2": true,
+      "failed_3": true,
+      "timed_out": true,
+      "kind_timeout": true,
+      "http_status_null_with_reason": true
+    },
+    "observed": {
+      "attempts": 3,
+      "retry_count": 2,
+      "failed_attempts": 3,
+      "request_success": false,
+      "timed_out": true,
+      "final_error_kind": "timeout",
+      "http_status": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost": null,
+      "end_to_end_latency_ms": 6434.132263,
+      "final_attempt_latency_ms": 30.0,
+      "backoff_wait_ms": 6344.132263,
+      "finish_reason": null
+    }
+  },
+  {
+    "scenario": "missing_usage",
+    "passed": true,
+    "checks": {
+      "tokens_null": true,
+      "provenance_unavailable": true,
+      "finish_reason_unavailable": true,
+      "response_id_unavailable": true
+    },
+    "observed": {
+      "attempts": 1,
+      "retry_count": 0,
+      "failed_attempts": 0,
+      "request_success": true,
+      "timed_out": false,
+      "final_error_kind": null,
+      "http_status": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "cost": null,
+      "end_to_end_latency_ms": 10.0,
+      "final_attempt_latency_ms": 10.0,
+      "backoff_wait_ms": 0.0,
+      "finish_reason": null
+    }
+  },
+  {
+    "scenario": "scripted_provider_usage",
+    "passed": true,
+    "checks": {
+      "tokens_kept": true,
+      "provenance_provider_reported": true,
+      "still_simulated": true,
+      "no_cost_for_simulated": true,
+      "finish_reason_kept": true
+    },
+    "observed": {
+      "attempts": 1,
+      "retry_count": 0,
+      "failed_attempts": 0,
+      "request_success": true,
+      "timed_out": false,
+      "final_error_kind": null,
+      "http_status": null,
+      "input_tokens": 120,
+      "output_tokens": 30,
+      "total_tokens": 150,
+      "cost": null,
+      "end_to_end_latency_ms": 10.0,
+      "final_attempt_latency_ms": 10.0,
+      "backoff_wait_ms": 0.0,
+      "finish_reason": "max_output_tokens"
+    }
+  },
+  {
+    "scenario": "null_cost_without_pricing",
+    "passed": true,
+    "checks": {
+      "no_pricing": true,
+      "partial_pricing": true,
+      "pricing_for_other_model": true,
+      "no_reported_usage": true
+    },
+    "observed": {
+      "reasons": [
+        "pricing not configured (input_per_1k_tokens, output_per_1k_tokens, source, currency, applies_to_model)",
+        "pricing not configured (output_per_1k_tokens, source, currency, applies_to_model)",
+        "pricing applies to 'other', not 'm'",
+        "provider did not report input and output tokens"
+      ]
+    }
+  },
+  {
+    "scenario": "request_id_stability",
+    "passed": true,
+    "checks": {
+      "same_inputs_same_id": true,
+      "slot_changes_id": true,
+      "task_changes_id": true,
+      "generation_params_not_in_id": true,
+      "format": true
+    },
+    "observed": {
+      "example": "req_99131fa458ef6c7cb6d50775"
+    }
+  },
+  {
+    "scenario": "elapsed_time_real_clock",
+    "passed": true,
+    "checks": {
+      "latency_at_least_sleep": true,
+      "final_attempt_le_e2e": true,
+      "below_sanity_bound": true
+    },
+    "observed": {
+      "sleep_ms": 25,
+      "note": "latency value not stored (real clock, non-deterministic)"
+    }
+  },
+  {
+    "scenario": "response_unchanged",
+    "passed": true,
+    "checks": {
+      "same_object": true,
+      "same_text": true,
+      "same_usage": true
+    },
+    "observed": {}
+  },
+  {
+    "scenario": "mixed_origin_refused",
+    "passed": true,
+    "checks": {
+      "refused": true
+    },
+    "observed": {}
+  },
+  {
+    "scenario": "simulated_and_labels_refused_from_matrix",
+    "passed": true,
+    "checks": {
+      "simulated_refused": true,
+      "label_key_refused": true
+    },
+    "observed": {}
+  },
+  {
+    "scenario": "real_execution_refused",
+    "passed": true,
+    "checks": {
+      "gate_refuses_default_spec": true,
+      "runner_refuses_non_mock": true
+    },
+    "observed": {}
+  },
+  {
+    "scenario": "feature_families_on_synthetic_sources",
+    "passed": true,
+    "checks": {
+      "families_built_and_audited": true
+    },
+    "observed": {
+      "n_columns": {
+        "QA/quality_only": 42,
+        "QA/operational_only": 11,
+        "QA/hybrid": 53,
+        "Summary/quality_only": 38,
+        "Summary/operational_only": 11,
+        "Summary/hybrid": 49,
+        "Data2txt/quality_only": 47,
+        "Data2txt/operational_only": 11,
+        "Data2txt/hybrid": 58
+      }
+    }
+  }
+]

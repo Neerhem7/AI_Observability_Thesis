@@ -1,0 +1,32 @@
+{
+  "amendment_id": "m7m-protocol-v2-amendment-01-single-human-annotator",
+  "base_protocol_version": "m7m-protocol-v2",
+  "base_protocol_sha256": "f36abec55e75bcbd4d42e68a3c89055fc56a25792400aec05df911a45be67c44",
+  "decided_at": "2026-12-16T16:47:53.445478+00:00",
+  "design": "single_human_annotator",
+  "changes": [
+    "the second-annotator workflow (54-item sample in annotation_protocol.json) is not performed; the sample stays recorded as planned-not-performed",
+    "no inter-annotator agreement is computed (no Cohen's kappa) and no inter-annotator reliability is claimed",
+    "final labels of all items are the primary human's locked records (7D status single_annotation), unless a later separate human adjudication exists",
+    "AI proposals are generated from the blind inputs only, sealed, and are never ground truth",
+    "AI proposals stay sealed (no reveal, no AI-vs-human comparison) until reveal_approval.json records an explicit approval"
+  ],
+  "unchanged": [
+    "all locked human records and their lock hashes",
+    "batch_manifest.json",
+    "annotation_id_map.jsonl",
+    "annotation_protocol.json",
+    "the pilot run folder"
+  ],
+  "primary_annotator_ids": [
+    "Mehreen_Sajid"
+  ],
+  "human_snapshot": {
+    "locks_jsonl_sha256": "ac2cc7619b08509d7abec04191bd8887994d8ae68a23b8cbb41f3931b2f839c2",
+    "primary_jsonl_sha256": "3b23d4e9c9575fb67873568fd30907be8f9e84da7ac1c8a8880b554cea03496f",
+    "n_primary_locked": 180,
+    "n_secondary_locked": 0,
+    "primary_lock_hashes_sha256": "fdce5290cf43c67b681b2a566fb754f77def67839c3df9aa703154f1c52566d4"
+  },
+  "amendment_sha256": "4c2822eabf8552e9b3753126dc4f4bf8d6d8a570df70c0032dff5e02eda72933"
+}

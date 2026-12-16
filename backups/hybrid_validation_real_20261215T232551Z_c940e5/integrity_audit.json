@@ -1,0 +1,141 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "check": "official_test_sources_excluded",
+      "detail": {
+        "non_train_sources": []
+      },
+      "ok": true
+    },
+    {
+      "check": "context_groups_within_one_partition",
+      "detail": [],
+      "ok": true
+    },
+    {
+      "check": "one_source_per_context_group",
+      "detail": [],
+      "ok": true
+    },
+    {
+      "check": "context_group_hash_reproduced",
+      "detail": [],
+      "ok": true
+    },
+    {
+      "check": "unique_source_slot_items",
+      "detail": 1,
+      "ok": true
+    },
+    {
+      "check": "single_data_origin",
+      "detail": "real",
+      "ok": true
+    },
+    {
+      "check": "origin_matches_run_kind",
+      "detail": {
+        "kind": "real",
+        "mode": "validation"
+      },
+      "ok": true
+    },
+    {
+      "check": "validation_exactly_one_isolated_source_reproducible",
+      "detail": {
+        "sources": [
+          "15384"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "check": "cumulative_validation_ledger_reconciles",
+      "detail": {
+        "attempts_used": 1,
+        "committed_upper_bound": 0.001326,
+        "entries": 5,
+        "head_sha256": "895908f3f2714ad1a36a9ac233a4e7746d41f7f00a555943909187174c16fa46"
+      },
+      "ok": true
+    },
+    {
+      "check": "no_invented_usage_or_cost",
+      "detail": [],
+      "ok": true
+    },
+    {
+      "check": "requests_are_original_prompts_only",
+      "detail": {
+        "body_mismatch": [],
+        "prompt_mismatch": []
+      },
+      "ok": true
+    },
+    {
+      "check": "no_duplicate_successful_requests",
+      "detail": {
+        "duplicates": 0,
+        "unplanned": []
+      },
+      "ok": true
+    },
+    {
+      "check": "responses_match_successful_telemetry",
+      "detail": 1,
+      "ok": true
+    },
+    {
+      "check": "cost_reconciles_with_telemetry",
+      "detail": {
+        "telemetry_cost_sum": 0.001326
+      },
+      "ok": true
+    },
+    {
+      "check": "annotation_export_is_blind",
+      "detail": {
+        "items": 1,
+        "unexpected_keys": []
+      },
+      "ok": true
+    },
+    {
+      "check": "sources_file_unchanged",
+      "detail": "data/processed/ragtruth/ragtruth_sources.jsonl",
+      "ok": true
+    },
+    {
+      "check": "feature_allowlists_unchanged",
+      "detail": {
+        "Data2txt/hybrid": 58,
+        "Data2txt/operational_only": 11,
+        "Data2txt/quality_only": 47,
+        "QA/hybrid": 53,
+        "QA/operational_only": 11,
+        "QA/quality_only": 42,
+        "Summary/hybrid": 49,
+        "Summary/operational_only": 11,
+        "Summary/quality_only": 38
+      },
+      "ok": true
+    },
+    {
+      "check": "runner_never_reads_historical_responses_or_labels",
+      "detail": [],
+      "ok": true
+    },
+    {
+      "check": "feature_code_does_not_reference_annotations",
+      "detail": [],
+      "ok": true
+    },
+    {
+      "check": "no_credentials_in_outputs",
+      "detail": [],
+      "ok": true
+    }
+  ],
+  "run_id": "hybrid_validation_real_20261215T232551Z_c940e5"
+}

@@ -1,0 +1,500 @@
+# =================================================================
+# Experiment configuration: AI Observability for Reliable LLM Applications
+# =================================================================
+# All relative paths are resolved against the project root, so the project
+# works on any machine. Values marked "PLACEHOLDER" are decisions that have
+# not been made yet. Replace them as the research progresses and record the
+# change in your thesis log.
+
+# -----------------------------------------------------------------
+# Project information
+# -----------------------------------------------------------------
+project:
+  name: "AI Observability for Reliable LLM Applications"
+  short_name: "ai_observability_thesis"
+  version: "0.1.0"
+  description: >
+    Investigates how observability signals help identify failures in LLM
+    applications and how configuration choices affect quality, reliability,
+    latency and cost.
+
+# -----------------------------------------------------------------
+# Reproducibility
+# -----------------------------------------------------------------
+random_seed: 42
+
+# -----------------------------------------------------------------
+# Datasets: paths, splits and sampling
+# sample_size: null means "use all records in the split".
+# -----------------------------------------------------------------
+datasets:
+  qasper:
+    task: "scientific_qa"
+    raw_dir: "data/raw/qasper"
+    processed_dir: "data/processed/qasper"
+    split: "validation"          # PLACEHOLDER: train | validation | test
+    sample_size: null            # PLACEHOLDER: decide after dataset analysis
+    # Source: official HF dataset. Its loading script is no longer supported by
+    # `datasets`, so the Parquet export of that script (branch refs/convert/parquet)
+    # is used. The commit is pinned for reproducibility.
+    hf_dataset_id: "allenai/qasper"
+    hf_revision: "06806e4608976fc2fac0a090ac425d5b2b29caf4"   # refs/convert/parquet
+    # Pilot mode: preprocess only a reproducible, seeded subset of papers per split.
+    # One HF example = one paper (each paper has one or more questions).
+    # CLI flags --pilot / --full override `enabled`.
+    pilot:
+      enabled: true
+      examples_per_split: 20
+  summeval:
+    task: "summarisation_evaluation"
+    raw_dir: "data/raw/summeval"
+    processed_dir: "data/processed/summeval"
+    split: "test"                # SummEval is a single annotated set (100 docs x 16 systems)
+    sample_size: null            # PLACEHOLDER
+    # Official source: https://github.com/Yale-LILY/SummEval (README, section
+    # "Human annotations"; MIT licence). The annotation file has no article text;
+    # it is paired with the original CNN/DailyMail story files (DMQA, NYU), as
+    # in the official data_processing/pair_data.py. See src/data/summeval_loader.py.
+    source_repo: "https://github.com/Yale-LILY/SummEval"
+    source_repo_commit: "81b59ad53d63cb6009764240853c91235a44e238"   # README consulted (2023-08-14)
+    annotations_url: "https://storage.googleapis.com/sfr-summarization-repo-research/model_annotations.aligned.jsonl"
+    # Base64 MD5 published by Google Cloud Storage (x-goog-hash) for the file above.
+    annotations_md5_base64: "AaTN3afelE3R1rBNphjvRQ=="
+    story_archives:              # official DMQA story archives (https://cs.nyu.edu/~kcho/DMQA/)
+      cnn: "https://drive.usercontent.google.com/download?id=0BwmD_VLjROrfTHk4NFg2SndKcjQ&export=download&confirm=t"
+      dailymail: "https://drive.usercontent.google.com/download?id=0BwmD_VLjROrfM1BxdkxVaTY2bWs&export=download&confirm=t"
+    # Human-evaluation design documented by the dataset (README + Fabbri et al., 2021):
+    dimensions: ["coherence", "consistency", "fluency", "relevance"]
+    rating_scale: {min: 1, max: 5}           # Likert 1-5, integers
+    annotator_groups: {expert: 3, crowd: 5}  # annotations per summary
+  ragtruth:
+    task: "rag_hallucination_detection"
+    raw_dir: "data/raw/ragtruth"
+    processed_dir: "data/processed/ragtruth"
+    split: "test"                # PLACEHOLDER: train | test
+    sample_size: null            # PLACEHOLDER
+    task_types: ["QA", "Summary", "Data2txt"]   # RAGTruth sub-tasks
+    # Milestone 7A. Official source: https://github.com/ParticleMedia/RAGTruth (MIT).
+    # Pinned to release tag v1.1 (2024-02-04; "added implicit_true"). The dataset
+    # blobs at this commit are identical to main@c103204 (checked 2026-12-14).
+    source_repo: "https://github.com/ParticleMedia/RAGTruth"
+    source_release_tag: "v1.1"
+    source_commit: "a7e058e092713a9fe080ca36b50e23b9f8bd0f5d"
+    # Expected hashes. git_blob_sha1 = GitHub tree entry at the pinned commit;
+    # sha256/size = official download of 2026-12-14. Processing refuses any mismatch.
+    source_files:
+      response.jsonl:
+        repo_path: "dataset/response.jsonl"
+        role: "responses + span-level hallucination annotations"
+        size_bytes: 21458735
+        git_blob_sha1: "f9ae5913fb9976684f3e13be3cd3465062db54cc"
+        sha256: "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073"
+      source_info.jsonl:
+        repo_path: "dataset/source_info.jsonl"
+        role: "task inputs: prompts, questions/passages, articles, structured data"
+        size_bytes: 15117971
+        git_blob_sha1: "119277774009f110aa58596b93f9512f62594a89"
+        sha256: "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+      docs/LICENSE:
+        repo_path: "LICENSE"
+        role: "dataset licence (MIT)"
+        size_bytes: 1071
+        git_blob_sha1: "71ba6fcf69d6c0d3c246115c237d63ab98a5baad"
+        sha256: "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244"
+      docs/README.md:
+        repo_path: "README.md"
+        role: "official field documentation and statistics at the pinned commit"
+        size_bytes: 20918
+        git_blob_sha1: "3625e29120793fd70bcae7e0785117c7227ac258"
+        sha256: "130871914cf9ca4bea6db6cdbf1239908a0fdce66e806383cfbc1fc18e720e8b"
+    # Accompanying publication (ACL Anthology, CC BY 4.0), stored for interpretation only.
+    # Not in the repository, so it has no git blob; sha256/size from the 2026-12-14 download.
+    paper_doi: "10.18653/v1/2024.acl-long.585"
+    documents:
+      docs/niu-etal-2024-ragtruth.pdf:
+        url: "https://aclanthology.org/2024.acl-long.585.pdf"
+        role: "RAGTruth paper (ACL 2024): taxonomy, annotation process, implicit_true/due_to_null"
+        size_bytes: 1020530
+        sha256: "17afb377ca5ea8cf672efa9a95fca5889713e94c6fd0355f89f8e01651ddfd4d"
+    near_duplicate:                # cross-split relatedness check (reports only)
+      shingle_words: 8
+      containment_threshold: 0.5
+    reports_subdir: "ragtruth"     # results/dataset_reports/ragtruth/<run_id>/
+
+# -----------------------------------------------------------------
+# Model configuration
+# No model has been selected yet. Pricing is null until a provider is chosen,
+# in which case estimated_cost is left empty rather than guessed.
+# -----------------------------------------------------------------
+model:
+  provider: null                 # PLACEHOLDER: e.g. "huggingface_local" | "openai" | "anthropic"
+  model_name: null               # PLACEHOLDER
+  temperature: 0.0
+  top_p: 1.0
+  max_output_tokens: 512
+  timeout_seconds: 60
+  pricing:
+    # Cost is computed ONLY when all of these are set and applies_to_model equals
+    # the model actually used; otherwise estimated_cost stays null (never guessed).
+    currency: "USD"
+    applies_to_model: null       # model id these prices belong to
+    input_per_1k_tokens: null    # PLACEHOLDER: fill from provider's official pricing page
+    output_per_1k_tokens: null   # PLACEHOLDER
+    source: null                 # e.g. "https://openai.com/api/pricing/ (retrieved 2026-12-13)"
+
+# -----------------------------------------------------------------
+# Baseline QA experiment (src/experiments/run_qa.py)
+# Uses model.* above for provider, model id, temperature, max tokens and pricing.
+# The prompt templates live in src/experiments/qasper_prompt.py (PROMPT_VERSION).
+# -----------------------------------------------------------------
+qa_experiment:
+  name: "qasper_baseline_full_context"
+  num_questions: null            # null = all questions of the selected split/mode
+  json_mode: false               # true = provider-enforced JSON (then format validity is not a free signal)
+  context:
+    max_context_tokens: 16000    # budget in ESTIMATED tokens (chars / chars_per_token); null = no limit
+    chars_per_token: 4.0
+    include_figure_captions: true
+  execution:
+    max_retries: 3               # retries of transient errors (rate limit, timeout, connection, 5xx)
+    initial_backoff_seconds: 2.0
+    max_backoff_seconds: 60.0
+    abort_after_consecutive_failures: 5
+    confirm_paid_run_above: 25   # real-provider runs with more requests need --yes
+
+# -----------------------------------------------------------------
+# Prompt configuration
+# -----------------------------------------------------------------
+prompts:
+  version: "v0-placeholder"      # bump whenever any prompt template changes
+  templates_dir: "configs/prompts"   # PLACEHOLDER: directory not created yet
+  system_prompt: null            # PLACEHOLDER
+
+# -----------------------------------------------------------------
+# Retrieval configuration (relevant for QASPER and RAGTruth-style RAG)
+# -----------------------------------------------------------------
+retrieval:
+  enabled: false
+  retriever_type: null           # PLACEHOLDER: e.g. "bm25" | "dense"
+  embedding_model: null          # PLACEHOLDER
+  chunk_size: 512                # PLACEHOLDER: tokens/words per chunk
+  chunk_overlap: 64              # PLACEHOLDER
+  top_k: 5                       # PLACEHOLDER
+
+# -----------------------------------------------------------------
+# Evaluation: task-specific metrics are kept separate per dataset.
+# -----------------------------------------------------------------
+evaluation:
+  qasper:
+    metrics: ["answer_f1", "evidence_f1"]
+    use_official_evaluator: true
+  summeval:
+    # Agreement between automatic/LLM judgements and human expert scores
+    # (python -m src.evaluation.summeval.run; see src/evaluation/summeval/).
+    human_dimensions: ["coherence", "consistency", "fluency", "relevance"]
+    # Pearson + Spearman get document-grouped bootstrap CIs; "kendall" (tau-b)
+    # may be added (point estimate + CI; slower).
+    correlation_methods: ["pearson", "spearman"]
+    correlation_levels: ["summary", "system", "within_document"]
+    human_aggregate: "mean"      # per-summary mean of each group's ratings (expert: 3, crowd: 5)
+    bootstrap:
+      n_boot: 1000
+      seed: null                 # null = random_seed
+    metrics:
+      reference_sets: ["orig", "multi11"]   # orig = reference 0 (original CNN/DM); multi11 = all 11 (best-F reference)
+      rouge_use_stemmer: true
+      source_overlap: true                   # reference-free lexical overlap with the article
+      bertscore:                             # optional: needs `pip install -e '.[summeval-models]'` + model download
+        enabled: false
+        model_type: "roberta-large"          # bert-score's default English model
+        batch_size: 16
+        rescale_with_baseline: false
+    results_dir: "results/evaluation/summeval"   # one folder per run; never overwritten
+  ragtruth:
+    levels: ["response", "span"]
+    metrics: ["precision", "recall", "f1"]
+  significance_level: 0.05
+
+# -----------------------------------------------------------------
+# Observability: which signals are captured for every application call
+# -----------------------------------------------------------------
+observability:
+  capture_latency: true
+  capture_tokens: true
+  capture_cost: true             # cost is only computed when pricing is configured
+  capture_errors: true
+  record_format: "jsonl"         # jsonl | csv
+  logging:
+    level: "INFO"
+    log_to_console: true
+    log_to_file: true
+    log_file: "logs/thesis.log"
+    format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
+
+# -----------------------------------------------------------------
+# Controlled failure injection (src/faults; python -m src.faults.run_faults)
+# Labels come from the injection process only. One failure type per case;
+# semantic faults and operational anomalies are never combined.
+# -----------------------------------------------------------------
+fault_injection:
+  enabled: true                  # the framework is available; nothing runs unless invoked
+  version: "qasper-faults-v1"
+  seed: null                     # null = random_seed; per-case seeds are derived from it
+  candidate_fault_types:         # taxonomy (src.schemas.FailureType)
+    - retrieval_failure          # A  semantic, pre-generation
+    - evidence_failure           # B  semantic, pre-generation
+    - generation_failure         # C  semantic, post-generation (synthetic copy)
+    - summary_degradation        # D  interface only (SummEval not processed yet)
+    - latency_anomaly            # operational (simulated delay, mock only)
+    - execution_error            # operational (simulated error incl. timeout, mock only)
+    - token_anomaly              # operational, NOT simulated (no invented token counts)
+  scenarios:
+    irrelevant_context:          # A -> retrieval_failure
+      enabled: true
+      target: evidence_paragraphs  # evidence_paragraphs | random_fraction
+      fraction: 0.5                # random_fraction only
+      source: other_paper          # other_paper (same split) | same_paper_other_sections
+      allow_fragment_evidence: true
+      max_cases: null              # null = every eligible selected question
+    evidence_removal:            # B -> evidence_failure
+      enabled: true
+      allow_fragment_evidence: true      # fragments that occur in exactly one paragraph
+      remove_figure_table_evidence: true # remove the matching caption
+      max_cases: null
+    unsupported_claim:           # C -> generation_failure
+      enabled: true
+      position: end                # end | start
+      max_cases: null
+    summary_degradation:         # D (interface only)
+      enabled: false
+  operational:
+    latency_anomaly:
+      enabled: true
+      added_latency_seconds: 1.5   # real wall-clock delay before the mock call
+      max_cases: 5
+    execution_error:
+      enabled: true
+      error_kinds: [server_error, timeout]  # one drawn per case (seeded)
+      failing_attempts: null       # null = every attempt fails (retries exhausted)
+      delay_before_error_seconds: 0.0
+      max_cases: 4
+    token_anomaly:
+      enabled: false               # cannot be simulated without provider usage metadata
+
+# -----------------------------------------------------------------
+# SummEval controlled summary degradations (Milestone 6C)
+# (python -m src.faults.summeval.run; see src/faults/summeval/).
+# Kept separate from the QASPER fault_injection section above; QASPER
+# behaviour is unchanged. Labels describe the transformation applied to a
+# copy of a real summary; they are NOT human quality judgements, and
+# original SummEval ratings are never attached to degraded copies.
+# -----------------------------------------------------------------
+summeval_faults:
+  seed: null                       # null = random_seed; per-case seeds are derived from it
+  include_originals: true          # keep each unmodified summary as a "none" case
+  degradation_types:               # taxonomy (src.schemas.SummEvalDegradationType)
+    - information_omission         # A  remove one sentence
+    - contradiction                # B  change a source-supported fact (verified against the article)
+    - irrelevant_insertion         # C  insert a sentence from another article of the same split
+    - repetition                   # D  duplicate one sentence
+    - truncation                   # E  keep the leading fraction of the words
+  transformations:
+    min_words_out: 5               # every modified summary keeps >= 5 words
+    min_sentence_words: 3          # a "meaningful" sentence to remove/repeat
+    truncation_keep_fraction: 0.5
+    truncation_min_removed_words: 3
+    irrelevant_max_overlap: 0.05   # max content-word Jaccard (donor sentence vs target article)
+    irrelevant_min_words: 8
+    irrelevant_max_words: 40
+    irrelevant_position: "random_boundary"   # random_boundary | end
+    contradiction_methods: ["number_substitution", "negation_insertion"]  # tried in this order
+    negation_support_window: 2     # words each side of the auxiliary copied from the article
+  split:                           # document-level (all variants of an article stay together)
+    fractions: {train: 0.6, validation: 0.2, test: 0.2}
+    seed: null                     # null = seed above
+  require_raw_check: true          # the audit re-hashes data/raw/summeval before and after
+  results_dir: "results/faults/summeval"   # one folder per run; never overwritten
+
+# -----------------------------------------------------------------
+# SummEval runtime observability signals (Milestone 6D)
+# (python -m src.observability.summeval.run; see src/observability/summeval/).
+# Runtime-quality proxies from the summary text + source article only. No
+# references, human ratings, labels or transformation metadata are used, and
+# no operational telemetry is produced (SummEval has none).
+# -----------------------------------------------------------------
+summeval_observability:
+  fault_run_dir: "results/faults/summeval/summeval_faults_20261213T080315Z_9e645b"   # Milestone 6C input
+  analysis_split: "train"          # correlations / label diagnostics use this split only
+  redundancy_threshold: 0.9        # |Spearman| flagged as redundant (descriptive; nothing is dropped)
+  suspicious_auc_margin: 0.4       # flag |AUC - 0.5| >= margin vs injected type (leakage/circularity screen)
+  require_raw_check: true          # re-hash data/raw/summeval before and after
+  results_dir: "results/observability/summeval"   # one folder per run; never overwritten
+
+ragtruth_observability:          # Milestone 7B (python -m src.observability.ragtruth.run)
+  expected_total: 17790            # responses; verified against the 7A processed manifest before running
+  analysis_split: "train"          # correlations, identification risk and label diagnostics use train only
+  redundancy_threshold: 0.9        # |Spearman| flagged as redundant (descriptive; nothing is dropped)
+  identification_eta2_threshold: 0.25  # rank eta² flagging features that identify task or model
+  annotation_invariance_check: true    # rebuild with every annotation changed; features must not change
+  require_raw_check: true          # verify data/raw/ragtruth against pinned hashes before and after
+  results_dir: "results/observability/ragtruth"   # one folder per run; never overwritten
+
+# -----------------------------------------------------------------
+# Comparative failure detection (src/detection; python -m src.detection.run_detection)
+# Train = fit, validation = model/threshold selection, test = final evaluation.
+# -----------------------------------------------------------------
+detection:
+  version: "qasper-detect-v1"
+  seed: null                     # null = random_seed
+  min_train_per_class: 5         # fewer -> the model is not trained ("insufficient_data")
+  min_eval_per_class: 10         # fewer test cases in a class -> descriptive only, no CI
+  bootstrap:
+    n_boot: 1000                 # resampling of ORIGINAL QUESTIONS (grouped)
+  rules:
+    fence_k: 3.0                 # Tukey upper fence Q3 + k*IQR on unlabelled training data (fixed, not tuned)
+  logistic_regression:
+    C_grid: [0.01, 0.1, 1.0, 10.0]   # chosen on validation by average precision
+  threshold_selection:           # chosen on VALIDATION only (LR threshold and minimum fired rules)
+    method: precision_target     # precision_target | f1 (legacy/secondary)
+    target_precision: 0.90       # design choice, not a universal standard; configurable
+    fallback: max_precision      # if no threshold reaches the target: max_precision | f1
+    rules_method: null           # null = same as method (minimum number of fired rules)
+
+# -----------------------------------------------------------------
+# SummEval comparative failure detection (Milestone 6E)
+# (python -m src.detection.summeval.run; see src/detection/summeval/).
+# Quality-only detection of INJECTED degradations (6C) from the 6D
+# runtime-quality signals. No operational/hybrid detector: SummEval has no
+# generation telemetry. QASPER detection (section above) is unchanged.
+# -----------------------------------------------------------------
+summeval_detection:
+  observability_run_dir: "results/observability/summeval/summeval_obs_20261213T082530Z_cfcbae"   # Milestone 6D input
+  seed: null                     # null = random_seed
+  one_vs_rest: true              # secondary category tasks (reported separately from one-vs-original)
+  C_grid: [0.01, 0.1, 1.0, 10.0] # LR, chosen on validation by average precision
+  class_weights: [none, balanced]   # class weighting as a validation-selected experiment
+  fence_k: 3.0                   # a-priori rules: Tukey fences on unlabelled TRAIN values (fixed)
+  conservative:                  # train-only univariate AUC band; outside -> excluded for that category
+    auc_low: 0.10
+    auc_high: 0.90
+  threshold_selection:           # VALIDATION only (reuses Milestone 5.1 select_threshold)
+    method: precision_target
+    target_precision: 0.90
+    fallback: max_precision
+  n_boot: 1000                   # document-level bootstrap
+  min_eval_per_class: 10
+  redundancy_threshold: 0.9      # |Spearman| on train (reported, nothing dropped)
+  require_raw_check: true
+  results_dir: "results/detection/summeval"   # one folder per run; never overwritten
+
+# -----------------------------------------------------------------
+# RAGTruth comparative hallucination detection (Milestone 7C)
+# (python -m src.detection.ragtruth.run; see src/detection/ragtruth/).
+# Quality-only detection of ANNOTATED hallucinations from the 7B signals,
+# separately per task. No operational/hybrid detector: RAGTruth has no
+# generation telemetry. QASPER and SummEval detection are unchanged.
+# -----------------------------------------------------------------
+ragtruth_detection:
+  observability_run_dir: "results/observability/ragtruth/ragtruth_obs_20261214T173344Z_d04dca"   # Milestone 7B input
+  seed: null                     # null = random_seed
+  validation_fraction: 0.2       # share of official-TRAIN source groups -> validation (official test untouched)
+  C_grid: [0.01, 0.1, 1.0, 10.0] # LR, chosen on validation by average precision
+  class_weights: [none, balanced]
+  rule_quantile: 0.90            # hallucination rules: quantile cut-offs on unlabelled TRAIN values (fixed)
+  top_k_single_features: 5       # individual-feature baselines, chosen on train (primary experiment)
+  threshold_selection:           # VALIDATION only (reuses Milestone 5.1 select_threshold)
+    method: precision_target
+    target_precision: 0.90
+    fallback: max_precision
+    secondary_method: f1         # second, reported operating point (validation-F1 threshold)
+  n_boot: 1000                   # source-level bootstrap (all six responses of a source resampled together)
+  min_eval_per_class: 10
+  leave_one_model_out: true      # exploratory; does not replace the official-test evaluation
+  redundancy_threshold: 0.9      # |Spearman| on train (reported, nothing dropped)
+  expected_total: 17790
+  require_raw_check: true
+  results_dir: "results/detection/ragtruth"   # one folder per run; never overwritten
+
+# -----------------------------------------------------------------
+# Hybrid inference experiment (7D design, 7E runner: src/experiments/hybrid/pilot_runner.py)
+# Real execution is DISABLED: gate.approved is false and no budget / request limit is set.
+# A real pilot needs ALL of: gate.approved: true, gate.max_requests, gate.max_cost + currency,
+# the exact acknowledgement phrase (experiment_spec.APPROVAL_PHRASE), the OPENAI_API_KEY
+# variable present in the environment, and `execute --confirm-real-run` on the command line.
+# -----------------------------------------------------------------
+hybrid_experiment:
+  sources_file: "data/processed/ragtruth/ragtruth_sources.jsonl"   # read only; official-train sources only
+  design_dir: "results/experiment_design/hybrid"
+  mock_validation_dir: "results/experiment_design/hybrid/mock_validation"   # SIMULATED outputs only
+  pilot:
+    name: "ragtruth_hybrid_pilot"
+    provider: "openai"           # fixed for the primary pilot (7E); one model only
+    model: "gpt-6.2-sol"         # metadata only, never a detector feature
+    api_key_env: "OPENAI_API_KEY"   # the variable NAME; the key itself lives only in the git-ignored .env
+    prompt_version: "ragtruth-original-prompt-v1"
+    seed: 42                     # recorded in every run's config.json and source_manifest.json
+    sources_per_task: {QA: 60, Summary: 60, Data2txt: 60}
+    partition_fractions: {train: 0.6, validation: 0.2, test: 0.2}
+    responses_per_source: 1
+    generation:
+      temperature: null          # not sent: the model page documents no temperature support (see runner.capabilities)
+      top_p: null                # not sent: same reason
+      max_output_tokens: 4096    # includes reasoning tokens for this reasoning-capable model; 1024 risked empty/cut outputs
+      timeout_seconds: 120       # per attempt
+    retry: {max_retries: 0, initial_backoff_seconds: 2.0, max_backoff_seconds: 60.0, jitter: 0.1}
+    pricing:
+      currency: "USD"
+      applies_to_model: "gpt-6.2-sol"
+      input_per_1m_tokens: 2.00  # Standard tier, short context (<= 272K input tokens)
+      output_per_1m_tokens: 10.00
+      source: "https://developers.openai.com/api/docs/pricing (Standard, short context; retrieved 2026-12-14)"
+      effective_date: null       # the page states no effective date; re-check before a real run
+      retrieved: "2026-12-14"
+      notes: "cached input (0.10/1M) is not used for cost: cost is an upper bound if caching occurs; no data residency surcharge assumed"
+    gate:
+      approved: false            # closed after the approved run hybrid_real_pilot_20261215T234144Z_61163c (its limits
+      max_requests: null         #   180 attempts / USD 9.00 are recorded in that run's config.json); reopening needs a
+      max_cost: null             #   new explicit approval naming the current ledger state
+      currency: null
+      acknowledgement: null
+  smoke_test:                    # 7E stage 1: exactly 3 sources (one per task) before the full pilot; own gate
+    selection_seed: 42           # picks one pilot-train source per task by sha256(seed|smoke_test|task|source_id)
+    max_sources: 3               # fixed; the runner refuses any other plan
+    gate:                        # separate from pilot.gate: approving one never opens the other
+      approved: false            # closed again after the approved smoke run hybrid_smoke_real_20261215T203344Z_37df1e
+      max_requests: 12           # max API attempts incl. retries (hard ceiling in code: 12)
+      max_cost: 1.00             # USD hard ceiling, not a target (hard ceiling in code: 1.00)
+      currency: "USD"
+      acknowledgement: null      # reset after the approved run; reopening needs a new explicit approval
+  validation:                    # 7K: exactly ONE real request (one source, one attempt, ever); own gate + ledger
+    source_id: "15384"           # fixed: official-train QA source outside the pilot's sources and context groups
+    task_type: "QA"
+    gate:                        # separate from pilot.gate and smoke_test.gate: approving one never opens another
+      approved: false            # closed after the validation request hybrid_validation_real_20261215T232551Z_c940e5;
+      max_requests: null         #   its single attempt is used (the ledger refuses any further attempt)
+      max_cost: null
+      currency: null
+      acknowledgement: null
+  runner:
+    results_dir: "results/experiments/hybrid"   # real/, mock/ and dry_run/ subfolders; never overwritten
+    input_overhead_tokens: 64    # added to the UTF-8 byte bound of the prompt (pre-flight only)
+    max_input_tokens_for_pricing_tier: 272000   # above this the long-context price applies: refuse
+    max_consecutive_failures: 3
+    capabilities:                # only "supported" parameters may be sent
+      temperature: "unknown"
+      top_p: "unknown"
+      source: "https://developers.openai.com/api/docs/models/gpt-6.2-sol (retrieved 2026-12-14): Responses API supported, reasoning tokens, 128K max output; temperature/top_p not documented"
+
+# -----------------------------------------------------------------
+# Output paths
+# -----------------------------------------------------------------
+outputs:
+  experiments_dir: "data/experimental"   # per-run records (metadata, observability, evaluation)
+  metrics_dir: "results/metrics"         # aggregated metrics
+  figures_dir: "results/figures"
+  tables_dir: "results/tables"
+  dataset_reports_dir: "results/dataset_reports"   # dataset structure + summary statistics
+  experiment_results_dir: "results/experiments"   # QA runs: <dataset>/<baseline|mock>/<run_id>/
+  evaluation_results_dir: "results/evaluations"   # evaluations of QA runs (same layout)
+  detection_results_dir: "results/detection"       # detection runs: qasper/<mock|real>/<run_id>/
+  logs_dir: "logs"

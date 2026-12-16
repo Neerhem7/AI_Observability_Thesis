@@ -1,0 +1,98 @@
+{
+  "created_utc": "2026-12-15T23:41:45.016681+00:00",
+  "data_origin": "real",
+  "effective_gate_limits": {
+    "approved": true,
+    "currency": "USD",
+    "max_cost": 9.0,
+    "max_requests": 180
+  },
+  "kind": "real",
+  "mode": "pilot",
+  "pricing_normalised": {
+    "applies_to_model": "gpt-6.2-sol",
+    "currency": "USD",
+    "effective_date": null,
+    "input_per_1k_tokens": 0.002,
+    "input_per_1m_tokens": 2.0,
+    "notes": "cached input (0.10/1M) is not used for cost: cost is an upper bound if caching occurs; no data residency surcharge assumed",
+    "output_per_1k_tokens": 0.01,
+    "output_per_1m_tokens": 10.0,
+    "retrieved": "2026-12-14",
+    "source": "https://developers.openai.com/api/docs/pricing (Standard, short context; retrieved 2026-12-14)"
+  },
+  "provider": {
+    "api": "responses",
+    "api_key_env": "OPENAI_API_KEY",
+    "is_mock": false,
+    "model": "gpt-6.2-sol",
+    "provider": "openai",
+    "sdk": "openai==3.68.0"
+  },
+  "run_id": "hybrid_real_pilot_20261215T234144Z_61163c",
+  "runner": {
+    "capabilities": {
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol (retrieved 2026-12-14): Responses API supported, reasoning tokens, 128K max output; temperature/top_p not documented",
+      "temperature": "unknown",
+      "top_p": "unknown"
+    },
+    "input_overhead_tokens": 64,
+    "max_consecutive_failures": 3,
+    "max_input_tokens_for_pricing_tier": 272000,
+    "results_dir": "results/experiments/hybrid"
+  },
+  "runner_version": "hybrid-pilot-runner-v1",
+  "smoke": null,
+  "sources_file": "data/processed/ragtruth/ragtruth_sources.jsonl",
+  "sources_file_sha256": "e062db1edaba9bc497a40272bae958be7b06418d27c743d24bec9e00a8c4a854",
+  "spec": {
+    "api_key_env": "OPENAI_API_KEY",
+    "gate": {
+      "acknowledgement": "I approve a paid pilot run of at most 180 requests and 9.0 USD from ledger state c67e9831ad6c5582",
+      "approved": true,
+      "currency": "USD",
+      "max_cost": 9.0,
+      "max_requests": 180
+    },
+    "generation": {
+      "max_output_tokens": 4096,
+      "temperature": null,
+      "timeout_seconds": 120.0,
+      "top_p": null
+    },
+    "model": "gpt-6.2-sol",
+    "name": "ragtruth_hybrid_pilot",
+    "partition_fractions": {
+      "test": 0.2,
+      "train": 0.6,
+      "validation": 0.2
+    },
+    "pricing": {
+      "applies_to_model": "gpt-6.2-sol",
+      "currency": "USD",
+      "effective_date": null,
+      "input_per_1m_tokens": 2.0,
+      "notes": "cached input (0.10/1M) is not used for cost: cost is an upper bound if caching occurs; no data residency surcharge assumed",
+      "output_per_1m_tokens": 10.0,
+      "retrieved": "2026-12-14",
+      "source": "https://developers.openai.com/api/docs/pricing (Standard, short context; retrieved 2026-12-14)"
+    },
+    "prompt_version": "ragtruth-original-prompt-v1",
+    "provider": "openai",
+    "responses_per_source": 1,
+    "retry": {
+      "initial_backoff_seconds": 2.0,
+      "jitter": 0.1,
+      "max_backoff_seconds": 60.0,
+      "max_retries": 0
+    },
+    "seed": 42,
+    "sources_per_task": {
+      "Data2txt": 60,
+      "QA": 60,
+      "Summary": 60
+    },
+    "spec_version": "hybrid-pilot-spec-v1"
+  },
+  "spec_hash": "61163c7d4f299f0e90bd2505acc688592296e88a4a6bf0126c07e1752e5c836a"
+}

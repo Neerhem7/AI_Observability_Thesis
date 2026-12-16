@@ -1,0 +1,17 @@
+{
+  "excluded_from_requests": [
+    "historical responses",
+    "hallucination labels",
+    "annotated spans",
+    "human annotations",
+    "evaluation results",
+    "official test sources"
+  ],
+  "system_prompt": null,
+  "template": {
+    "input": "{source.prompt}  (the original RAGTruth prompt of the source, verbatim)",
+    "instructions": null,
+    "prompt_version": "ragtruth-original-prompt-v1"
+  },
+  "template_sha256": "1ab69ee50672ac3f68427731142e5fe30b882af7a2c9efb2879fddd757184684"
+}

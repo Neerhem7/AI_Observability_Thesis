@@ -1,0 +1,75 @@
+{
+  "by_task": {
+    "QA": {
+      "input_tokens": 448,
+      "output_tokens": 43,
+      "reconciled_cost": 0.001326,
+      "requests": 1,
+      "requests_without_usage": 0,
+      "succeeded": 1
+    }
+  },
+  "cumulative_validation_ledger": {
+    "attempts_used": 1,
+    "billing_confirmed_cost": null,
+    "billing_note": "no billing data is available to the runner; worst-case amounts stay charged until a documented billing reconciliation replaces them",
+    "committed_upper_bound": 0.001326,
+    "confirmed_usage_cost": 0.001326,
+    "entries": 5,
+    "head_sha256": "895908f3f2714ad1a36a9ac233a4e7746d41f7f00a555943909187174c16fa46",
+    "ledger_version": "validation-budget-ledger-v1",
+    "limits": {
+      "max_attempts": 1,
+      "max_cost": 0.1,
+      "max_sources": 1
+    },
+    "outstanding_reservations": 0,
+    "remaining_attempts": 0,
+    "remaining_budget": 0.098674,
+    "remaining_sources": 0,
+    "runs": {
+      "hybrid_validation_real_20261215T232551Z_c940e5": {
+        "attempts_used": 1,
+        "committed_upper_bound": 0.001326
+      }
+    },
+    "settled_without_usage_bound": 0.0,
+    "unique_sources_reserved": 1,
+    "unique_sources_succeeded": 1,
+    "usage_derived_cost": 0.001326,
+    "worst_case_reservation": 0.0,
+    "worst_case_total": 0.001326
+  },
+  "entries": [
+    {
+      "attempt_bound": 0.045118000000000005,
+      "attempts": 1,
+      "note": "",
+      "reported_cost": 0.001326,
+      "request_id": "req_87cdf242ce26aa7a502429b4",
+      "unreconciled_attempts": 0
+    }
+  ],
+  "ledger": {
+    "attempts_used": 1,
+    "committed_upper_bound": 0.001326,
+    "max_cost": 0.1,
+    "max_requests": 1,
+    "reconciled_cost": 0.001326,
+    "remaining_budget": 0.098674,
+    "unreconciled_bound": 0.0
+  },
+  "note": "reconciled_cost = provider-reported usage x configured prices; unreconciled_bound = conservative bound charged for attempts without reported usage (they may or may not have been billed)",
+  "pricing": {
+    "applies_to_model": "gpt-6.2-sol",
+    "currency": "USD",
+    "effective_date": null,
+    "input_per_1k_tokens": 0.002,
+    "input_per_1m_tokens": 2.0,
+    "notes": "cached input (0.10/1M) is not used for cost: cost is an upper bound if caching occurs; no data residency surcharge assumed",
+    "output_per_1k_tokens": 0.01,
+    "output_per_1m_tokens": 10.0,
+    "retrieved": "2026-12-14",
+    "source": "https://developers.openai.com/api/docs/pricing (Standard, short context; retrieved 2026-12-14)"
+  }
+}

@@ -1,0 +1,2 @@
+# Optional: local human annotation app (Milestone 7N). Runs on 127.0.0.1 only; no network use.
+streamlit>=1.40,<2

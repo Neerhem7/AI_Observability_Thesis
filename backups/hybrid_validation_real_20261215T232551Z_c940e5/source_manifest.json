@@ -1,0 +1,32 @@
+{
+  "full_pilot_manifest_sha256": "f32d27643f35f952f4aa18161d8f9a77a782a2f610aafc7fc2fa779808082f87",
+  "isolation": {
+    "full_pilot_items_checked": 180,
+    "in_full_pilot_context_groups": false,
+    "in_full_pilot_sources": false
+  },
+  "items": [
+    {
+      "context_group": "ac29a74d4c832082",
+      "official_split": "train",
+      "pilot_partition": "outside_pilot",
+      "prompt_sha256": "7415b151aa37a9070d3205ff52edac2f9077966a1652a4d1b60011f8e342d5b8",
+      "slot": 0,
+      "source_corpus": "MARCO",
+      "source_id": "15384",
+      "task_type": "QA"
+    }
+  ],
+  "mode": "validation",
+  "n_items": 1,
+  "official_test_sources_used": 0,
+  "partition_counts_sources": {
+    "QA": {
+      "outside_pilot": 1
+    }
+  },
+  "prompt_version": "ragtruth-original-prompt-v1",
+  "seed": 42,
+  "selection_method": "fixed source id (approved by the user): official-train QA source 15384; verified at plan time to be outside the full pilot plan's sources AND context groups. Uses only source ids and prompt-context hashes: no label, span, response or score is read.",
+  "spec_version": "hybrid-pilot-spec-v1"
+}

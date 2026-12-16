@@ -1,0 +1,1 @@
+SIMULATED DATA. Produced by src.experiments.hybrid.run_mock with MockProvider only. No language model was called, no tokens or costs are real, and nothing here may be used as an observation or mixed with real telemetry. Timestamps come from a fake clock that starts at 2000-01-01T00:00:00Z.

@@ -1,0 +1,364 @@
+{
+  "analysis_version": "qasper-baseline-analysis-v1",
+  "run_id": "qasper_baseline_20261216T180345Z_ce3a07",
+  "api_calls_made": 0,
+  "inputs_sha256": {
+    "results/experiments/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/approval.json": "30a186f70ca5b8180cfc0b909868b9854c79ce9b9d327dd3d77a0112465690b6",
+    "results/experiments/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/attempt_ledger.jsonl": "4bd90dcaedffbc38edbbcaed68e2e00ed0ce377210109e64bec93d767fae8ec7",
+    "results/experiments/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/budget_summary.json": "f087f52f2ba51f2d74fc911b5fbe38415b3784f53b371db15f722ee64663cfe0",
+    "results/experiments/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/qa_records.jsonl": "fc0dc4c5226eb66c48f19cbf54f6c146e4d6d3b9ec2002ebe9943e377eef4f97",
+    "results/experiments/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/run_metadata.json": "5e8170a0cc7766296ede8f1c3e36a8a9e97834d2db76070373a960dcdf5dcd60",
+    "results/experiments/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/summary.json": "6f49bd589b1d655ed7d77ccc94666af3005606e284e9571ebf58d789a6f731e3",
+    "results/evaluations/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/answer_type_breakdown.csv": "d7989c44d1f478c1f40b9e424409b86dd8d4b405029b25f0aa8aeb2cf1a1500f",
+    "results/evaluations/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/evaluation_metadata.json": "57bcbc531c897c1fac1045e3ac3d90289078f02eb44a9c1b134021bf2ddf8c43",
+    "results/evaluations/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/evaluation_records.jsonl": "131d38d813f0f72bca191f9b3b6c391db991aa8c4f794e0884005b2dae9c5eab",
+    "results/evaluations/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/evaluation_report.md": "a60271d0e9ec3d0d58386280109989705ed3c013f5b77118ccd73f41f7e306b7",
+    "results/evaluations/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/evaluation_results_long.jsonl": "55dc61124648c76455cefa1404483d31905731e0c6b3bf98134b00fadb1412df",
+    "results/evaluations/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/evaluation_summary.json": "9ff5c88f11bc6dcd1604750a2017fa1ae2c89ed006c0b9c4e4e8b9053a4c6597",
+    "results/evaluations/qasper/baseline/qasper_baseline_20261216T180345Z_ce3a07/evidence_evaluation_summary.json": "7f2f9cd0aa42bfefceab2bceea6f9c4cd96c7088ec4b00f6e614366cbfb56a6a",
+    "data/processed/qasper/pilot/qasper_validation_questions.jsonl": "6ad14802502cf100cda2ad10ce5f80aea6d2b4f37217a81be27adbe625330710",
+    "data/processed/qasper/pilot/qasper_validation_papers.jsonl": "fd3afbb52431991c1a3952970c8ad6542ea6cb34dfc2ad3f1a396c0832f617c1"
+  },
+  "dataset": {
+    "name": "QASPER",
+    "revision": "06806e4608976fc2fac0a090ac425d5b2b29caf4",
+    "split": "validation",
+    "questions": 78,
+    "papers": 20
+  },
+  "model": {
+    "model": "gpt-6.2-sol",
+    "max_output_tokens": 1664,
+    "temperature": null
+  },
+  "point_estimates": {
+    "answer_f1_answered": 0.33317013408815604,
+    "evidence_f1_answered": 0.564625850340136,
+    "answer_f1_strict": 0.32889872211266685,
+    "evidence_f1_strict": 0.5573870573870574
+  },
+  "official_evaluate": {
+    "strict_78": {
+      "Answer F1": 0.3288987221126668,
+      "Answer F1 by type": {
+        "extractive": 0.3747481582486255,
+        "abstractive": 0.2344928396239761,
+        "boolean": 0.2084733893557423,
+        "none": 0.4444444444444444
+      },
+      "Evidence F1": 0.5573870573870574,
+      "Missing predictions": 1
+    },
+    "answered_77": {
+      "Answer F1": 0.333170134088156,
+      "Answer F1 by type": {
+        "extractive": 0.3747481582486255,
+        "abstractive": 0.2344928396239761,
+        "boolean": 0.2084733893557423,
+        "none": 0.4444444444444444
+      },
+      "Evidence F1": 0.5646258503401361,
+      "Missing predictions": 0
+    },
+    "strict_78_without_gold_whitespace_normalisation": {
+      "Answer F1": 0.3288987221126668,
+      "Answer F1 by type": {
+        "extractive": 0.3747481582486255,
+        "abstractive": 0.2344928396239761,
+        "boolean": 0.2084733893557423,
+        "none": 0.4444444444444444
+      },
+      "Evidence F1": 0.5573870573870574,
+      "Missing predictions": 1
+    }
+  },
+  "bootstrap": {
+    "answered": {
+      "answer_f1": {
+        "metric": "answer_f1_answered",
+        "n_questions": 77,
+        "n_papers": 20,
+        "point_estimate": 0.3331701340881561,
+        "ci_low": 0.27345702201527977,
+        "ci_high": 0.39587639777080336,
+        "ci_level": 0.95,
+        "bootstrap_se": 0.03131678633082739,
+        "bootstrap_mean": 0.3331851219691803,
+        "replicates": 10000,
+        "seed": 42,
+        "unit": "paper",
+        "method": "percentile"
+      },
+      "evidence_f1": {
+        "metric": "evidence_f1_answered",
+        "n_questions": 77,
+        "n_papers": 20,
+        "point_estimate": 0.5646258503401359,
+        "ci_low": 0.4461839530332681,
+        "ci_high": 0.6719461697722567,
+        "ci_level": 0.95,
+        "bootstrap_se": 0.05737172593767154,
+        "bootstrap_mean": 0.5640547924271231,
+        "replicates": 10000,
+        "seed": 42,
+        "unit": "paper",
+        "method": "percentile"
+      }
+    },
+    "strict": {
+      "answer_f1": {
+        "metric": "answer_f1_strict",
+        "n_questions": 78,
+        "n_papers": 20,
+        "point_estimate": 0.3288987221126669,
+        "ci_low": 0.26877247306752483,
+        "ci_high": 0.3914923242967862,
+        "ci_level": 0.95,
+        "bootstrap_se": 0.03122515527455159,
+        "bootstrap_mean": 0.32868831936086285,
+        "replicates": 10000,
+        "seed": 42,
+        "unit": "paper",
+        "method": "percentile"
+      },
+      "evidence_f1": {
+        "metric": "evidence_f1_strict",
+        "n_questions": 78,
+        "n_papers": 20,
+        "point_estimate": 0.5573870573870573,
+        "ci_low": 0.4395833333333333,
+        "ci_high": 0.6634173669467787,
+        "ci_level": 0.95,
+        "bootstrap_se": 0.05668068585313824,
+        "bootstrap_mean": 0.5563977710654973,
+        "replicates": 10000,
+        "seed": 42,
+        "unit": "paper",
+        "method": "percentile"
+      }
+    }
+  },
+  "question_level_bootstrap_for_comparison_answered_77": {
+    "answer_f1": [
+      0.26908789984810405,
+      0.401088663346736
+    ],
+    "evidence_f1": [
+      0.47544836116264705,
+      0.6515769944341371
+    ]
+  },
+  "quality": {
+    "answer_precision": 0.30908500102180064,
+    "answer_recall": 0.4909118506480488,
+    "answer_exact_match": 0.06493506493506493,
+    "yes_no_questions": 7,
+    "yes_no_precision": 0.17772478556640045,
+    "yes_no_recall": 0.7142857142857143,
+    "yes_no_answer_f1": 0.20847338935574228,
+    "yes_no_polarity_agreement": {
+      "n": 6,
+      "agreement": 0.8333333333333334
+    },
+    "evidence_precision": 0.5375541125541126,
+    "evidence_recall": 0.6536796536796537,
+    "evidence_match_status": {
+      "exact_match": 51,
+      "no_match": 12,
+      "no_predicted_evidence": 5,
+      "reference_evidence_unavailable": 9
+    },
+    "answer_f1_by_type": {
+      "abstractive": {
+        "n": 13,
+        "answer_f1": 0.24192838343583395
+      },
+      "extractive": {
+        "n": 27,
+        "answer_f1": 0.3998173568762172
+      },
+      "mixed": {
+        "n": 24,
+        "answer_f1": 0.34394370745725467
+      },
+      "unanswerable": {
+        "n": 6,
+        "answer_f1": 0.3333333333333333
+      },
+      "yes_no": {
+        "n": 7,
+        "answer_f1": 0.20847338935574228
+      }
+    }
+  },
+  "operational": {
+    "provider_calls": 78,
+    "intents": 78,
+    "settlements": 78,
+    "successful": 77,
+    "failed": 1,
+    "retries": 0,
+    "latency_ms": {
+      "n": 77,
+      "median": 2587.5615410041064,
+      "p95": 4446.282499993686,
+      "max": 8119.75404099212,
+      "mean": 2797.963529767381
+    },
+    "output_tokens": {
+      "n": 77,
+      "median": 136,
+      "p95": 302,
+      "max": 393,
+      "total": 11700
+    },
+    "input_tokens": {
+      "median": 4899,
+      "max": 8756,
+      "total": 379670
+    },
+    "finish_reasons": {
+      "completed": 77
+    },
+    "json_valid": 77,
+    "not_answerable_claims": 8,
+    "cost_usd_ledger": 0.8763399999999996,
+    "cost_usd_recomputed_from_usage": 0.8763399999999996,
+    "cost_usd_budget_summary": 0.87634,
+    "uncertain": [],
+    "stop_reason": null
+  },
+  "quote_not_found_candidates": [
+    {
+      "question_id": "ef7212075e80bf35b7889dc8dd52fcbae0d1400a",
+      "paper_id": "1806.05504",
+      "quote_excerpt": "Current available ELS's are still not sufficiently effective, \u2026",
+      "found_verbatim_in": [
+        "abstract"
+      ],
+      "classification": "verbatim quote from the abstract (not fabricated)"
+    },
+    {
+      "question_id": "7ae38f51243cb80b16a1df14872b72a1f8a2048f",
+      "paper_id": "1904.04358",
+      "quote_excerpt": "Our best models achieve an average accuracy of \u2026",
+      "found_verbatim_in": [
+        "abstract"
+      ],
+      "classification": "verbatim quote from the abstract (not fabricated)"
+    },
+    {
+      "question_id": "a9337636b52de375c852682a2561af2c1db5ec63",
+      "paper_id": "1801.02073",
+      "quote_excerpt": "An indexing-based method for the creation of a \u2026",
+      "found_verbatim_in": [
+        "abstract"
+      ],
+      "classification": "verbatim quote from the abstract (not fabricated)"
+    }
+  ],
+  "predicted_quotes_total": 162,
+  "checks": [
+    {
+      "check": "78 planned question ids, unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "qa_records: one per planned question, no extras",
+      "passed": true,
+      "detail": 78
+    },
+    {
+      "check": "evaluation_records: one per planned question, no extras",
+      "passed": true,
+      "detail": 78
+    },
+    {
+      "check": "all planned questions in the validation split",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no mock records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20 papers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "77 successful generations, 1 failure",
+      "passed": true,
+      "detail": [
+        "8d4ac4afbf5b14f412171729ceb5e822afcfa3f4"
+      ]
+    },
+    {
+      "check": "the failure is HTTP 503 server_error, 1 attempt, no response text, no usage",
+      "passed": true,
+      "detail": {
+        "question_id": "8d4ac4afbf5b14f412171729ceb5e822afcfa3f4",
+        "error": "InternalServerError: Error code: 503 - Our servers are currently overloaded. Please try again later."
+      }
+    },
+    {
+      "check": "the 503 question is not scored by the project evaluator (skipped_no_response, scores null, not format-invalid)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "per-question Answer-F1 and Evidence-F1 match an independent official re-scoring",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "official evaluate() counts exactly 1 missing prediction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "re-scored means equal the official evaluate() aggregates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "77-question means equal evaluation_summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "strict mean = answered sum / 78 (the 503 contributes exactly 0)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "precision/recall means equal evaluation_summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "1 intent and 1 settlement per question; calls = 78; no retries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ledger tokens equal qa_records tokens",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "cost: ledger = recomputed from usage x price = budget summary",
+      "passed": true,
+      "detail": 0.87634
+    },
+    {
+      "check": "503 settled with charge 0.0 and status failed_http_error",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "all_checks_passed": true
+}

@@ -1,0 +1,94 @@
+%*************************************
+% GISMA Thesis Title Page Formatting Package
+% (adapted from the UQ thesis title template, 2018/03/19 v.01)
+%*************************************
+\ProvidesPackage{StylesAndSettings/uqtitle}[2026/12/16 v.02 GISMA M599 title page]
+\RequirePackage{graphicx}
+\RequirePackage{longtable}
+\RequirePackage{array}
+\RequirePackage{titling}   % provides \thetitle, \theauthor, \thedate
+
+%*************************************
+% Storing commands and defaults
+%*************************************
+\newcommand*{\currentdegrees}[1]{\gdef\@currentdegrees{#1}}
+\newcommand*{\@currentdegrees}{Master in AI, Data Science and Digital Business}
+
+\newcommand*{\school}[1]{\gdef\@school{#1}}
+\newcommand*{\@school}{GISMA University of Applied Sciences}
+
+\newcommand*{\studentnumber}[1]{\gdef\@studentnumber{#1}}
+\newcommand*{\@studentnumber}{GH1046315}
+
+\newcommand*{\modulecode}[1]{\gdef\@modulecode{#1}}
+\newcommand*{\@modulecode}{M599 Master's Thesis}
+
+\newcommand*{\moduletitle}[1]{\gdef\@moduletitle{#1}}
+\newcommand*{\@moduletitle}{M599 Master's Thesis (WS0926)}
+
+\newcommand*{\supervisor}[1]{\gdef\@supervisor{#1}}
+\newcommand*{\@supervisor}{Muhammad Tanveer}
+
+%*************************************
+% Title page layout
+%*************************************
+\renewcommand*{\maketitle}{%
+\begin{titlepage}
+\thispagestyle{empty}
+\rmfamily
+\noindent
+\vfill
+% University logo: put the file in StylesAndSettings/ (e.g. gismalogo.png or .pdf).
+\IfFileExists{./StylesAndSettings/gismalogo.png}{\def\@haslogo{1}}{%
+  \IfFileExists{./StylesAndSettings/gismalogo.pdf}{\def\@haslogo{1}}{%
+    \IfFileExists{./StylesAndSettings/gismalogo.jpg}{\def\@haslogo{1}}{\def\@haslogo{0}}}}
+\begin{center}
+  \if1\@haslogo
+    \includegraphics[width=.65\textwidth]{./StylesAndSettings/gismalogo}
+  \else
+    \fbox{\parbox[c][2.5cm][c]{.6\textwidth}{\centering\small Upload \texttt{StylesAndSettings/gismalogo.png}}}
+  \fi
+\end{center}
+
+\vspace{24pt}
+
+\begin{center}
+  \Huge\bfseries \thetitle
+\end{center}
+
+\begin{center}
+  \Large \theauthor \\
+  \@currentdegrees{}
+\end{center}
+
+\begin{longtable}{>{\bfseries}p{4cm} p{8cm}}
+\hline
+\textbf{Field} & \textbf{Information} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Field} & \textbf{Information} \\
+\hline
+\endhead
+\hline
+\endfoot
+\hline
+\endlastfoot
+Student Number & \@studentnumber \\
+Assessment Title & \thetitle \\
+Module Code & \@modulecode \\
+Module Title & \@moduletitle \\
+Supervisor & \@supervisor \\
+Date Submitted & \thedate \\
+\end{longtable}
+
+\vspace{40pt}
+
+\begin{center}
+\small
+\textit{By submitting this assignment, I declare that all material in this assessment is my own work except where there is clear acknowledgement and appropriate reference to the work of others.
+I fully understand that the unacknowledged inclusion of another person's writings or ideas or works in this work may be considered plagiarism and that, should a formal investigation process confirm the allegation, I would be subject to the penalties associated with plagiarism, as per \@school's regulations for academic misconduct.\\[4pt]
+\thedate}
+\end{center}
+\end{titlepage}
+}

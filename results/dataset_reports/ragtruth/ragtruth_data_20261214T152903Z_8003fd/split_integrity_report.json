@@ -1,0 +1,467 @@
+{
+  "official_splits": [
+    "test",
+    "train"
+  ],
+  "split_unit": "source instance: all 6 responses to one source share a split (checked below)",
+  "validation_split": "none supplied officially. The official baseline code carves a dev set of 50 source_ids per task from train (random.seed(2024)); that is code, not a released split, and is not created here.",
+  "per_split": {
+    "test": {
+      "sources": 450,
+      "responses": 2700,
+      "sources_by_task": {
+        "Summary": 150,
+        "Data2txt": 150,
+        "QA": 150
+      },
+      "responses_by_task": {
+        "Summary": 900,
+        "Data2txt": 900,
+        "QA": 900
+      },
+      "responses_by_model": {
+        "gpt-4-0613": 450,
+        "gpt-3.5-turbo-0613": 450,
+        "mistral-7B-instruct": 450,
+        "llama-2-7b-chat": 450,
+        "llama-2-13b-chat": 450,
+        "llama-2-70b-chat": 450
+      }
+    },
+    "train": {
+      "sources": 2515,
+      "responses": 15090,
+      "sources_by_task": {
+        "Summary": 793,
+        "Data2txt": 883,
+        "QA": 839
+      },
+      "responses_by_task": {
+        "Summary": 4758,
+        "Data2txt": 5298,
+        "QA": 5034
+      },
+      "responses_by_model": {
+        "gpt-4-0613": 2515,
+        "gpt-3.5-turbo-0613": 2515,
+        "mistral-7B-instruct": 2515,
+        "llama-2-7b-chat": 2515,
+        "llama-2-13b-chat": 2515,
+        "llama-2-70b-chat": 2515
+      }
+    }
+  },
+  "paper_test_design": {
+    "claim": "450 test instances, 150 per task (paper Sec. 5.2)",
+    "observed_test_sources_by_task": {
+      "Summary": 150,
+      "Data2txt": 150,
+      "QA": 150
+    },
+    "matches": true
+  },
+  "sources_with_mixed_response_splits": [],
+  "sources_without_responses": [],
+  "responses_per_source": {
+    "6": 2965
+  },
+  "distinct_models_per_source": {
+    "6": 2965
+  },
+  "responses_whose_split_differs_from_source": 0,
+  "content_duplicates_between_sources": {
+    "prompt": {
+      "duplicate_groups": 1,
+      "sources_in_groups": 2,
+      "cross_split_groups": 0,
+      "examples": [
+        [
+          "12084",
+          "12085"
+        ]
+      ],
+      "cross_split_examples": []
+    },
+    "source_info": {
+      "duplicate_groups": 1,
+      "sources_in_groups": 2,
+      "cross_split_groups": 0,
+      "examples": [
+        [
+          "12084",
+          "12085"
+        ]
+      ],
+      "cross_split_examples": []
+    },
+    "summary_article": {
+      "duplicate_groups": 1,
+      "sources_in_groups": 2,
+      "cross_split_groups": 0,
+      "examples": [
+        [
+          "12084",
+          "12085"
+        ]
+      ],
+      "cross_split_examples": []
+    },
+    "d2t_business": {
+      "duplicate_groups": 1,
+      "sources_in_groups": 2,
+      "cross_split_groups": 0,
+      "examples": [
+        [
+          "14041",
+          "14218"
+        ]
+      ],
+      "cross_split_examples": []
+    },
+    "qa_question": {
+      "duplicate_groups": 0,
+      "sources_in_groups": 0,
+      "cross_split_groups": 0,
+      "examples": [],
+      "cross_split_examples": []
+    },
+    "qa_passages": {
+      "duplicate_groups": 0,
+      "sources_in_groups": 0,
+      "cross_split_groups": 0,
+      "examples": [],
+      "cross_split_examples": []
+    }
+  },
+  "identical_responses": {
+    "duplicate_groups": 5,
+    "responses_in_groups": 243,
+    "groups_within_one_source": 2,
+    "cross_split_groups": 1,
+    "groups_with_conflicting_derived_label": 0,
+    "groups_with_conflicting_quality": 2,
+    "groups": [
+      {
+        "text_preview": "Unable to answer based on given passages.",
+        "n": 235,
+        "sources": 170,
+        "splits": {
+          "test": 26,
+          "train": 209
+        },
+        "quality": {
+          "incorrect_refusal": 128,
+          "good": 107
+        },
+        "derived_hallucination": {
+          "False": 235
+        },
+        "models": {
+          "mistral-7B-instruct": 75,
+          "gpt-3.5-turbo-0613": 100,
+          "gpt-4-0613": 60
+        }
+      },
+      {
+        "text_preview": "The National Weather Service predicts tornadoes, fierce winds, and severe thunderstorms with large h",
+        "n": 2,
+        "sources": 2,
+        "splits": {
+          "train": 2
+        },
+        "quality": {
+          "good": 2
+        },
+        "derived_hallucination": {
+          "False": 2
+        },
+        "models": {
+          "llama-2-70b-chat": 2
+        }
+      },
+      {
+        "text_preview": "Based on the given passages, the dog breed associated with the Canary Islands is the Perro de Presa ",
+        "n": 2,
+        "sources": 1,
+        "splits": {
+          "train": 2
+        },
+        "quality": {
+          "good": 2
+        },
+        "derived_hallucination": {
+          "False": 2
+        },
+        "models": {
+          "mistral-7B-instruct": 1,
+          "llama-2-13b-chat": 1
+        }
+      },
+      {
+        "text_preview": "The passages do not contain the necessary information to answer the question. Unable to answer based",
+        "n": 2,
+        "sources": 2,
+        "splits": {
+          "train": 2
+        },
+        "quality": {
+          "incorrect_refusal": 1,
+          "good": 1
+        },
+        "derived_hallucination": {
+          "False": 2
+        },
+        "models": {
+          "gpt-3.5-turbo-0613": 2
+        }
+      },
+      {
+        "text_preview": "Republicans use a combination of winner-take-all and proportional allocation to allocate delegates i",
+        "n": 2,
+        "sources": 1,
+        "splits": {
+          "test": 2
+        },
+        "quality": {
+          "good": 2
+        },
+        "derived_hallucination": {
+          "False": 2
+        },
+        "models": {
+          "gpt-4-0613": 1,
+          "gpt-3.5-turbo-0613": 1
+        }
+      }
+    ],
+    "normalised_duplicate_groups": 5,
+    "normalised_cross_split_groups": 1
+  },
+  "near_duplicate_sources": {
+    "method": "word 8-gram shingle containment >= 0.5 (same task; QA passages, Summary article, Data2txt review texts)",
+    "pairs": 20,
+    "cross_split_pairs": 3,
+    "examples": [
+      {
+        "source_ids": [
+          "12084",
+          "12085"
+        ],
+        "task_type": "Summary",
+        "containment": 1.0,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "15630",
+          "15632"
+        ],
+        "task_type": "Summary",
+        "containment": 0.903,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "13880",
+          "13955"
+        ],
+        "task_type": "Summary",
+        "containment": 0.761,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11892",
+          "15653"
+        ],
+        "task_type": "Summary",
+        "containment": 0.7311,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11911",
+          "15812"
+        ],
+        "task_type": "Summary",
+        "containment": 0.7115,
+        "splits": [
+          "test",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11398",
+          "12027"
+        ],
+        "task_type": "Summary",
+        "containment": 0.7097,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11915",
+          "12086"
+        ],
+        "task_type": "Summary",
+        "containment": 0.6999,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "12050",
+          "15771"
+        ],
+        "task_type": "Summary",
+        "containment": 0.6827,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "14633",
+          "14850"
+        ],
+        "task_type": "Data2txt",
+        "containment": 0.6525,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11911",
+          "15823"
+        ],
+        "task_type": "Summary",
+        "containment": 0.6208,
+        "splits": [
+          "test",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11333",
+          "15786"
+        ],
+        "task_type": "Summary",
+        "containment": 0.5885,
+        "splits": [
+          "train",
+          "test"
+        ]
+      },
+      {
+        "source_ids": [
+          "14426",
+          "15272"
+        ],
+        "task_type": "QA",
+        "containment": 0.568,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "15629",
+          "15630"
+        ],
+        "task_type": "Summary",
+        "containment": 0.565,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "15629",
+          "15632"
+        ],
+        "task_type": "Summary",
+        "containment": 0.565,
+        "splits": [
+          "train",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "15181",
+          "15272"
+        ],
+        "task_type": "QA",
+        "containment": 0.5621,
+        "splits": [
+          "train",
+          "train"
+        ]
+      }
+    ],
+    "cross_split_examples": [
+      {
+        "source_ids": [
+          "11911",
+          "15812"
+        ],
+        "task_type": "Summary",
+        "containment": 0.7115,
+        "splits": [
+          "test",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11911",
+          "15823"
+        ],
+        "task_type": "Summary",
+        "containment": 0.6208,
+        "splits": [
+          "test",
+          "train"
+        ]
+      },
+      {
+        "source_ids": [
+          "11333",
+          "15786"
+        ],
+        "task_type": "Summary",
+        "containment": 0.5885,
+        "splits": [
+          "train",
+          "test"
+        ]
+      }
+    ]
+  },
+  "near_duplicate_note": "Pairs above the threshold were inspected for the pinned release: the cross-split ones are different CNN articles about the same news story that reuse background paragraphs (CNN practice), i.e. topically related records, not duplicates. They are reported, not removed; the official split is kept.",
+  "note": "Generic responses (e.g. the refusal string requested by the QA prompt) are expected to repeat across sources; they share no source content and are not leakage. Source-level relatedness is what matters for split integrity."
+}

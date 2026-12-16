@@ -1,0 +1,129 @@
+{
+  "run_id": "ragtruth_data_20261214T152903Z_8003fd",
+  "pipeline_version": "ragtruth-preprocess-v1",
+  "started_at": "2026-12-14T15:28:54.167171+00:00",
+  "finished_at": "2026-12-14T15:29:04.301884+00:00",
+  "command": "python -m src.data.ragtruth.pipeline preprocess",
+  "source": {
+    "repo": "https://github.com/ParticleMedia/RAGTruth",
+    "release_tag": "v1.1",
+    "commit": "a7e058e092713a9fe080ca36b50e23b9f8bd0f5d"
+  },
+  "input_files_sha256": {
+    "response.jsonl": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+    "source_info.jsonl": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b"
+  },
+  "raw_integrity_before": {
+    "files": {
+      "response.jsonl": {
+        "present": true,
+        "required": true,
+        "sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+        "size_bytes": 21458735,
+        "problems": []
+      },
+      "source_info.jsonl": {
+        "present": true,
+        "required": true,
+        "sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+        "size_bytes": 15117971,
+        "problems": []
+      },
+      "docs/LICENSE": {
+        "present": true,
+        "required": true,
+        "sha256": "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244",
+        "size_bytes": 1071,
+        "problems": []
+      },
+      "docs/README.md": {
+        "present": true,
+        "required": true,
+        "sha256": "130871914cf9ca4bea6db6cdbf1239908a0fdce66e806383cfbc1fc18e720e8b",
+        "size_bytes": 20918,
+        "problems": []
+      },
+      "docs/niu-etal-2024-ragtruth.pdf": {
+        "present": true,
+        "required": false,
+        "sha256": "17afb377ca5ea8cf672efa9a95fca5889713e94c6fd0355f89f8e01651ddfd4d",
+        "size_bytes": 1020530,
+        "problems": []
+      }
+    },
+    "missing": [],
+    "mismatch": [],
+    "manifest_present": true,
+    "ok": true
+  },
+  "raw_integrity_after": {
+    "files": {
+      "response.jsonl": {
+        "present": true,
+        "required": true,
+        "sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+        "size_bytes": 21458735,
+        "problems": []
+      },
+      "source_info.jsonl": {
+        "present": true,
+        "required": true,
+        "sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+        "size_bytes": 15117971,
+        "problems": []
+      },
+      "docs/LICENSE": {
+        "present": true,
+        "required": true,
+        "sha256": "b7fd7d6bdfe0cbba63c63a310914beb4a4acb8bf08da73849219f45385f5b244",
+        "size_bytes": 1071,
+        "problems": []
+      },
+      "docs/README.md": {
+        "present": true,
+        "required": true,
+        "sha256": "130871914cf9ca4bea6db6cdbf1239908a0fdce66e806383cfbc1fc18e720e8b",
+        "size_bytes": 20918,
+        "problems": []
+      },
+      "docs/niu-etal-2024-ragtruth.pdf": {
+        "present": true,
+        "required": false,
+        "sha256": "17afb377ca5ea8cf672efa9a95fca5889713e94c6fd0355f89f8e01651ddfd4d",
+        "size_bytes": 1020530,
+        "problems": []
+      }
+    },
+    "missing": [],
+    "mismatch": [],
+    "manifest_present": true,
+    "ok": true
+  },
+  "processed_dir": "/Users/mehreensajid/Documents/Thesis/AI_Observability_Thesis/data/processed/ragtruth",
+  "processed_files_status": "written",
+  "processed_files_sha256": {
+    "ragtruth_sources.jsonl": "e062db1edaba9bc497a40272bae958be7b06418d27c743d24bec9e00a8c4a854",
+    "ragtruth_responses.jsonl": "3ce5513819a80247818a62e05c9ce1935591358788772c8c5e7680e3bb94fc60",
+    "ragtruth_spans.csv": "8948e3f6c55f1612cdd6d3e48992fa3f8d2b1bb2bc81b4acbe18f9cb0218ade6",
+    "ragtruth_exclusions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "preprocessing_manifest.json": "8112c9788fc12399362f4f5baf04b9734882a3a6f064abec0048943555510e68"
+  },
+  "report_files_sha256": {
+    "download_manifest.json": "7c165e6b84d72812cf0d87966d499165c6ef4abe3af8a8fa59daaee0ac301163",
+    "inspection_report.json": "ab547a91d510bc0bef5d290ca6afc663d5839acac8df1b5c9d85e40e5ae9d847",
+    "inspection_report.md": "bd391a4cb92b52bc06c8d20f547959d71715e1f72379a022032a0162d1180809",
+    "dataset_statistics.json": "38ffea802593456a1ffcc6bcb4f3b36f86690777d0b019e5110db8fddb126a6c",
+    "dataset_statistics.md": "6c9b724025acd682a513658e19f2dff7731c0e14d2b9526225e5c5a810b79adf",
+    "annotation_mapping.json": "f3132c253e30f1e07a980f2666182c399bbf43642cc227d6853b20d1366868de",
+    "annotation_mapping.md": "68cf7436d0f47f6ce01650a4de377e4eaba9579832440c5e0c0f514c5ffd6ba8",
+    "span_integrity_report.json": "094be4fa5db6534812ddeb2cbe81b83fc6bac457e508c0c43ff82356e8d94f4c",
+    "split_integrity_report.json": "6c6d0145a9ead705d0e748f9a1a43186b4fe175ca04e6c8126ca9accfa5a63c0",
+    "exclusion_report.json": "d5272e2b6c42a5ec1ee7ff10b1e54249644ae9b510edcf35fc1e3ed5084e5645",
+    "official_statistics_check.json": "fc42fea79d57e5f049cda5e00d66fd568809fe4e182dac1fe43aa9f4044d0208",
+    "validation.json": "7af78c9879ce9a89ac38d3ff215ff30626a88aa6c89473ade16a513bd6524793",
+    "hallucination_rate_by_model_task.png": "df13d73c5c7357dbb68670894878309f537a3d3507659e39cf4b1df550a52d7e"
+  },
+  "validation_passed": true,
+  "network_calls_during_preprocess": 0,
+  "llm_or_paid_api_calls": 0
+}

@@ -1,0 +1,333 @@
+{
+  "splits": {
+    "train": {
+      "num_rows (papers)": 888,
+      "column_names": [
+        "id",
+        "title",
+        "abstract",
+        "full_text",
+        "qas",
+        "figures_and_tables"
+      ],
+      "arrow_schema": "id: string\ntitle: string\nabstract: string\nfull_text: struct<section_name: list<item: string>, paragraphs: list<item: list<item: string>>>\n  child 0, section_name: list<item: string>\n      child 0, item: string\n  child 1, paragraphs: list<item: list<item: string>>\n      child 0, item: list<item: string>\n          child 0, item: string\nqas: struct<question: list<item: string>, question_id: list<item: string>, nlp_background: list<item: str (... 439 chars omitted)\n  child 0, question: list<item: string>\n      child 0, item: string\n  child 1, question_id: list<item: string>\n      child 0, item: string\n  child 2, nlp_background: list<item: string>\n      child 0, item: string\n  child 3, topic_background: list<item: string>\n      child 0, item: string\n  child 4, paper_read: list<item: string>\n      child 0, item: string\n  child 5, search_query: list<item: string>\n      child 0, item: string\n  child 6, question_writer: list<item: string>\n      child 0, item: string\n  child 7, answers: list<item: struct<answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string> (... 182 chars omitted)\n      child 0, item: struct<answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: b (... 170 chars omitted)\n          child 0, answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: bool, free_form_ (... 88 chars omitted)\n              child 0, item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: bool, free_form_answer: str (... 76 chars omitted)\n                  child 0, unanswerable: bool\n                  child 1, extractive_spans: list<item: string>\n                      child 0, item: string\n                  child 2, yes_no: bool\n                  child 3, free_form_answer: string\n                  child 4, evidence: list<item: string>\n                      child 0, item: string\n                  child 5, highlighted_evidence: list<item: string>\n                      child 0, item: string\n          child 1, annotation_id: list<item: string>\n              child 0, item: string\n          child 2, worker_id: list<item: string>\n              child 0, item: string\nfigures_and_tables: struct<caption: list<item: string>, file: list<item: string>>\n  child 0, caption: list<item: string>\n      child 0, item: string\n  child 1, file: list<item: string>\n      child 0, item: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"id\": {\"dtype\": \"string\", \"_type\": \"' + 1784",
+      "example_python_types": {
+        "id": "str",
+        "title": "str",
+        "abstract": "str",
+        "full_text": {
+          "section_name": [
+            "str"
+          ],
+          "paragraphs": [
+            [
+              "str"
+            ]
+          ]
+        },
+        "qas": {
+          "question": [
+            "str"
+          ],
+          "question_id": [
+            "str"
+          ],
+          "nlp_background": [
+            "str"
+          ],
+          "topic_background": [
+            "str"
+          ],
+          "paper_read": [
+            "str"
+          ],
+          "search_query": [
+            "str"
+          ],
+          "question_writer": [
+            "str"
+          ],
+          "answers": [
+            {
+              "answer": [
+                {
+                  "unanswerable": "bool",
+                  "extractive_spans": [
+                    "empty"
+                  ],
+                  "yes_no": "NoneType",
+                  "free_form_answer": "str",
+                  "evidence": [
+                    "str"
+                  ],
+                  "highlighted_evidence": [
+                    "str"
+                  ]
+                }
+              ],
+              "annotation_id": [
+                "str"
+              ],
+              "worker_id": [
+                "str"
+              ]
+            }
+          ]
+        },
+        "figures_and_tables": {
+          "caption": [
+            "str"
+          ],
+          "file": [
+            "str"
+          ]
+        }
+      },
+      "example_paper_id": "1909.00694"
+    },
+    "validation": {
+      "num_rows (papers)": 281,
+      "column_names": [
+        "id",
+        "title",
+        "abstract",
+        "full_text",
+        "qas",
+        "figures_and_tables"
+      ],
+      "arrow_schema": "id: string\ntitle: string\nabstract: string\nfull_text: struct<section_name: list<item: string>, paragraphs: list<item: list<item: string>>>\n  child 0, section_name: list<item: string>\n      child 0, item: string\n  child 1, paragraphs: list<item: list<item: string>>\n      child 0, item: list<item: string>\n          child 0, item: string\nqas: struct<question: list<item: string>, question_id: list<item: string>, nlp_background: list<item: str (... 439 chars omitted)\n  child 0, question: list<item: string>\n      child 0, item: string\n  child 1, question_id: list<item: string>\n      child 0, item: string\n  child 2, nlp_background: list<item: string>\n      child 0, item: string\n  child 3, topic_background: list<item: string>\n      child 0, item: string\n  child 4, paper_read: list<item: string>\n      child 0, item: string\n  child 5, search_query: list<item: string>\n      child 0, item: string\n  child 6, question_writer: list<item: string>\n      child 0, item: string\n  child 7, answers: list<item: struct<answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string> (... 182 chars omitted)\n      child 0, item: struct<answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: b (... 170 chars omitted)\n          child 0, answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: bool, free_form_ (... 88 chars omitted)\n              child 0, item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: bool, free_form_answer: str (... 76 chars omitted)\n                  child 0, unanswerable: bool\n                  child 1, extractive_spans: list<item: string>\n                      child 0, item: string\n                  child 2, yes_no: bool\n                  child 3, free_form_answer: string\n                  child 4, evidence: list<item: string>\n                      child 0, item: string\n                  child 5, highlighted_evidence: list<item: string>\n                      child 0, item: string\n          child 1, annotation_id: list<item: string>\n              child 0, item: string\n          child 2, worker_id: list<item: string>\n              child 0, item: string\nfigures_and_tables: struct<caption: list<item: string>, file: list<item: string>>\n  child 0, caption: list<item: string>\n      child 0, item: string\n  child 1, file: list<item: string>\n      child 0, item: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"id\": {\"dtype\": \"string\", \"_type\": \"' + 1784",
+      "example_python_types": {
+        "id": "str",
+        "title": "str",
+        "abstract": "str",
+        "full_text": {
+          "section_name": [
+            "str"
+          ],
+          "paragraphs": [
+            [
+              "str"
+            ]
+          ]
+        },
+        "qas": {
+          "question": [
+            "str"
+          ],
+          "question_id": [
+            "str"
+          ],
+          "nlp_background": [
+            "str"
+          ],
+          "topic_background": [
+            "str"
+          ],
+          "paper_read": [
+            "str"
+          ],
+          "search_query": [
+            "str"
+          ],
+          "question_writer": [
+            "str"
+          ],
+          "answers": [
+            {
+              "answer": [
+                {
+                  "unanswerable": "bool",
+                  "extractive_spans": [
+                    "str"
+                  ],
+                  "yes_no": "NoneType",
+                  "free_form_answer": "str",
+                  "evidence": [
+                    "str"
+                  ],
+                  "highlighted_evidence": [
+                    "str"
+                  ]
+                }
+              ],
+              "annotation_id": [
+                "str"
+              ],
+              "worker_id": [
+                "str"
+              ]
+            }
+          ]
+        },
+        "figures_and_tables": {
+          "caption": [
+            "str"
+          ],
+          "file": [
+            "str"
+          ]
+        }
+      },
+      "example_paper_id": "1912.01214"
+    },
+    "test": {
+      "num_rows (papers)": 416,
+      "column_names": [
+        "id",
+        "title",
+        "abstract",
+        "full_text",
+        "qas",
+        "figures_and_tables"
+      ],
+      "arrow_schema": "id: string\ntitle: string\nabstract: string\nfull_text: struct<section_name: list<item: string>, paragraphs: list<item: list<item: string>>>\n  child 0, section_name: list<item: string>\n      child 0, item: string\n  child 1, paragraphs: list<item: list<item: string>>\n      child 0, item: list<item: string>\n          child 0, item: string\nqas: struct<question: list<item: string>, question_id: list<item: string>, nlp_background: list<item: str (... 439 chars omitted)\n  child 0, question: list<item: string>\n      child 0, item: string\n  child 1, question_id: list<item: string>\n      child 0, item: string\n  child 2, nlp_background: list<item: string>\n      child 0, item: string\n  child 3, topic_background: list<item: string>\n      child 0, item: string\n  child 4, paper_read: list<item: string>\n      child 0, item: string\n  child 5, search_query: list<item: string>\n      child 0, item: string\n  child 6, question_writer: list<item: string>\n      child 0, item: string\n  child 7, answers: list<item: struct<answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string> (... 182 chars omitted)\n      child 0, item: struct<answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: b (... 170 chars omitted)\n          child 0, answer: list<item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: bool, free_form_ (... 88 chars omitted)\n              child 0, item: struct<unanswerable: bool, extractive_spans: list<item: string>, yes_no: bool, free_form_answer: str (... 76 chars omitted)\n                  child 0, unanswerable: bool\n                  child 1, extractive_spans: list<item: string>\n                      child 0, item: string\n                  child 2, yes_no: bool\n                  child 3, free_form_answer: string\n                  child 4, evidence: list<item: string>\n                      child 0, item: string\n                  child 5, highlighted_evidence: list<item: string>\n                      child 0, item: string\n          child 1, annotation_id: list<item: string>\n              child 0, item: string\n          child 2, worker_id: list<item: string>\n              child 0, item: string\nfigures_and_tables: struct<caption: list<item: string>, file: list<item: string>>\n  child 0, caption: list<item: string>\n      child 0, item: string\n  child 1, file: list<item: string>\n      child 0, item: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"id\": {\"dtype\": \"string\", \"_type\": \"' + 1784",
+      "example_python_types": {
+        "id": "str",
+        "title": "str",
+        "abstract": "str",
+        "full_text": {
+          "section_name": [
+            "str"
+          ],
+          "paragraphs": [
+            [
+              "str"
+            ]
+          ]
+        },
+        "qas": {
+          "question": [
+            "str"
+          ],
+          "question_id": [
+            "str"
+          ],
+          "nlp_background": [
+            "str"
+          ],
+          "topic_background": [
+            "str"
+          ],
+          "paper_read": [
+            "str"
+          ],
+          "search_query": [
+            "str"
+          ],
+          "question_writer": [
+            "str"
+          ],
+          "answers": [
+            {
+              "answer": [
+                {
+                  "unanswerable": "bool",
+                  "extractive_spans": [
+                    "str"
+                  ],
+                  "yes_no": "NoneType",
+                  "free_form_answer": "str",
+                  "evidence": [
+                    "str"
+                  ],
+                  "highlighted_evidence": [
+                    "str"
+                  ]
+                }
+              ],
+              "annotation_id": [
+                "str"
+              ],
+              "worker_id": [
+                "str"
+              ]
+            }
+          ]
+        },
+        "figures_and_tables": {
+          "caption": [
+            "str"
+          ],
+          "file": [
+            "str"
+          ]
+        }
+      },
+      "example_paper_id": "1911.10742"
+    }
+  },
+  "features": {
+    "id": "string",
+    "title": "string",
+    "abstract": "string",
+    "full_text": {
+      "section_name": {
+        "__list_of__": "string"
+      },
+      "paragraphs": {
+        "__list_of__": {
+          "__list_of__": "string"
+        }
+      }
+    },
+    "qas": {
+      "question": {
+        "__list_of__": "string"
+      },
+      "question_id": {
+        "__list_of__": "string"
+      },
+      "nlp_background": {
+        "__list_of__": "string"
+      },
+      "topic_background": {
+        "__list_of__": "string"
+      },
+      "paper_read": {
+        "__list_of__": "string"
+      },
+      "search_query": {
+        "__list_of__": "string"
+      },
+      "question_writer": {
+        "__list_of__": "string"
+      },
+      "answers": {
+        "__list_of__": {
+          "answer": {
+            "__list_of__": {
+              "unanswerable": "bool",
+              "extractive_spans": {
+                "__list_of__": "string"
+              },
+              "yes_no": "bool",
+              "free_form_answer": "string",
+              "evidence": {
+                "__list_of__": "string"
+              },
+              "highlighted_evidence": {
+                "__list_of__": "string"
+              }
+            }
+          },
+          "annotation_id": {
+            "__list_of__": "string"
+          },
+          "worker_id": {
+            "__list_of__": "string"
+          }
+        }
+      }
+    },
+    "figures_and_tables": {
+      "caption": {
+        "__list_of__": "string"
+      },
+      "file": {
+        "__list_of__": "string"
+      }
+    }
+  },
+  "features_identical_across_splits": true,
+  "fields_not_mapped_by_preprocessing": []
+}

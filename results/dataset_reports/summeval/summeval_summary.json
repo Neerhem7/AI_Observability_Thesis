@@ -1,0 +1,863 @@
+{
+  "context": {
+    "created_at": "2026-12-13T06:37:26.569055+00:00",
+    "source_repo": "https://github.com/Yale-LILY/SummEval",
+    "source_repo_commit": "81b59ad53d63cb6009764240853c91235a44e238",
+    "annotations_url": "https://storage.googleapis.com/sfr-summarization-repo-research/model_annotations.aligned.jsonl",
+    "annotations_sha256": "f0d4166e0cdeb439b387c4449634b067b7e9f721b9ef4c2b722f6b7550d3d6ab",
+    "dimensions": [
+      "coherence",
+      "consistency",
+      "fluency",
+      "relevance"
+    ],
+    "rating_scale": [
+      1,
+      5
+    ]
+  },
+  "counts": {
+    "raw_lines": 1600,
+    "summary_records": 1600,
+    "excluded_lines": 0,
+    "exclusions_by_reason": {},
+    "documents": 100,
+    "documents_with_text": 100,
+    "systems": 16,
+    "annotations": {
+      "expert": 4800,
+      "crowd": 8000
+    },
+    "individual_ratings": {
+      "expert": 19200,
+      "crowd": 32000
+    },
+    "reference_summaries": 1100,
+    "source_partitions": {
+      "cnn_dailymail_test": 1600
+    },
+    "news_sources_documents": {
+      "dailymail": 87,
+      "cnn": 13
+    },
+    "news_sources_summaries": {
+      "dailymail": 1392,
+      "cnn": 208
+    },
+    "summaries_per_document": {
+      "16": 100
+    },
+    "references_per_document": {
+      "11": 100
+    }
+  },
+  "splits": "SummEval has no train/validation/test split. All 100 articles come from the CNN/DailyMail test split (ids 'cnn-test-*' / 'dm-test-*'); this is recorded as source_partition.",
+  "annotators": {
+    "expert": {
+      "per_summary": {
+        "3": 1600
+      },
+      "annotator_ids_available": false
+    },
+    "crowd": {
+      "per_summary": {
+        "5": 1600
+      },
+      "annotator_ids_available": false
+    },
+    "note": "The raw file gives no annotator identifiers, so the number of distinct annotators cannot be counted from the data. Fabbri et al. (2021) describe 3 expert annotators and 5 crowd-worker annotations per summary; the per-summary counts above are measured from the file."
+  },
+  "rating_distributions": {
+    "expert": {
+      "coherence": {
+        "distribution": {
+          "1": {
+            "count": 340,
+            "pct": 7.08
+          },
+          "2": {
+            "count": 812,
+            "pct": 16.92
+          },
+          "3": {
+            "count": 1418,
+            "pct": 29.54
+          },
+          "4": {
+            "count": 988,
+            "pct": 20.58
+          },
+          "5": {
+            "count": 1242,
+            "pct": 25.88
+          }
+        },
+        "n": 4800,
+        "missing": 0,
+        "mean": 3.413,
+        "median": 3.0
+      },
+      "consistency": {
+        "distribution": {
+          "1": {
+            "count": 141,
+            "pct": 2.94
+          },
+          "2": {
+            "count": 206,
+            "pct": 4.29
+          },
+          "3": {
+            "count": 163,
+            "pct": 3.4
+          },
+          "4": {
+            "count": 122,
+            "pct": 2.54
+          },
+          "5": {
+            "count": 4168,
+            "pct": 86.83
+          }
+        },
+        "n": 4800,
+        "missing": 0,
+        "mean": 4.66,
+        "median": 5.0
+      },
+      "fluency": {
+        "distribution": {
+          "1": {
+            "count": 48,
+            "pct": 1.0
+          },
+          "2": {
+            "count": 126,
+            "pct": 2.62
+          },
+          "3": {
+            "count": 365,
+            "pct": 7.6
+          },
+          "4": {
+            "count": 270,
+            "pct": 5.62
+          },
+          "5": {
+            "count": 3991,
+            "pct": 83.15
+          }
+        },
+        "n": 4800,
+        "missing": 0,
+        "mean": 4.673,
+        "median": 5.0
+      },
+      "relevance": {
+        "distribution": {
+          "1": {
+            "count": 79,
+            "pct": 1.65
+          },
+          "2": {
+            "count": 461,
+            "pct": 9.6
+          },
+          "3": {
+            "count": 1201,
+            "pct": 25.02
+          },
+          "4": {
+            "count": 1769,
+            "pct": 36.85
+          },
+          "5": {
+            "count": 1290,
+            "pct": 26.88
+          }
+        },
+        "n": 4800,
+        "missing": 0,
+        "mean": 3.777,
+        "median": 4.0
+      }
+    },
+    "crowd": {
+      "coherence": {
+        "distribution": {
+          "1": {
+            "count": 145,
+            "pct": 1.81
+          },
+          "2": {
+            "count": 486,
+            "pct": 6.08
+          },
+          "3": {
+            "count": 1998,
+            "pct": 24.98
+          },
+          "4": {
+            "count": 3475,
+            "pct": 43.44
+          },
+          "5": {
+            "count": 1896,
+            "pct": 23.7
+          }
+        },
+        "n": 8000,
+        "missing": 0,
+        "mean": 3.811,
+        "median": 4.0
+      },
+      "consistency": {
+        "distribution": {
+          "1": {
+            "count": 93,
+            "pct": 1.16
+          },
+          "2": {
+            "count": 563,
+            "pct": 7.04
+          },
+          "3": {
+            "count": 2250,
+            "pct": 28.12
+          },
+          "4": {
+            "count": 2862,
+            "pct": 35.77
+          },
+          "5": {
+            "count": 2232,
+            "pct": 27.9
+          }
+        },
+        "n": 8000,
+        "missing": 0,
+        "mean": 3.822,
+        "median": 4.0
+      },
+      "fluency": {
+        "distribution": {
+          "1": {
+            "count": 125,
+            "pct": 1.56
+          },
+          "2": {
+            "count": 631,
+            "pct": 7.89
+          },
+          "3": {
+            "count": 2243,
+            "pct": 28.04
+          },
+          "4": {
+            "count": 3396,
+            "pct": 42.45
+          },
+          "5": {
+            "count": 1605,
+            "pct": 20.06
+          }
+        },
+        "n": 8000,
+        "missing": 0,
+        "mean": 3.716,
+        "median": 4.0
+      },
+      "relevance": {
+        "distribution": {
+          "1": {
+            "count": 59,
+            "pct": 0.74
+          },
+          "2": {
+            "count": 452,
+            "pct": 5.65
+          },
+          "3": {
+            "count": 1568,
+            "pct": 19.6
+          },
+          "4": {
+            "count": 3645,
+            "pct": 45.56
+          },
+          "5": {
+            "count": 2276,
+            "pct": 28.45
+          }
+        },
+        "n": 8000,
+        "missing": 0,
+        "mean": 3.953,
+        "median": 4.0
+      }
+    }
+  },
+  "systems": {
+    "M0": {
+      "summaries": 100,
+      "name": "Lead-3 Baseline",
+      "type": "extractive",
+      "expert_coherence_mean": 4.16,
+      "expert_consistency_mean": 4.98,
+      "expert_fluency_mean": 4.94,
+      "expert_relevance_mean": 4.14,
+      "crowd_coherence_mean": 3.84,
+      "crowd_consistency_mean": 3.73,
+      "crowd_fluency_mean": 3.76,
+      "crowd_relevance_mean": 4.06
+    },
+    "M1": {
+      "summaries": 100,
+      "name": "Neural Document Summarization by Jointly Learning to Score and Select Sentences",
+      "type": "extractive",
+      "expert_coherence_mean": 3.22,
+      "expert_consistency_mean": 4.98,
+      "expert_fluency_mean": 4.9,
+      "expert_relevance_mean": 3.82,
+      "crowd_coherence_mean": 3.92,
+      "crowd_consistency_mean": 3.89,
+      "crowd_fluency_mean": 3.77,
+      "crowd_relevance_mean": 4.1
+    },
+    "M2": {
+      "summaries": 100,
+      "name": "BANDITSUM: Extractive Summarization as a Contextual Bandit",
+      "type": "extractive",
+      "expert_coherence_mean": 3.28,
+      "expert_consistency_mean": 4.99,
+      "expert_fluency_mean": 4.83,
+      "expert_relevance_mean": 3.81,
+      "crowd_coherence_mean": 3.8,
+      "crowd_consistency_mean": 3.86,
+      "crowd_fluency_mean": 3.66,
+      "crowd_relevance_mean": 3.91
+    },
+    "M5": {
+      "summaries": 100,
+      "name": "Learning to Extract Coherent Summary via Deep Reinforcement Learning",
+      "type": "extractive",
+      "expert_coherence_mean": 3.71,
+      "expert_consistency_mean": 4.97,
+      "expert_fluency_mean": 4.81,
+      "expert_relevance_mean": 4.06,
+      "crowd_coherence_mean": 3.8,
+      "crowd_consistency_mean": 3.89,
+      "crowd_fluency_mean": 3.74,
+      "crowd_relevance_mean": 4.02
+    },
+    "M8": {
+      "summaries": 100,
+      "name": "Get To The Point: Summarization with Pointer-Generator Networks",
+      "type": "abstractive",
+      "expert_coherence_mean": 3.29,
+      "expert_consistency_mean": 4.65,
+      "expert_fluency_mean": 4.79,
+      "expert_relevance_mean": 3.55,
+      "crowd_coherence_mean": 3.83,
+      "crowd_consistency_mean": 3.89,
+      "crowd_fluency_mean": 3.73,
+      "crowd_relevance_mean": 3.95
+    },
+    "M9": {
+      "summaries": 100,
+      "name": "Fast Abstractive Summarization with Reinforce-Selected Sentence Rewriting",
+      "type": "abstractive",
+      "expert_coherence_mean": 2.38,
+      "expert_consistency_mean": 4.67,
+      "expert_fluency_mean": 4.5,
+      "expert_relevance_mean": 3.52,
+      "crowd_coherence_mean": 3.77,
+      "crowd_consistency_mean": 3.66,
+      "crowd_fluency_mean": 3.53,
+      "crowd_relevance_mean": 3.95
+    },
+    "M10": {
+      "summaries": 100,
+      "name": "Bottom-Up Abstractive Summarization",
+      "type": "abstractive",
+      "expert_coherence_mean": 2.73,
+      "expert_consistency_mean": 4.25,
+      "expert_fluency_mean": 4.42,
+      "expert_relevance_mean": 3.38,
+      "crowd_coherence_mean": 3.9,
+      "crowd_consistency_mean": 3.93,
+      "crowd_fluency_mean": 3.82,
+      "crowd_relevance_mean": 3.96
+    },
+    "M11": {
+      "summaries": 100,
+      "name": "Improving Abstraction in Text Summarization",
+      "type": "abstractive",
+      "expert_coherence_mean": 2.28,
+      "expert_consistency_mean": 3.27,
+      "expert_fluency_mean": 3.65,
+      "expert_relevance_mean": 3.15,
+      "crowd_coherence_mean": 3.73,
+      "crowd_consistency_mean": 3.84,
+      "crowd_fluency_mean": 3.6,
+      "crowd_relevance_mean": 3.95
+    },
+    "M12": {
+      "summaries": 100,
+      "name": "A Unified Model for Extractive and Abstractive Summarization using Inconsistency Loss",
+      "type": "abstractive",
+      "expert_coherence_mean": 3.6,
+      "expert_consistency_mean": 4.96,
+      "expert_fluency_mean": 4.85,
+      "expert_relevance_mean": 3.85,
+      "crowd_coherence_mean": 3.76,
+      "crowd_consistency_mean": 3.84,
+      "crowd_fluency_mean": 3.72,
+      "crowd_relevance_mean": 3.93
+    },
+    "M13": {
+      "summaries": 100,
+      "name": "Multi-Reward Reinforced Summarization with Saliency and Entailment",
+      "type": "abstractive",
+      "expert_coherence_mean": 3.44,
+      "expert_consistency_mean": 4.82,
+      "expert_fluency_mean": 4.86,
+      "expert_relevance_mean": 3.83,
+      "crowd_coherence_mean": 3.77,
+      "crowd_consistency_mean": 3.73,
+      "crowd_fluency_mean": 3.58,
+      "crowd_relevance_mean": 3.87
+    },
+    "M14": {
+      "summaries": 100,
+      "name": "Soft Layer-Specific Multi-Task Summarization with Entailment and Question Generation",
+      "type": "abstractive",
+      "expert_coherence_mean": 3.2,
+      "expert_consistency_mean": 4.9,
+      "expert_fluency_mean": 4.74,
+      "expert_relevance_mean": 3.63,
+      "crowd_coherence_mean": 3.93,
+      "crowd_consistency_mean": 3.83,
+      "crowd_fluency_mean": 3.79,
+      "crowd_relevance_mean": 4.08
+    },
+    "M15": {
+      "summaries": 100,
+      "name": "Closed-Book Training to Improve Summarization Encoder Memory",
+      "type": "abstractive",
+      "expert_coherence_mean": 3.35,
+      "expert_consistency_mean": 4.94,
+      "expert_fluency_mean": 4.8,
+      "expert_relevance_mean": 3.67,
+      "crowd_coherence_mean": 3.78,
+      "crowd_consistency_mean": 3.76,
+      "crowd_fluency_mean": 3.73,
+      "crowd_relevance_mean": 3.95
+    },
+    "M17": {
+      "summaries": 100,
+      "name": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)",
+      "type": "abstractive",
+      "expert_coherence_mean": 4.0,
+      "expert_consistency_mean": 4.93,
+      "expert_fluency_mean": 4.93,
+      "expert_relevance_mean": 4.23,
+      "crowd_coherence_mean": 3.76,
+      "crowd_consistency_mean": 3.86,
+      "crowd_fluency_mean": 3.78,
+      "crowd_relevance_mean": 3.95
+    },
+    "M20": {
+      "summaries": 100,
+      "name": "Fine-Tuning GPT-2 from Human Preferences",
+      "type": "abstractive",
+      "expert_coherence_mean": 3.63,
+      "expert_consistency_mean": 3.4,
+      "expert_fluency_mean": 3.97,
+      "expert_relevance_mean": 3.3,
+      "crowd_coherence_mean": 3.8,
+      "crowd_consistency_mean": 3.79,
+      "crowd_fluency_mean": 3.76,
+      "crowd_relevance_mean": 3.86
+    },
+    "M22": {
+      "summaries": 100,
+      "name": "BART: Denoising Sequence-to-Sequence Pre-training",
+      "type": "abstractive",
+      "expert_coherence_mean": 4.18,
+      "expert_consistency_mean": 4.94,
+      "expert_fluency_mean": 4.9,
+      "expert_relevance_mean": 4.25,
+      "crowd_coherence_mean": 3.82,
+      "crowd_consistency_mean": 3.89,
+      "crowd_fluency_mean": 3.76,
+      "crowd_relevance_mean": 3.86
+    },
+    "M23": {
+      "summaries": 100,
+      "name": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+      "type": "abstractive",
+      "expert_coherence_mean": 4.16,
+      "expert_consistency_mean": 4.91,
+      "expert_fluency_mean": 4.88,
+      "expert_relevance_mean": 4.26,
+      "crowd_coherence_mean": 3.77,
+      "crowd_consistency_mean": 3.76,
+      "crowd_fluency_mean": 3.72,
+      "crowd_relevance_mean": 3.85
+    }
+  },
+  "missing_values": {
+    "summary_empty": 0,
+    "document_text_missing": 0,
+    "references_missing": 0,
+    "empty_reference_strings": 0,
+    "ratings_missing": {
+      "expert": {
+        "coherence": 0,
+        "consistency": 0,
+        "fluency": 0,
+        "relevance": 0
+      },
+      "crowd": {
+        "coherence": 0,
+        "consistency": 0,
+        "fluency": 0,
+        "relevance": 0
+      }
+    },
+    "summaries_without_expert_annotations": 0,
+    "summaries_without_crowd_annotations": 0
+  },
+  "duplicates": {
+    "duplicate_record_keys_after_preprocessing": 0,
+    "excluded_as_duplicates": 0,
+    "identical_summary_text_within_document": {
+      "groups": 44,
+      "extra_copies": 52,
+      "system_pairs": {
+        "M0 = M2": 18,
+        "M0 = M1": 5,
+        "M12 = M14": 3,
+        "M13 = M15": 2,
+        "M2 = M13 = M23": 1,
+        "M1 = M2 = M5 = M14": 1,
+        "M2 = M15": 1,
+        "M17 = M23": 1,
+        "M0 = M1 = M13 = M15": 1,
+        "M13 = M14 = M15": 1,
+        "M12 = M15": 1,
+        "M0 = M13": 1,
+        "M8 = M12": 1,
+        "M8 = M13": 1,
+        "M0 = M12": 1,
+        "M0 = M1 = M2": 1,
+        "M8 = M15": 1,
+        "M0 = M2 = M5": 1,
+        "M14 = M15": 1,
+        "M1 = M2": 1
+      }
+    },
+    "identical_summary_text_overall_extra_copies": 52,
+    "duplicate_document_texts": 0,
+    "policy": "Identical summaries from different systems are distinct system outputs with their own ratings: kept and reported, not removed."
+  },
+  "annotator_consistency": {
+    "expert": {
+      "summaries_with_all_annotations_identical": 46,
+      "coherence": {
+        "summaries": 1600,
+        "all_agree_pct": 12.5,
+        "mean_within_summary_sd": 0.598,
+        "range_distribution": {
+          "0": 200,
+          "1": 681,
+          "2": 717,
+          "3": 2
+        }
+      },
+      "consistency": {
+        "summaries": 1600,
+        "all_agree_pct": 83.75,
+        "mean_within_summary_sd": 0.094,
+        "range_distribution": {
+          "0": 1340,
+          "1": 195,
+          "2": 65
+        }
+      },
+      "fluency": {
+        "summaries": 1600,
+        "all_agree_pct": 74.44,
+        "mean_within_summary_sd": 0.165,
+        "range_distribution": {
+          "0": 1191,
+          "1": 247,
+          "2": 161,
+          "3": 1
+        }
+      },
+      "relevance": {
+        "summaries": 1600,
+        "all_agree_pct": 14.25,
+        "mean_within_summary_sd": 0.534,
+        "range_distribution": {
+          "0": 228,
+          "1": 847,
+          "2": 525
+        }
+      }
+    },
+    "crowd": {
+      "summaries_with_all_annotations_identical": 807,
+      "coherence": {
+        "summaries": 1600,
+        "all_agree_pct": 51.06,
+        "mean_within_summary_sd": 0.389,
+        "range_distribution": {
+          "0": 817,
+          "1": 192,
+          "2": 378,
+          "3": 168,
+          "4": 45
+        }
+      },
+      "consistency": {
+        "summaries": 1600,
+        "all_agree_pct": 51.06,
+        "mean_within_summary_sd": 0.402,
+        "range_distribution": {
+          "0": 817,
+          "1": 176,
+          "2": 376,
+          "3": 190,
+          "4": 41
+        }
+      },
+      "fluency": {
+        "summaries": 1600,
+        "all_agree_pct": 51.12,
+        "mean_within_summary_sd": 0.393,
+        "range_distribution": {
+          "0": 818,
+          "1": 191,
+          "2": 356,
+          "3": 194,
+          "4": 41
+        }
+      },
+      "relevance": {
+        "summaries": 1600,
+        "all_agree_pct": 51.19,
+        "mean_within_summary_sd": 0.374,
+        "range_distribution": {
+          "0": 819,
+          "1": 220,
+          "2": 375,
+          "3": 160,
+          "4": 26
+        }
+      }
+    }
+  },
+  "lengths": {
+    "document_words": {
+      "n": 100,
+      "min": 100,
+      "p25": 281.75,
+      "median": 367.0,
+      "mean": 359.33,
+      "p75": 444.5,
+      "max": 540
+    },
+    "document_chars": {
+      "n": 100,
+      "min": 626,
+      "p25": 1699.0,
+      "median": 2180.5,
+      "mean": 2100.35,
+      "p75": 2563.0,
+      "max": 3153
+    },
+    "summary_words": {
+      "n": 1600,
+      "min": 5,
+      "p25": 49.0,
+      "median": 61.0,
+      "mean": 62.99,
+      "p75": 76.0,
+      "max": 133
+    },
+    "summary_chars": {
+      "n": 1600,
+      "min": 35,
+      "p25": 268.75,
+      "median": 338.0,
+      "mean": 342.82,
+      "p75": 409.0,
+      "max": 718
+    },
+    "reference_words": {
+      "n": 1100,
+      "min": 15,
+      "p25": 28.0,
+      "median": 35.0,
+      "mean": 39.05,
+      "p75": 47.0,
+      "max": 133
+    },
+    "summary_words_by_system": {
+      "M0": {
+        "n": 100,
+        "min": 43,
+        "p25": 70.75,
+        "median": 84.5,
+        "mean": 83.98,
+        "p75": 97.25,
+        "max": 133
+      },
+      "M1": {
+        "n": 100,
+        "min": 51,
+        "p25": 66.0,
+        "median": 77.5,
+        "mean": 78.16,
+        "p75": 89.0,
+        "max": 116
+      },
+      "M2": {
+        "n": 100,
+        "min": 41,
+        "p25": 61.0,
+        "median": 72.0,
+        "mean": 71.65,
+        "p75": 82.25,
+        "max": 104
+      },
+      "M5": {
+        "n": 100,
+        "min": 43,
+        "p25": 75.0,
+        "median": 85.0,
+        "mean": 86.18,
+        "p75": 97.0,
+        "max": 129
+      },
+      "M8": {
+        "n": 100,
+        "min": 35,
+        "p25": 45.0,
+        "median": 56.0,
+        "mean": 57.65,
+        "p75": 65.25,
+        "max": 106
+      },
+      "M9": {
+        "n": 100,
+        "min": 41,
+        "p25": 52.0,
+        "median": 61.0,
+        "mean": 61.38,
+        "p75": 70.0,
+        "max": 98
+      },
+      "M10": {
+        "n": 100,
+        "min": 30,
+        "p25": 41.0,
+        "median": 48.0,
+        "mean": 52.22,
+        "p75": 62.0,
+        "max": 95
+      },
+      "M11": {
+        "n": 100,
+        "min": 27,
+        "p25": 57.0,
+        "median": 67.5,
+        "mean": 69.37,
+        "p75": 81.25,
+        "max": 101
+      },
+      "M12": {
+        "n": 100,
+        "min": 38,
+        "p25": 54.0,
+        "median": 64.5,
+        "mean": 64.47,
+        "p75": 74.5,
+        "max": 107
+      },
+      "M13": {
+        "n": 100,
+        "min": 36,
+        "p25": 51.75,
+        "median": 62.5,
+        "mean": 62.27,
+        "p75": 72.0,
+        "max": 92
+      },
+      "M14": {
+        "n": 100,
+        "min": 28,
+        "p25": 44.0,
+        "median": 51.5,
+        "mean": 54.55,
+        "p75": 63.0,
+        "max": 94
+      },
+      "M15": {
+        "n": 100,
+        "min": 35,
+        "p25": 48.0,
+        "median": 59.0,
+        "mean": 61.44,
+        "p75": 70.25,
+        "max": 100
+      },
+      "M17": {
+        "n": 100,
+        "min": 21,
+        "p25": 40.75,
+        "median": 48.0,
+        "mean": 52.1,
+        "p75": 62.5,
+        "max": 91
+      },
+      "M20": {
+        "n": 100,
+        "min": 5,
+        "p25": 22.0,
+        "median": 39.0,
+        "mean": 44.05,
+        "p75": 68.25,
+        "max": 85
+      },
+      "M22": {
+        "n": 100,
+        "min": 42,
+        "p25": 50.0,
+        "median": 53.0,
+        "mean": 55.4,
+        "p75": 58.0,
+        "max": 92
+      },
+      "M23": {
+        "n": 100,
+        "min": 22,
+        "p25": 39.0,
+        "median": 50.5,
+        "mean": 52.97,
+        "p75": 63.5,
+        "max": 94
+      }
+    },
+    "unit": "whitespace-separated tokens (not model tokens)"
+  },
+  "references_vs_highlights": {
+    "documents_checked": 100,
+    "first_reference_contains_all_highlights": 87,
+    "note": "Checks the README statement that each article has its original CNN/DM reference plus 10 crowd-written references (compared on letters and digits only, ignoring case, whitespace and punctuation)."
+  },
+  "conversion_issues": []
+}

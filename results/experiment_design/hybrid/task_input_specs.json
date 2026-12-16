@@ -1,0 +1,44 @@
+{
+  "prompt_version": "ragtruth-original-prompt-v1",
+  "system_prompt": "",
+  "tasks": {
+    "QA": {
+      "source_fields": [
+        "prompt",
+        "source_info.question",
+        "source_info.passages"
+      ],
+      "user_prompt": "source.prompt verbatim (contains the question and the retrieved passages)",
+      "context_for_signals": "source_info.passages",
+      "question_for_signals": "source_info.question",
+      "corpora": [
+        "MARCO"
+      ]
+    },
+    "Summary": {
+      "source_fields": [
+        "prompt",
+        "source_info"
+      ],
+      "user_prompt": "source.prompt verbatim ('Summarize the following news within N words: ...')",
+      "context_for_signals": "source_info (article text)",
+      "length_instruction": "'within N words' parsed from the prompt by the 7B extractor",
+      "corpora": [
+        "CNN/DM",
+        "Recent News"
+      ]
+    },
+    "Data2txt": {
+      "source_fields": [
+        "prompt",
+        "source_info"
+      ],
+      "user_prompt": "source.prompt verbatim (instruction + JSON business record)",
+      "context_for_signals": "flatten_structured(source_info)",
+      "structured_data": "source_info (deep copy)",
+      "corpora": [
+        "Yelp"
+      ]
+    }
+  }
+}

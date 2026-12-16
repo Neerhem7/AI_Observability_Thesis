@@ -1,0 +1,325 @@
+{
+  "schema_version": "hybrid-annotation-v1",
+  "annotation": {
+    "$defs": {
+      "AnnotatedSpan": {
+        "additionalProperties": false,
+        "properties": {
+          "start": {
+            "minimum": 0,
+            "title": "Start",
+            "type": "integer"
+          },
+          "end": {
+            "minimum": 1,
+            "title": "End",
+            "type": "integer"
+          },
+          "text": {
+            "minLength": 1,
+            "title": "Text",
+            "type": "string"
+          },
+          "category": {
+            "$ref": "#/$defs/SpanCategory"
+          },
+          "context_evidence": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Context Evidence"
+          },
+          "context_evidence_location": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Context Evidence Location"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Note"
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "text",
+          "category"
+        ],
+        "title": "AnnotatedSpan",
+        "type": "object"
+      },
+      "AnnotatorType": {
+        "enum": [
+          "human"
+        ],
+        "title": "AnnotatorType",
+        "type": "string"
+      },
+      "Decision": {
+        "enum": [
+          "hallucinated",
+          "not_hallucinated",
+          "not_assessable"
+        ],
+        "title": "Decision",
+        "type": "string"
+      },
+      "SpanCategory": {
+        "enum": [
+          "unsupported",
+          "contradicts_context",
+          "potentially_true_unsupported"
+        ],
+        "title": "SpanCategory",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "description": "One annotator's judgement of one response.",
+    "properties": {
+      "schema_version": {
+        "default": "hybrid-annotation-v1",
+        "title": "Schema Version",
+        "type": "string"
+      },
+      "request_id": {
+        "minLength": 8,
+        "title": "Request Id",
+        "type": "string"
+      },
+      "response_sha256": {
+        "maxLength": 64,
+        "minLength": 64,
+        "title": "Response Sha256",
+        "type": "string"
+      },
+      "annotator_id": {
+        "minLength": 1,
+        "title": "Annotator Id",
+        "type": "string"
+      },
+      "annotator_type": {
+        "$ref": "#/$defs/AnnotatorType"
+      },
+      "guidelines_version": {
+        "minLength": 1,
+        "title": "Guidelines Version",
+        "type": "string"
+      },
+      "annotated_at": {
+        "format": "date-time",
+        "title": "Annotated At",
+        "type": "string"
+      },
+      "decision": {
+        "$ref": "#/$defs/Decision"
+      },
+      "spans": {
+        "items": {
+          "$ref": "#/$defs/AnnotatedSpan"
+        },
+        "title": "Spans",
+        "type": "array"
+      },
+      "incorrect_refusal": {
+        "default": false,
+        "title": "Incorrect Refusal",
+        "type": "boolean"
+      },
+      "truncated": {
+        "default": false,
+        "title": "Truncated",
+        "type": "boolean"
+      },
+      "confidence": {
+        "anyOf": [
+          {
+            "maximum": 3,
+            "minimum": 1,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Confidence"
+      },
+      "notes": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Notes"
+      },
+      "is_synthetic": {
+        "title": "Is Synthetic",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "response_sha256",
+      "annotator_id",
+      "annotator_type",
+      "guidelines_version",
+      "annotated_at",
+      "decision",
+      "is_synthetic"
+    ],
+    "title": "Annotation",
+    "type": "object"
+  },
+  "adjudicated_label": {
+    "$defs": {
+      "AdjudicationStatus": {
+        "enum": [
+          "single_annotation",
+          "agreed",
+          "adjudicated",
+          "unresolved"
+        ],
+        "title": "AdjudicationStatus",
+        "type": "string"
+      },
+      "Decision": {
+        "enum": [
+          "hallucinated",
+          "not_hallucinated",
+          "not_assessable"
+        ],
+        "title": "Decision",
+        "type": "string"
+      },
+      "SpanCategory": {
+        "enum": [
+          "unsupported",
+          "contradicts_context",
+          "potentially_true_unsupported"
+        ],
+        "title": "SpanCategory",
+        "type": "string"
+      }
+    },
+    "additionalProperties": false,
+    "description": "The final label of one response, derived from >= 1 annotation.",
+    "properties": {
+      "request_id": {
+        "title": "Request Id",
+        "type": "string"
+      },
+      "status": {
+        "$ref": "#/$defs/AdjudicationStatus"
+      },
+      "decision": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/Decision"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "categories": {
+        "items": {
+          "$ref": "#/$defs/SpanCategory"
+        },
+        "title": "Categories",
+        "type": "array"
+      },
+      "incorrect_refusal": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Incorrect Refusal"
+      },
+      "truncated": {
+        "anyOf": [
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Truncated"
+      },
+      "n_annotators": {
+        "minimum": 1,
+        "title": "N Annotators",
+        "type": "integer"
+      },
+      "adjudicator_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Adjudicator Id"
+      },
+      "disagreement_notes": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Disagreement Notes"
+      },
+      "is_synthetic": {
+        "title": "Is Synthetic",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "request_id",
+      "status",
+      "decision",
+      "n_annotators",
+      "is_synthetic"
+    ],
+    "title": "AdjudicatedLabel",
+    "type": "object"
+  }
+}

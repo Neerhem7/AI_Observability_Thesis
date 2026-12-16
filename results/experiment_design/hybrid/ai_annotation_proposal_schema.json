@@ -1,0 +1,263 @@
+{
+  "$defs": {
+    "AnnotatedSpan": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "minimum": 1,
+          "title": "End",
+          "type": "integer"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "category": {
+          "$ref": "#/$defs/SpanCategory"
+        },
+        "context_evidence": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Evidence"
+        },
+        "context_evidence_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Evidence Location"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "text",
+        "category"
+      ],
+      "title": "AnnotatedSpan",
+      "type": "object"
+    },
+    "Decision": {
+      "enum": [
+        "hallucinated",
+        "not_hallucinated",
+        "not_assessable"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "SpanCategory": {
+      "enum": [
+        "unsupported",
+        "contradicts_context",
+        "potentially_true_unsupported"
+      ],
+      "title": "SpanCategory",
+      "type": "string"
+    },
+    "SupportedSpan": {
+      "additionalProperties": false,
+      "description": "Advisory only: a response claim the AI found supported, with the verbatim supporting context.",
+      "properties": {
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "minimum": 1,
+          "title": "End",
+          "type": "integer"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "context_evidence": {
+          "minLength": 1,
+          "title": "Context Evidence",
+          "type": "string"
+        },
+        "context_evidence_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Context Evidence Location"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "text",
+        "context_evidence"
+      ],
+      "title": "SupportedSpan",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "One AI-generated PROPOSAL for one response. Not human annotation; not ground truth.",
+  "properties": {
+    "schema_version": {
+      "const": "hybrid-ai-proposal-v1",
+      "default": "hybrid-ai-proposal-v1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "base_schema_version": {
+      "const": "hybrid-annotation-v1",
+      "default": "hybrid-annotation-v1",
+      "title": "Base Schema Version",
+      "type": "string"
+    },
+    "annotation_method": {
+      "const": "ai_assisted_proposal",
+      "default": "ai_assisted_proposal",
+      "title": "Annotation Method",
+      "type": "string"
+    },
+    "is_ground_truth": {
+      "const": false,
+      "default": false,
+      "title": "Is Ground Truth",
+      "type": "boolean"
+    },
+    "annotation_id": {
+      "pattern": "^ann_[0-9a-f]{16}$",
+      "title": "Annotation Id",
+      "type": "string"
+    },
+    "batch_id": {
+      "pattern": "^batch_0[1-9]$",
+      "title": "Batch Id",
+      "type": "string"
+    },
+    "response_sha256": {
+      "maxLength": 64,
+      "minLength": 64,
+      "title": "Response Sha256",
+      "type": "string"
+    },
+    "model_provider": {
+      "minLength": 1,
+      "title": "Model Provider",
+      "type": "string"
+    },
+    "model_name": {
+      "minLength": 1,
+      "title": "Model Name",
+      "type": "string"
+    },
+    "instructions_version": {
+      "const": "m7m-proposal-instructions-v1",
+      "default": "m7m-proposal-instructions-v1",
+      "title": "Instructions Version",
+      "type": "string"
+    },
+    "guidelines_version": {
+      "const": "hybrid-annotation-v1",
+      "default": "hybrid-annotation-v1",
+      "title": "Guidelines Version",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "decision": {
+      "$ref": "#/$defs/Decision"
+    },
+    "spans": {
+      "items": {
+        "$ref": "#/$defs/AnnotatedSpan"
+      },
+      "title": "Spans",
+      "type": "array"
+    },
+    "supported_spans": {
+      "items": {
+        "$ref": "#/$defs/SupportedSpan"
+      },
+      "title": "Supported Spans",
+      "type": "array"
+    },
+    "incorrect_refusal": {
+      "default": false,
+      "title": "Incorrect Refusal",
+      "type": "boolean"
+    },
+    "truncated": {
+      "default": false,
+      "title": "Truncated",
+      "type": "boolean"
+    },
+    "confidence": {
+      "maximum": 3,
+      "minimum": 1,
+      "title": "Confidence",
+      "type": "integer"
+    },
+    "rationale": {
+      "maxLength": 2000,
+      "minLength": 1,
+      "title": "Rationale",
+      "type": "string"
+    },
+    "is_synthetic": {
+      "title": "Is Synthetic",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "annotation_id",
+    "batch_id",
+    "response_sha256",
+    "model_provider",
+    "model_name",
+    "created_at",
+    "decision",
+    "confidence",
+    "rationale",
+    "is_synthetic"
+  ],
+  "title": "AIAnnotationProposal",
+  "type": "object"
+}

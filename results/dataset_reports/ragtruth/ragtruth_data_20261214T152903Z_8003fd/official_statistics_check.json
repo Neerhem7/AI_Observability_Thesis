@@ -1,0 +1,149 @@
+{
+  "by_task": {
+    "Summarization(CNN/DM)": {
+      "official": {
+        "instances": 628,
+        "responses": 3768,
+        "hallucination_responses": 1165,
+        "hallucination_spans": 1474
+      },
+      "observed": {
+        "instances": 628,
+        "responses": 3768,
+        "hallucination_responses": 1165,
+        "hallucination_spans": 1474
+      },
+      "matches": true
+    },
+    "Summarization(Recent News)": {
+      "official": {
+        "instances": 315,
+        "responses": 1890,
+        "hallucination_responses": 521,
+        "hallucination_spans": 598
+      },
+      "observed": {
+        "instances": 315,
+        "responses": 1890,
+        "hallucination_responses": 521,
+        "hallucination_spans": 598
+      },
+      "matches": true
+    },
+    "Question Answering": {
+      "official": {
+        "instances": 989,
+        "responses": 5934,
+        "hallucination_responses": 1724,
+        "hallucination_spans": 2927
+      },
+      "observed": {
+        "instances": 989,
+        "responses": 5934,
+        "hallucination_responses": 1724,
+        "hallucination_spans": 2927
+      },
+      "matches": true
+    },
+    "Data-to-text": {
+      "official": {
+        "instances": 1033,
+        "responses": 6198,
+        "hallucination_responses": 4254,
+        "hallucination_spans": 9290
+      },
+      "observed": {
+        "instances": 1033,
+        "responses": 6198,
+        "hallucination_responses": 4254,
+        "hallucination_spans": 9290
+      },
+      "matches": true
+    },
+    "Overall": {
+      "official": {
+        "instances": 2965,
+        "responses": 17790,
+        "hallucination_responses": 7664,
+        "hallucination_spans": 14289
+      },
+      "observed": {
+        "instances": 2965,
+        "responses": 17790,
+        "hallucination_responses": 7664,
+        "hallucination_spans": 14289
+      },
+      "matches": true
+    }
+  },
+  "by_model": {
+    "gpt-3.5-turbo-0613": {
+      "official": {
+        "hallucination_responses": 401,
+        "hallucination_spans": 533
+      },
+      "observed": {
+        "hallucination_responses": 401,
+        "hallucination_spans": 533
+      },
+      "matches": true
+    },
+    "gpt-4-0613": {
+      "official": {
+        "hallucination_responses": 406,
+        "hallucination_spans": 485
+      },
+      "observed": {
+        "hallucination_responses": 406,
+        "hallucination_spans": 485
+      },
+      "matches": true
+    },
+    "llama-2-7b-chat": {
+      "official": {
+        "hallucination_responses": 1832,
+        "hallucination_spans": 3302
+      },
+      "observed": {
+        "hallucination_responses": 1832,
+        "hallucination_spans": 3302
+      },
+      "matches": true
+    },
+    "llama-2-13b-chat": {
+      "official": {
+        "hallucination_responses": 1677,
+        "hallucination_spans": 3799
+      },
+      "observed": {
+        "hallucination_responses": 1677,
+        "hallucination_spans": 3799
+      },
+      "matches": true
+    },
+    "llama-2-70b-chat": {
+      "official": {
+        "hallucination_responses": 1395,
+        "hallucination_spans": 2608
+      },
+      "observed": {
+        "hallucination_responses": 1395,
+        "hallucination_spans": 2608
+      },
+      "matches": true
+    },
+    "mistral-7B-instruct": {
+      "official": {
+        "hallucination_responses": 1953,
+        "hallucination_spans": 3562
+      },
+      "observed": {
+        "hallucination_responses": 1953,
+        "hallucination_spans": 3562
+      },
+      "matches": true
+    }
+  },
+  "all_match": true,
+  "rule_used": "hallucination response = derived_hallucination is True (>= 1 span); spans = all label entries including duplicates, all quality values included"
+}

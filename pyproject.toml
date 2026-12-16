@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-observability-thesis"
+version = "0.1.0"
+description = "Master's thesis: AI Observability for Reliable LLM Applications"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<3",
+    "pydantic>=2.7,<3",
+    "PyYAML>=6.0",
+    "python-dotenv>=1.0",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "datasets>=2.19",
+    "openai>=1.66",
+    "rouge-score>=0.1.2",
+]
+
+[project.optional-dependencies]
+# Notebook + testing tooling
+dev = ["jupyter>=1.0", "ipykernel>=6.29", "nbformat>=5.10", "pytest>=8.0"]
+# Dataset loading (added when dataset analysis starts)
+data = ["datasets>=2.19"]
+# Optional model-based summary metrics (SummEval; downloads a model on first use)
+summeval-models = ["bert-score>=0.3.13", "torch"]
+# LLM providers (baseline QA experiments)
+llm = ["openai>=1.66"]
+# Local model inference (added for baseline experiments)
+models = ["transformers>=4.44", "torch"]
+# Application layer (added in later phases)
+api = ["fastapi>=0.111", "uvicorn>=0.30"]
+
+[tool.setuptools]
+packages = ["src", "src.data", "src.data.ragtruth", "src.llm", "src.experiments", "src.experiments.hybrid", "src.evaluation", "src.faults", "src.faults.summeval", "src.detection", "src.detection.summeval", "src.detection.ragtruth", "src.evaluation.summeval", "src.observability", "src.observability.summeval", "src.observability.ragtruth"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"

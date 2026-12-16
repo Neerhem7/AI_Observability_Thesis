@@ -1,0 +1,10 @@
+{
+  "batch_id": "batch_08",
+  "n_items": 20,
+  "n_valid": 20,
+  "n_invalid": 0,
+  "errors": {},
+  "model_provider": "anthropic",
+  "model_name": "claude-opus-5-5",
+  "validated_at": "2026-12-16T16:51:23.512162+00:00"
+}

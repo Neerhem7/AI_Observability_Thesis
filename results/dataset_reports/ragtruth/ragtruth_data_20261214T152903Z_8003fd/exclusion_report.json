@@ -1,0 +1,6 @@
+{
+  "total": 0,
+  "by_reason": {},
+  "exclusions": [],
+  "policy": "Lines are excluded only when they cannot be represented; nothing is dropped silently. Response-level problems that do not prevent representation are integrity_flags instead."
+}

@@ -1,0 +1,42 @@
+{
+  "run_id": "hybrid_mock_20261214T195328Z_e426f6",
+  "data_origin": "simulated",
+  "provider": "mock",
+  "is_mock": true,
+  "scenarios": 15,
+  "scenarios_passed": 15,
+  "telemetry_records": 11,
+  "integrity_checks": [
+    {
+      "check": "single_data_origin",
+      "ok": true,
+      "detail": "simulated"
+    },
+    {
+      "check": "mock_records_marked_simulated",
+      "ok": true,
+      "detail": {
+        "records": 11,
+        "unmarked": []
+      }
+    },
+    {
+      "check": "no_invented_usage_or_cost",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "feature_code_does_not_reference_annotations",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "no_credentials_in_outputs",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "all_passed": true,
+  "reproducibility_digest": "eb905073359dae6cf9cabbfac9e35bd4b9b26785a137a62df8c3a3ca11521740",
+  "notice": "SIMULATED DATA. Produced by src.experiments.hybrid.run_mock with MockProvider only. No language model was called, no tokens or costs are real, and nothing here may be used as an observation or mixed with real telemetry. Timestamps come from a fake clock that starts at 2000-01-01T00:00:00Z."
+}

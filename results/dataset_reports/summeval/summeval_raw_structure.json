@@ -1,0 +1,147 @@
+{
+  "lines": 1600,
+  "parse_errors": [],
+  "fields": {
+    "decoded": {
+      "present_in": 1600,
+      "types": {
+        "str": 1600
+      },
+      "list_lengths": null,
+      "item_keys": null,
+      "item_value_types": null
+    },
+    "expert_annotations": {
+      "present_in": 1600,
+      "types": {
+        "list": 1600
+      },
+      "list_lengths": {
+        "3": 1600
+      },
+      "item_keys": {
+        "coherence,consistency,fluency,relevance": 4800
+      },
+      "item_value_types": {
+        "int": 19200
+      }
+    },
+    "filepath": {
+      "present_in": 1600,
+      "types": {
+        "str": 1600
+      },
+      "list_lengths": null,
+      "item_keys": null,
+      "item_value_types": null
+    },
+    "id": {
+      "present_in": 1600,
+      "types": {
+        "str": 1600
+      },
+      "list_lengths": null,
+      "item_keys": null,
+      "item_value_types": null
+    },
+    "model_id": {
+      "present_in": 1600,
+      "types": {
+        "str": 1600
+      },
+      "list_lengths": null,
+      "item_keys": null,
+      "item_value_types": null
+    },
+    "references": {
+      "present_in": 1600,
+      "types": {
+        "list": 1600
+      },
+      "list_lengths": {
+        "11": 1600
+      },
+      "item_keys": null,
+      "item_value_types": {
+        "str": 17600
+      }
+    },
+    "turker_annotations": {
+      "present_in": 1600,
+      "types": {
+        "list": 1600
+      },
+      "list_lengths": {
+        "5": 1600
+      },
+      "item_keys": {
+        "coherence,consistency,fluency,relevance": 8000
+      },
+      "item_value_types": {
+        "int": 32000
+      }
+    }
+  },
+  "required_fields": [
+    "id",
+    "model_id",
+    "decoded",
+    "filepath",
+    "expert_annotations",
+    "turker_annotations",
+    "references"
+  ],
+  "example_truncated": {
+    "id": "dm-test-8764fb95bfad8ee849274873a92fb8d6b400eee2",
+    "decoded": "paul merson was brought on with only seven minutes remaining in his team 's 0-0 draw with burnley . andros townsend scored the tottenham midfielder in the 89th  ...",
+    "expert_annotations": [
+      {
+        "coherence": 2,
+        "consistency": 1,
+        "fluency": 4,
+        "relevance": 2
+      },
+      {
+        "coherence": 1,
+        "consistency": 1,
+        "fluency": 2,
+        "relevance": 1
+      },
+      {
+        "coherence": 1,
+        "consistency": 1,
+        "fluency": 3,
+        "relevance": 2
+      }
+    ],
+    "turker_annotations": [
+      {
+        "coherence": 3,
+        "consistency": 3,
+        "fluency": 4,
+        "relevance": 3
+      },
+      {
+        "coherence": 3,
+        "consistency": 3,
+        "fluency": 4,
+        "relevance": 3
+      },
+      {
+        "coherence": 3,
+        "consistency": 3,
+        "fluency": 4,
+        "relevance": 3
+      },
+      "..."
+    ],
+    "references": [
+      "Andros Townsend an 83rd minute sub in Tottenham's draw with Burnley. He was unable to find a winner as the game ended without a goal. Townsend had clashed with  ...",
+      "Sports columnist Paul Merson and Andros Townsend are in the midst of a twitter feud. Merson started it when Townsend was called up and wrote something disparagi ...",
+      "Merson is angered by the statement made by Townsend in his Sky Sports column. Merson threw a dig at Townsend after scoring his last game.",
+      "..."
+    ],
+    "model_id": "M11",
+    "filepath": "cnndm/dailymail/stories/8764fb95bfad8ee849274873a92fb8d6b400eee2.story"
+  }
+}

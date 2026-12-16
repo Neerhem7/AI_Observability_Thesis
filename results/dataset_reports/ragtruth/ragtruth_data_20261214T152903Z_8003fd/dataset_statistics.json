@@ -1,0 +1,1056 @@
+{
+  "counts": {
+    "sources": 2965,
+    "responses": 17790,
+    "excluded_lines": 0,
+    "raw_source_lines": 2965,
+    "raw_response_lines": 17790,
+    "spans": 14289,
+    "positive_responses": 7664,
+    "negative_responses": 10126,
+    "undetermined_responses": 0,
+    "responses_with_multiple_spans": 3526,
+    "official_baseline_eligible_responses": 17617
+  },
+  "sources_by_task": {
+    "Summary": 943,
+    "Data2txt": 1033,
+    "QA": 989
+  },
+  "sources_by_task_and_origin": {
+    "Data2txt/Yelp": 1033,
+    "QA/MARCO": 989,
+    "Summary/CNN/DM": 628,
+    "Summary/Recent News": 315
+  },
+  "sources_by_split_and_task": {
+    "test/Data2txt": 150,
+    "test/QA": 150,
+    "test/Summary": 150,
+    "train/Data2txt": 883,
+    "train/QA": 839,
+    "train/Summary": 793
+  },
+  "responses_by_split": {
+    "test": {
+      "responses": 2700,
+      "positive": 943,
+      "negative": 1757,
+      "undetermined": 0,
+      "spans": 1533,
+      "positive_excluding_implicit_true": 894,
+      "quality_good": 2675,
+      "positive_among_quality_good": 943,
+      "hallucination_rate": 0.3493,
+      "hallucination_rate_quality_good": 0.3525
+    },
+    "train": {
+      "responses": 15090,
+      "positive": 6721,
+      "negative": 8369,
+      "undetermined": 0,
+      "spans": 12756,
+      "positive_excluding_implicit_true": 6116,
+      "quality_good": 14942,
+      "positive_among_quality_good": 6698,
+      "hallucination_rate": 0.4454,
+      "hallucination_rate_quality_good": 0.4483
+    }
+  },
+  "responses_by_task": {
+    "Data2txt": {
+      "responses": 6198,
+      "positive": 4254,
+      "negative": 1944,
+      "undetermined": 0,
+      "spans": 9290,
+      "positive_excluding_implicit_true": 4101,
+      "quality_good": 6195,
+      "positive_among_quality_good": 4251,
+      "hallucination_rate": 0.6864,
+      "hallucination_rate_quality_good": 0.6862
+    },
+    "QA": {
+      "responses": 5934,
+      "positive": 1724,
+      "negative": 4210,
+      "undetermined": 0,
+      "spans": 2927,
+      "positive_excluding_implicit_true": 1333,
+      "quality_good": 5767,
+      "positive_among_quality_good": 1706,
+      "hallucination_rate": 0.2905,
+      "hallucination_rate_quality_good": 0.2958
+    },
+    "Summary": {
+      "responses": 5658,
+      "positive": 1686,
+      "negative": 3972,
+      "undetermined": 0,
+      "spans": 2072,
+      "positive_excluding_implicit_true": 1576,
+      "quality_good": 5655,
+      "positive_among_quality_good": 1684,
+      "hallucination_rate": 0.298,
+      "hallucination_rate_quality_good": 0.2978
+    }
+  },
+  "responses_by_task_origin": {
+    "Data2txt/Yelp": {
+      "responses": 6198,
+      "positive": 4254,
+      "negative": 1944,
+      "undetermined": 0,
+      "spans": 9290,
+      "positive_excluding_implicit_true": 4101,
+      "quality_good": 6195,
+      "positive_among_quality_good": 4251,
+      "hallucination_rate": 0.6864,
+      "hallucination_rate_quality_good": 0.6862
+    },
+    "QA/MARCO": {
+      "responses": 5934,
+      "positive": 1724,
+      "negative": 4210,
+      "undetermined": 0,
+      "spans": 2927,
+      "positive_excluding_implicit_true": 1333,
+      "quality_good": 5767,
+      "positive_among_quality_good": 1706,
+      "hallucination_rate": 0.2905,
+      "hallucination_rate_quality_good": 0.2958
+    },
+    "Summary/CNN/DM": {
+      "responses": 3768,
+      "positive": 1165,
+      "negative": 2603,
+      "undetermined": 0,
+      "spans": 1474,
+      "positive_excluding_implicit_true": 1094,
+      "quality_good": 3766,
+      "positive_among_quality_good": 1163,
+      "hallucination_rate": 0.3092,
+      "hallucination_rate_quality_good": 0.3088
+    },
+    "Summary/Recent News": {
+      "responses": 1890,
+      "positive": 521,
+      "negative": 1369,
+      "undetermined": 0,
+      "spans": 598,
+      "positive_excluding_implicit_true": 482,
+      "quality_good": 1889,
+      "positive_among_quality_good": 521,
+      "hallucination_rate": 0.2757,
+      "hallucination_rate_quality_good": 0.2758
+    }
+  },
+  "responses_by_model": {
+    "gpt-3.5-turbo-0613": {
+      "responses": 2965,
+      "positive": 401,
+      "negative": 2564,
+      "undetermined": 0,
+      "spans": 533,
+      "positive_excluding_implicit_true": 336,
+      "quality_good": 2906,
+      "positive_among_quality_good": 401,
+      "hallucination_rate": 0.1352,
+      "hallucination_rate_quality_good": 0.138
+    },
+    "gpt-4-0613": {
+      "responses": 2965,
+      "positive": 406,
+      "negative": 2559,
+      "undetermined": 0,
+      "spans": 485,
+      "positive_excluding_implicit_true": 366,
+      "quality_good": 2937,
+      "positive_among_quality_good": 406,
+      "hallucination_rate": 0.1369,
+      "hallucination_rate_quality_good": 0.1382
+    },
+    "llama-2-13b-chat": {
+      "responses": 2965,
+      "positive": 1677,
+      "negative": 1288,
+      "undetermined": 0,
+      "spans": 3799,
+      "positive_excluding_implicit_true": 1545,
+      "quality_good": 2959,
+      "positive_among_quality_good": 1673,
+      "hallucination_rate": 0.5656,
+      "hallucination_rate_quality_good": 0.5654
+    },
+    "llama-2-70b-chat": {
+      "responses": 2965,
+      "positive": 1395,
+      "negative": 1570,
+      "undetermined": 0,
+      "spans": 2608,
+      "positive_excluding_implicit_true": 1256,
+      "quality_good": 2958,
+      "positive_among_quality_good": 1393,
+      "hallucination_rate": 0.4705,
+      "hallucination_rate_quality_good": 0.4709
+    },
+    "llama-2-7b-chat": {
+      "responses": 2965,
+      "positive": 1832,
+      "negative": 1133,
+      "undetermined": 0,
+      "spans": 3302,
+      "positive_excluding_implicit_true": 1685,
+      "quality_good": 2946,
+      "positive_among_quality_good": 1818,
+      "hallucination_rate": 0.6179,
+      "hallucination_rate_quality_good": 0.6171
+    },
+    "mistral-7B-instruct": {
+      "responses": 2965,
+      "positive": 1953,
+      "negative": 1012,
+      "undetermined": 0,
+      "spans": 3562,
+      "positive_excluding_implicit_true": 1822,
+      "quality_good": 2911,
+      "positive_among_quality_good": 1950,
+      "hallucination_rate": 0.6587,
+      "hallucination_rate_quality_good": 0.6699
+    }
+  },
+  "responses_by_split_and_task": {
+    "test/Data2txt": {
+      "responses": 900,
+      "positive": 579,
+      "negative": 321,
+      "undetermined": 0,
+      "spans": 1054,
+      "positive_excluding_implicit_true": 564,
+      "quality_good": 900,
+      "positive_among_quality_good": 579,
+      "hallucination_rate": 0.6433,
+      "hallucination_rate_quality_good": 0.6433
+    },
+    "test/QA": {
+      "responses": 900,
+      "positive": 160,
+      "negative": 740,
+      "undetermined": 0,
+      "spans": 235,
+      "positive_excluding_implicit_true": 134,
+      "quality_good": 875,
+      "positive_among_quality_good": 160,
+      "hallucination_rate": 0.1778,
+      "hallucination_rate_quality_good": 0.1829
+    },
+    "test/Summary": {
+      "responses": 900,
+      "positive": 204,
+      "negative": 696,
+      "undetermined": 0,
+      "spans": 244,
+      "positive_excluding_implicit_true": 196,
+      "quality_good": 900,
+      "positive_among_quality_good": 204,
+      "hallucination_rate": 0.2267,
+      "hallucination_rate_quality_good": 0.2267
+    },
+    "train/Data2txt": {
+      "responses": 5298,
+      "positive": 3675,
+      "negative": 1623,
+      "undetermined": 0,
+      "spans": 8236,
+      "positive_excluding_implicit_true": 3537,
+      "quality_good": 5295,
+      "positive_among_quality_good": 3672,
+      "hallucination_rate": 0.6937,
+      "hallucination_rate_quality_good": 0.6935
+    },
+    "train/QA": {
+      "responses": 5034,
+      "positive": 1564,
+      "negative": 3470,
+      "undetermined": 0,
+      "spans": 2692,
+      "positive_excluding_implicit_true": 1199,
+      "quality_good": 4892,
+      "positive_among_quality_good": 1546,
+      "hallucination_rate": 0.3107,
+      "hallucination_rate_quality_good": 0.316
+    },
+    "train/Summary": {
+      "responses": 4758,
+      "positive": 1482,
+      "negative": 3276,
+      "undetermined": 0,
+      "spans": 1828,
+      "positive_excluding_implicit_true": 1380,
+      "quality_good": 4755,
+      "positive_among_quality_good": 1480,
+      "hallucination_rate": 0.3115,
+      "hallucination_rate_quality_good": 0.3113
+    }
+  },
+  "responses_by_task_and_model": {
+    "Data2txt/gpt-3.5-turbo-0613": {
+      "responses": 1033,
+      "positive": 272,
+      "negative": 761,
+      "undetermined": 0,
+      "spans": 384,
+      "positive_excluding_implicit_true": 247,
+      "quality_good": 1033,
+      "positive_among_quality_good": 272,
+      "hallucination_rate": 0.2633,
+      "hallucination_rate_quality_good": 0.2633
+    },
+    "Data2txt/gpt-4-0613": {
+      "responses": 1033,
+      "positive": 290,
+      "negative": 743,
+      "undetermined": 0,
+      "spans": 354,
+      "positive_excluding_implicit_true": 271,
+      "quality_good": 1033,
+      "positive_among_quality_good": 290,
+      "hallucination_rate": 0.2807,
+      "hallucination_rate_quality_good": 0.2807
+    },
+    "Data2txt/llama-2-13b-chat": {
+      "responses": 1033,
+      "positive": 983,
+      "negative": 50,
+      "undetermined": 0,
+      "spans": 2803,
+      "positive_excluding_implicit_true": 975,
+      "quality_good": 1032,
+      "positive_among_quality_good": 982,
+      "hallucination_rate": 0.9516,
+      "hallucination_rate_quality_good": 0.9516
+    },
+    "Data2txt/llama-2-70b-chat": {
+      "responses": 1033,
+      "positive": 863,
+      "negative": 170,
+      "undetermined": 0,
+      "spans": 1834,
+      "positive_excluding_implicit_true": 819,
+      "quality_good": 1033,
+      "positive_among_quality_good": 863,
+      "hallucination_rate": 0.8354,
+      "hallucination_rate_quality_good": 0.8354
+    },
+    "Data2txt/llama-2-7b-chat": {
+      "responses": 1033,
+      "positive": 888,
+      "negative": 145,
+      "undetermined": 0,
+      "spans": 1775,
+      "positive_excluding_implicit_true": 850,
+      "quality_good": 1032,
+      "positive_among_quality_good": 887,
+      "hallucination_rate": 0.8596,
+      "hallucination_rate_quality_good": 0.8595
+    },
+    "Data2txt/mistral-7B-instruct": {
+      "responses": 1033,
+      "positive": 958,
+      "negative": 75,
+      "undetermined": 0,
+      "spans": 2140,
+      "positive_excluding_implicit_true": 939,
+      "quality_good": 1032,
+      "positive_among_quality_good": 957,
+      "hallucination_rate": 0.9274,
+      "hallucination_rate_quality_good": 0.9273
+    },
+    "QA/gpt-3.5-turbo-0613": {
+      "responses": 989,
+      "positive": 75,
+      "negative": 914,
+      "undetermined": 0,
+      "spans": 89,
+      "positive_excluding_implicit_true": 48,
+      "quality_good": 930,
+      "positive_among_quality_good": 75,
+      "hallucination_rate": 0.0758,
+      "hallucination_rate_quality_good": 0.0806
+    },
+    "QA/gpt-4-0613": {
+      "responses": 989,
+      "positive": 42,
+      "negative": 947,
+      "undetermined": 0,
+      "spans": 51,
+      "positive_excluding_implicit_true": 30,
+      "quality_good": 961,
+      "positive_among_quality_good": 42,
+      "hallucination_rate": 0.0425,
+      "hallucination_rate_quality_good": 0.0437
+    },
+    "QA/llama-2-13b-chat": {
+      "responses": 989,
+      "positive": 399,
+      "negative": 590,
+      "undetermined": 0,
+      "spans": 654,
+      "positive_excluding_implicit_true": 294,
+      "quality_good": 984,
+      "positive_among_quality_good": 396,
+      "hallucination_rate": 0.4034,
+      "hallucination_rate_quality_good": 0.4024
+    },
+    "QA/llama-2-70b-chat": {
+      "responses": 989,
+      "positive": 320,
+      "negative": 669,
+      "undetermined": 0,
+      "spans": 529,
+      "positive_excluding_implicit_true": 244,
+      "quality_good": 982,
+      "positive_among_quality_good": 318,
+      "hallucination_rate": 0.3236,
+      "hallucination_rate_quality_good": 0.3238
+    },
+    "QA/llama-2-7b-chat": {
+      "responses": 989,
+      "positive": 510,
+      "negative": 479,
+      "undetermined": 0,
+      "spans": 1010,
+      "positive_excluding_implicit_true": 425,
+      "quality_good": 971,
+      "positive_among_quality_good": 497,
+      "hallucination_rate": 0.5157,
+      "hallucination_rate_quality_good": 0.5118
+    },
+    "QA/mistral-7B-instruct": {
+      "responses": 989,
+      "positive": 378,
+      "negative": 611,
+      "undetermined": 0,
+      "spans": 594,
+      "positive_excluding_implicit_true": 292,
+      "quality_good": 939,
+      "positive_among_quality_good": 378,
+      "hallucination_rate": 0.3822,
+      "hallucination_rate_quality_good": 0.4026
+    },
+    "Summary/gpt-3.5-turbo-0613": {
+      "responses": 943,
+      "positive": 54,
+      "negative": 889,
+      "undetermined": 0,
+      "spans": 60,
+      "positive_excluding_implicit_true": 41,
+      "quality_good": 943,
+      "positive_among_quality_good": 54,
+      "hallucination_rate": 0.0573,
+      "hallucination_rate_quality_good": 0.0573
+    },
+    "Summary/gpt-4-0613": {
+      "responses": 943,
+      "positive": 74,
+      "negative": 869,
+      "undetermined": 0,
+      "spans": 80,
+      "positive_excluding_implicit_true": 65,
+      "quality_good": 943,
+      "positive_among_quality_good": 74,
+      "hallucination_rate": 0.0785,
+      "hallucination_rate_quality_good": 0.0785
+    },
+    "Summary/llama-2-13b-chat": {
+      "responses": 943,
+      "positive": 295,
+      "negative": 648,
+      "undetermined": 0,
+      "spans": 342,
+      "positive_excluding_implicit_true": 276,
+      "quality_good": 943,
+      "positive_among_quality_good": 295,
+      "hallucination_rate": 0.3128,
+      "hallucination_rate_quality_good": 0.3128
+    },
+    "Summary/llama-2-70b-chat": {
+      "responses": 943,
+      "positive": 212,
+      "negative": 731,
+      "undetermined": 0,
+      "spans": 245,
+      "positive_excluding_implicit_true": 193,
+      "quality_good": 943,
+      "positive_among_quality_good": 212,
+      "hallucination_rate": 0.2248,
+      "hallucination_rate_quality_good": 0.2248
+    },
+    "Summary/llama-2-7b-chat": {
+      "responses": 943,
+      "positive": 434,
+      "negative": 509,
+      "undetermined": 0,
+      "spans": 517,
+      "positive_excluding_implicit_true": 410,
+      "quality_good": 943,
+      "positive_among_quality_good": 434,
+      "hallucination_rate": 0.4602,
+      "hallucination_rate_quality_good": 0.4602
+    },
+    "Summary/mistral-7B-instruct": {
+      "responses": 943,
+      "positive": 617,
+      "negative": 326,
+      "undetermined": 0,
+      "spans": 828,
+      "positive_excluding_implicit_true": 591,
+      "quality_good": 940,
+      "positive_among_quality_good": 615,
+      "hallucination_rate": 0.6543,
+      "hallucination_rate_quality_good": 0.6543
+    }
+  },
+  "responses_by_quality": {
+    "good": {
+      "responses": 17617,
+      "positive": 7641,
+      "negative": 9976,
+      "undetermined": 0,
+      "spans": 14226,
+      "positive_excluding_implicit_true": 6991,
+      "quality_good": 17617,
+      "positive_among_quality_good": 7641,
+      "hallucination_rate": 0.4337,
+      "hallucination_rate_quality_good": 0.4337
+    },
+    "incorrect_refusal": {
+      "responses": 144,
+      "positive": 1,
+      "negative": 143,
+      "undetermined": 0,
+      "spans": 1,
+      "positive_excluding_implicit_true": 1,
+      "quality_good": 0,
+      "positive_among_quality_good": 0,
+      "hallucination_rate": 0.0069,
+      "hallucination_rate_quality_good": null
+    },
+    "truncated": {
+      "responses": 29,
+      "positive": 22,
+      "negative": 7,
+      "undetermined": 0,
+      "spans": 62,
+      "positive_excluding_implicit_true": 18,
+      "quality_good": 0,
+      "positive_among_quality_good": 0,
+      "hallucination_rate": 0.7586,
+      "hallucination_rate_quality_good": null
+    }
+  },
+  "temperature_values": {
+    "0.7": 10089,
+    "0.775": 1610,
+    "0.85": 1478,
+    "0.925": 1012,
+    "1.0": 3601
+  },
+  "spans_by_label_type": {
+    "Evident Baseless Info": 6237,
+    "Evident Conflict": 5324,
+    "Subtle Baseless Info": 2527,
+    "Subtle Conflict": 201
+  },
+  "spans_by_task_and_label_type": {
+    "Data2txt": {
+      "Evident Conflict": 4174,
+      "Evident Baseless Info": 3618,
+      "Subtle Baseless Info": 1435,
+      "Subtle Conflict": 63
+    },
+    "QA": {
+      "Evident Baseless Info": 1562,
+      "Subtle Baseless Info": 893,
+      "Evident Conflict": 423,
+      "Subtle Conflict": 49
+    },
+    "Summary": {
+      "Evident Baseless Info": 1057,
+      "Evident Conflict": 727,
+      "Subtle Baseless Info": 199,
+      "Subtle Conflict": 89
+    }
+  },
+  "spans_by_model_and_label_type": {
+    "gpt-3.5-turbo-0613": {
+      "Evident Conflict": 243,
+      "Evident Baseless Info": 156,
+      "Subtle Baseless Info": 115,
+      "Subtle Conflict": 19
+    },
+    "gpt-4-0613": {
+      "Evident Baseless Info": 272,
+      "Evident Conflict": 130,
+      "Subtle Baseless Info": 57,
+      "Subtle Conflict": 26
+    },
+    "llama-2-13b-chat": {
+      "Evident Baseless Info": 1557,
+      "Evident Conflict": 1448,
+      "Subtle Baseless Info": 752,
+      "Subtle Conflict": 42
+    },
+    "llama-2-70b-chat": {
+      "Evident Baseless Info": 1276,
+      "Evident Conflict": 745,
+      "Subtle Baseless Info": 556,
+      "Subtle Conflict": 31
+    },
+    "llama-2-7b-chat": {
+      "Evident Baseless Info": 1455,
+      "Evident Conflict": 1227,
+      "Subtle Baseless Info": 572,
+      "Subtle Conflict": 48
+    },
+    "mistral-7B-instruct": {
+      "Evident Conflict": 1531,
+      "Evident Baseless Info": 1521,
+      "Subtle Baseless Info": 475,
+      "Subtle Conflict": 35
+    }
+  },
+  "span_flag_values": {
+    "due_to_null=False": 12647,
+    "due_to_null=True": 1642,
+    "implicit_true=False": 12361,
+    "implicit_true=True": 1928
+  },
+  "spans_per_response": {
+    "Data2txt": {
+      "0": 1944,
+      "1": 1703,
+      "2": 1224,
+      "3": 677,
+      "4": 349,
+      "5": 175,
+      "6": 78,
+      "7": 26,
+      "8": 13,
+      "9": 7,
+      "10": 2
+    },
+    "QA": {
+      "0": 4210,
+      "1": 1054,
+      "2": 392,
+      "3": 145,
+      "4": 73,
+      "5": 29,
+      "6": 14,
+      "7": 12,
+      "8": 2,
+      "9": 1,
+      "10": 1,
+      "14": 1
+    },
+    "Summary": {
+      "0": 3972,
+      "1": 1381,
+      "2": 247,
+      "3": 41,
+      "4": 11,
+      "5": 6
+    },
+    "all": {
+      "0": 10126,
+      "1": 4138,
+      "2": 1863,
+      "3": 863,
+      "4": 433,
+      "5": 210,
+      "6": 92,
+      "7": 38,
+      "8": 15,
+      "9": 8,
+      "10": 3,
+      "14": 1
+    }
+  },
+  "span_length_chars": {
+    "Data2txt": {
+      "n": 9290,
+      "mean": 32.14,
+      "std": 26.59,
+      "min": 1.0,
+      "p5": 6.0,
+      "p25": 16.0,
+      "median": 24.0,
+      "p75": 41.0,
+      "p95": 85.55,
+      "max": 343.0
+    },
+    "QA": {
+      "n": 2927,
+      "mean": 115.17,
+      "std": 142.71,
+      "min": 1.0,
+      "p5": 9.0,
+      "p25": 38.0,
+      "median": 80.0,
+      "p75": 137.5,
+      "p95": 314.7,
+      "max": 1441.0
+    },
+    "Summary": {
+      "n": 2072,
+      "mean": 58.28,
+      "std": 54.31,
+      "min": 2.0,
+      "p5": 10.0,
+      "p25": 25.0,
+      "median": 46.0,
+      "p75": 75.0,
+      "p95": 142.0,
+      "max": 876.0
+    },
+    "all": {
+      "n": 14289,
+      "mean": 52.94,
+      "std": 78.34,
+      "min": 1.0,
+      "p5": 6.0,
+      "p25": 18.0,
+      "median": 32.0,
+      "p75": 61.0,
+      "p95": 154.0,
+      "max": 1441.0
+    }
+  },
+  "span_length_words": {
+    "Data2txt": {
+      "n": 9290,
+      "mean": 5.3,
+      "std": 4.52,
+      "min": 1.0,
+      "p5": 1.0,
+      "p25": 2.0,
+      "median": 4.0,
+      "p75": 7.0,
+      "p95": 14.0,
+      "max": 54.0
+    },
+    "QA": {
+      "n": 2927,
+      "mean": 19.4,
+      "std": 23.94,
+      "min": 1.0,
+      "p5": 2.0,
+      "p25": 6.0,
+      "median": 14.0,
+      "p75": 23.0,
+      "p95": 54.0,
+      "max": 256.0
+    },
+    "Summary": {
+      "n": 2072,
+      "mean": 9.61,
+      "std": 8.6,
+      "min": 1.0,
+      "p5": 2.0,
+      "p25": 4.0,
+      "median": 8.0,
+      "p75": 13.0,
+      "p95": 23.0,
+      "max": 128.0
+    },
+    "all": {
+      "n": 14289,
+      "mean": 8.81,
+      "std": 13.13,
+      "min": 1.0,
+      "p5": 1.0,
+      "p25": 3.0,
+      "median": 5.0,
+      "p75": 10.0,
+      "p95": 25.0,
+      "max": 256.0
+    }
+  },
+  "response_length_chars": {
+    "Data2txt": {
+      "n": 6198,
+      "mean": 999.36,
+      "std": 290.79,
+      "min": 218.0,
+      "p5": 630.85,
+      "p25": 779.0,
+      "median": 914.0,
+      "p75": 1223.0,
+      "p95": 1529.0,
+      "max": 2053.0
+    },
+    "QA": {
+      "n": 5934,
+      "mean": 686.54,
+      "std": 352.64,
+      "min": 7.0,
+      "p5": 112.65,
+      "p25": 456.0,
+      "median": 646.0,
+      "p75": 880.0,
+      "p95": 1329.0,
+      "max": 2338.0
+    },
+    "Summary": {
+      "n": 5658,
+      "mean": 693.3,
+      "std": 316.42,
+      "min": 40.0,
+      "p5": 317.0,
+      "p25": 484.0,
+      "median": 618.5,
+      "p75": 835.0,
+      "p95": 1330.0,
+      "max": 4007.0
+    },
+    "all": {
+      "n": 17790,
+      "mean": 797.68,
+      "std": 352.9,
+      "min": 7.0,
+      "p5": 298.0,
+      "p25": 553.0,
+      "median": 758.5,
+      "p75": 987.0,
+      "p95": 1448.0,
+      "max": 4007.0
+    }
+  },
+  "response_length_words": {
+    "Data2txt": {
+      "n": 6198,
+      "mean": 158.99,
+      "std": 46.41,
+      "min": 35.0,
+      "p5": 99.0,
+      "p25": 124.0,
+      "median": 145.0,
+      "p75": 195.0,
+      "p95": 244.0,
+      "max": 369.0
+    },
+    "QA": {
+      "n": 5934,
+      "mean": 118.83,
+      "std": 61.77,
+      "min": 1.0,
+      "p5": 19.65,
+      "p25": 78.0,
+      "median": 112.0,
+      "p75": 155.0,
+      "p95": 231.0,
+      "max": 381.0
+    },
+    "Summary": {
+      "n": 5658,
+      "mean": 111.87,
+      "std": 50.09,
+      "min": 7.0,
+      "p5": 52.0,
+      "p25": 79.0,
+      "median": 100.0,
+      "p75": 135.0,
+      "p95": 213.0,
+      "max": 632.0
+    },
+    "all": {
+      "n": 17790,
+      "mean": 130.61,
+      "std": 57.1,
+      "min": 1.0,
+      "p5": 49.0,
+      "p25": 91.0,
+      "median": 124.0,
+      "p75": 162.75,
+      "p95": 234.0,
+      "max": 632.0
+    }
+  },
+  "context_length_chars": {
+    "Data2txt": {
+      "n": 1033,
+      "mean": 2436.73,
+      "std": 815.74,
+      "min": 984.0,
+      "p5": 1507.6,
+      "p25": 1861.0,
+      "median": 2251.0,
+      "p75": 2800.0,
+      "p95": 3946.0,
+      "max": 7628.0
+    },
+    "QA": {
+      "n": 989,
+      "mean": 1347.59,
+      "std": 440.19,
+      "min": 459.0,
+      "p5": 794.8,
+      "p25": 943.0,
+      "median": 1228.0,
+      "p75": 1744.0,
+      "p95": 2053.6,
+      "max": 2804.0
+    },
+    "Summary": {
+      "n": 943,
+      "mean": 3317.75,
+      "std": 1909.56,
+      "min": 607.0,
+      "p5": 1326.6,
+      "p25": 2015.5,
+      "median": 2545.0,
+      "p75": 4282.0,
+      "p95": 7319.9,
+      "max": 10664.0
+    },
+    "all": {
+      "n": 2965,
+      "mean": 2353.64,
+      "std": 1446.31,
+      "min": 459.0,
+      "p5": 867.2,
+      "p25": 1538.0,
+      "median": 1983.0,
+      "p75": 2666.0,
+      "p95": 5310.2,
+      "max": 10664.0
+    }
+  },
+  "context_length_words": {
+    "Data2txt": {
+      "n": 1033,
+      "mean": 353.96,
+      "std": 147.4,
+      "min": 117.0,
+      "p5": 188.6,
+      "p25": 250.0,
+      "median": 319.0,
+      "p75": 419.0,
+      "p95": 620.4,
+      "max": 1253.0
+    },
+    "QA": {
+      "n": 989,
+      "mean": 235.8,
+      "std": 81.65,
+      "min": 75.0,
+      "p5": 130.4,
+      "p25": 163.0,
+      "median": 217.0,
+      "p75": 306.0,
+      "p95": 365.0,
+      "max": 498.0
+    },
+    "Summary": {
+      "n": 943,
+      "mean": 554.7,
+      "std": 321.98,
+      "min": 102.0,
+      "p5": 213.0,
+      "p25": 334.0,
+      "median": 428.0,
+      "p75": 718.0,
+      "p95": 1252.3,
+      "max": 1749.0
+    },
+    "all": {
+      "n": 2965,
+      "mean": 378.39,
+      "std": 244.22,
+      "min": 75.0,
+      "p5": 147.0,
+      "p25": 226.0,
+      "median": 317.0,
+      "p75": 425.0,
+      "p95": 905.0,
+      "max": 1749.0
+    }
+  },
+  "prompt_length_chars": {
+    "Data2txt": {
+      "n": 1033,
+      "mean": 2758.99,
+      "std": 816.2,
+      "min": 1306.0,
+      "p5": 1829.6,
+      "p25": 2183.0,
+      "median": 2573.0,
+      "p75": 3122.0,
+      "p95": 4266.8,
+      "max": 7949.0
+    },
+    "QA": {
+      "n": 989,
+      "mean": 1671.0,
+      "std": 439.06,
+      "min": 770.0,
+      "p5": 1119.0,
+      "p25": 1266.0,
+      "median": 1549.0,
+      "p75": 2064.0,
+      "p95": 2382.6,
+      "max": 3113.0
+    },
+    "Summary": {
+      "n": 943,
+      "mean": 3372.29,
+      "std": 1909.89,
+      "min": 661.0,
+      "p5": 1380.6,
+      "p25": 2069.5,
+      "median": 2600.0,
+      "p75": 4337.0,
+      "p95": 7374.9,
+      "max": 10719.0
+    },
+    "all": {
+      "n": 2965,
+      "mean": 2591.14,
+      "std": 1393.85,
+      "min": 661.0,
+      "p5": 1179.2,
+      "p25": 1788.0,
+      "median": 2234.0,
+      "p75": 2901.0,
+      "p95": 5498.2,
+      "max": 10719.0
+    }
+  },
+  "length_definitions": "chars = Unicode code points; words = whitespace-separated tokens. Context = QA passages string, Summary article, Data2txt structured data serialised with json.dumps (the prompt embeds a Python-dict rendering, so prompt length is reported separately). Paper Table 2 lengths use a different (unstated) unit and are not compared.",
+  "missing_values": {
+    "response.temperature_null": 0,
+    "response.response_blank": 0,
+    "span.meta_null": 89,
+    "span.meta_blank": 0,
+    "span.implicit_true_null": 0,
+    "span.due_to_null_null": 0,
+    "source.prompt_blank": 0,
+    "source.context_blank": 0,
+    "source.split_undetermined": 0
+  },
+  "data2txt_null_valued_top_level_fields": {
+    "hours": 148
+  },
+  "response_integrity_flags": {
+    "span_text_occurs_multiple_times": 180,
+    "overlapping_spans": 115,
+    "meta_header_disagrees_with_label_type": 86,
+    "duplicate_spans": 53
+  },
+  "derived_label_status": {
+    "negative_no_annotated_span": 10126,
+    "positive_annotated_span": 7664
+  },
+  "exclusions_by_reason": {}
+}

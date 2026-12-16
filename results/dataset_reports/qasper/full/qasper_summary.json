@@ -1,0 +1,731 @@
+{
+  "dataset": "qasper",
+  "source": "allenai/qasper",
+  "revision": "06806e4608976fc2fac0a090ac425d5b2b29caf4",
+  "mode": "full",
+  "pilot_examples_per_split": null,
+  "random_seed": 42,
+  "created_at": "2026-12-13T00:09:10.634257+00:00",
+  "definitions": {
+    "total_records": "processed question records (one per question)",
+    "answer_annotations": "individual annotator answers; a question may have several",
+    "answer_type": "derived per annotation with the official evaluator precedence (unanswerable > extractive > abstractive > yes_no); null = annotation without answer",
+    "missing": "None, NaN, empty/whitespace-only string, or empty list"
+  },
+  "split_sizes": {
+    "train": {
+      "raw_papers": 888,
+      "selected_papers": 888,
+      "processed_papers": 888,
+      "processed_questions": 2593,
+      "answer_annotations": 2675
+    },
+    "validation": {
+      "raw_papers": 281,
+      "selected_papers": 281,
+      "processed_papers": 281,
+      "processed_questions": 1005,
+      "answer_annotations": 1764
+    },
+    "test": {
+      "raw_papers": 416,
+      "selected_papers": 416,
+      "processed_papers": 416,
+      "processed_questions": 1451,
+      "answer_annotations": 3554
+    }
+  },
+  "total_records": 5049,
+  "num_papers": 1585,
+  "num_unique_paper_ids": 1585,
+  "num_questions": 5049,
+  "num_answer_annotations": 7993,
+  "overall": {
+    "papers": 1585,
+    "questions": 5049,
+    "unique_question_ids": 5049,
+    "answer_annotations": 7993,
+    "answer_type_distribution": {
+      "extractive": {
+        "count": 4142,
+        "pct": 51.82
+      },
+      "abstractive": {
+        "count": 1931,
+        "pct": 24.16
+      },
+      "yes_no": {
+        "count": 1110,
+        "pct": 13.89
+      },
+      "unanswerable": {
+        "count": 810,
+        "pct": 10.13
+      }
+    },
+    "annotations_per_question": {
+      "1": {
+        "count": 2796,
+        "pct": 55.38
+      },
+      "2": {
+        "count": 1648,
+        "pct": 32.64
+      },
+      "3": {
+        "count": 531,
+        "pct": 10.52
+      },
+      "4": {
+        "count": 65,
+        "pct": 1.29
+      },
+      "5": {
+        "count": 6,
+        "pct": 0.12
+      },
+      "6": {
+        "count": 3,
+        "pct": 0.06
+      }
+    },
+    "answer_type_agreement": {
+      "questions_with_single_annotation": 2796,
+      "questions_all_annotators_same_type": 1404,
+      "questions_annotators_differ_in_type": 849
+    },
+    "questions_per_paper": {
+      "min": 1,
+      "max": 12,
+      "mean": 3.185
+    },
+    "evidence": {
+      "evidence_items": 12761,
+      "figure_or_table_evidence (FLOAT SELECTED)": 1098,
+      "paragraph_evidence_found_verbatim_in_full_text": 10738,
+      "paragraph_evidence_not_found_in_full_text": 925,
+      "answerable_annotations_without_evidence": 213,
+      "answerable_annotations": 7183
+    },
+    "missing_values": {
+      "paper_level": {
+        "title": {
+          "missing": 0,
+          "total": 1585,
+          "missing_pct": 0.0
+        },
+        "abstract": {
+          "missing": 0,
+          "total": 1585,
+          "missing_pct": 0.0
+        },
+        "full_text": {
+          "missing": 1,
+          "total": 1585,
+          "missing_pct": 0.06
+        },
+        "figures_and_tables": {
+          "missing": 34,
+          "total": 1585,
+          "missing_pct": 2.15
+        },
+        "questions": {
+          "missing": 0,
+          "total": 1585,
+          "missing_pct": 0.0
+        }
+      },
+      "question_level": {
+        "question": {
+          "missing": 0,
+          "total": 5049,
+          "missing_pct": 0.0
+        },
+        "answers": {
+          "missing": 0,
+          "total": 5049,
+          "missing_pct": 0.0
+        },
+        "nlp_background": {
+          "missing": 1173,
+          "total": 5049,
+          "missing_pct": 23.23
+        },
+        "topic_background": {
+          "missing": 1324,
+          "total": 5049,
+          "missing_pct": 26.22
+        },
+        "paper_read": {
+          "missing": 1324,
+          "total": 5049,
+          "missing_pct": 26.22
+        },
+        "search_query": {
+          "missing": 3511,
+          "total": 5049,
+          "missing_pct": 69.54
+        },
+        "question_writer": {
+          "missing": 0,
+          "total": 5049,
+          "missing_pct": 0.0
+        }
+      },
+      "answer_level": {
+        "annotation_id": {
+          "missing": 0,
+          "total": 7993,
+          "missing_pct": 0.0
+        },
+        "worker_id": {
+          "missing": 0,
+          "total": 7993,
+          "missing_pct": 0.0
+        },
+        "answer_type (no answer content)": {
+          "missing": 0,
+          "total": 7993,
+          "missing_pct": 0.0
+        },
+        "extractive_spans": {
+          "missing": 3851,
+          "total": 7993,
+          "missing_pct": 48.18
+        },
+        "free_form_answer": {
+          "missing": 6062,
+          "total": 7993,
+          "missing_pct": 75.84
+        },
+        "yes_no": {
+          "missing": 6883,
+          "total": 7993,
+          "missing_pct": 86.11
+        },
+        "evidence": {
+          "missing": 1023,
+          "total": 7993,
+          "missing_pct": 12.8
+        },
+        "highlighted_evidence": {
+          "missing": 998,
+          "total": 7993,
+          "missing_pct": 12.49
+        }
+      }
+    }
+  },
+  "per_split": {
+    "train": {
+      "papers": 888,
+      "questions": 2593,
+      "unique_question_ids": 2593,
+      "answer_annotations": 2675,
+      "answer_type_distribution": {
+        "extractive": {
+          "count": 1363,
+          "pct": 50.95
+        },
+        "abstractive": {
+          "count": 622,
+          "pct": 23.25
+        },
+        "yes_no": {
+          "count": 409,
+          "pct": 15.29
+        },
+        "unanswerable": {
+          "count": 281,
+          "pct": 10.5
+        }
+      },
+      "annotations_per_question": {
+        "1": {
+          "count": 2511,
+          "pct": 96.84
+        },
+        "2": {
+          "count": 82,
+          "pct": 3.16
+        }
+      },
+      "answer_type_agreement": {
+        "questions_with_single_annotation": 2511,
+        "questions_all_annotators_same_type": 63,
+        "questions_annotators_differ_in_type": 19
+      },
+      "questions_per_paper": {
+        "min": 1,
+        "max": 12,
+        "mean": 2.92
+      },
+      "evidence": {
+        "evidence_items": 4209,
+        "figure_or_table_evidence (FLOAT SELECTED)": 386,
+        "paragraph_evidence_found_verbatim_in_full_text": 3534,
+        "paragraph_evidence_not_found_in_full_text": 289,
+        "answerable_annotations_without_evidence": 86,
+        "answerable_annotations": 2394
+      },
+      "missing_values": {
+        "paper_level": {
+          "title": {
+            "missing": 0,
+            "total": 888,
+            "missing_pct": 0.0
+          },
+          "abstract": {
+            "missing": 0,
+            "total": 888,
+            "missing_pct": 0.0
+          },
+          "full_text": {
+            "missing": 1,
+            "total": 888,
+            "missing_pct": 0.11
+          },
+          "figures_and_tables": {
+            "missing": 20,
+            "total": 888,
+            "missing_pct": 2.25
+          },
+          "questions": {
+            "missing": 0,
+            "total": 888,
+            "missing_pct": 0.0
+          }
+        },
+        "question_level": {
+          "question": {
+            "missing": 0,
+            "total": 2593,
+            "missing_pct": 0.0
+          },
+          "answers": {
+            "missing": 0,
+            "total": 2593,
+            "missing_pct": 0.0
+          },
+          "nlp_background": {
+            "missing": 471,
+            "total": 2593,
+            "missing_pct": 18.16
+          },
+          "topic_background": {
+            "missing": 533,
+            "total": 2593,
+            "missing_pct": 20.56
+          },
+          "paper_read": {
+            "missing": 533,
+            "total": 2593,
+            "missing_pct": 20.56
+          },
+          "search_query": {
+            "missing": 1733,
+            "total": 2593,
+            "missing_pct": 66.83
+          },
+          "question_writer": {
+            "missing": 0,
+            "total": 2593,
+            "missing_pct": 0.0
+          }
+        },
+        "answer_level": {
+          "annotation_id": {
+            "missing": 0,
+            "total": 2675,
+            "missing_pct": 0.0
+          },
+          "worker_id": {
+            "missing": 0,
+            "total": 2675,
+            "missing_pct": 0.0
+          },
+          "answer_type (no answer content)": {
+            "missing": 0,
+            "total": 2675,
+            "missing_pct": 0.0
+          },
+          "extractive_spans": {
+            "missing": 1312,
+            "total": 2675,
+            "missing_pct": 49.05
+          },
+          "free_form_answer": {
+            "missing": 2053,
+            "total": 2675,
+            "missing_pct": 76.75
+          },
+          "yes_no": {
+            "missing": 2266,
+            "total": 2675,
+            "missing_pct": 84.71
+          },
+          "evidence": {
+            "missing": 367,
+            "total": 2675,
+            "missing_pct": 13.72
+          },
+          "highlighted_evidence": {
+            "missing": 358,
+            "total": 2675,
+            "missing_pct": 13.38
+          }
+        }
+      }
+    },
+    "validation": {
+      "papers": 281,
+      "questions": 1005,
+      "unique_question_ids": 1005,
+      "answer_annotations": 1764,
+      "answer_type_distribution": {
+        "extractive": {
+          "count": 962,
+          "pct": 54.54
+        },
+        "abstractive": {
+          "count": 431,
+          "pct": 24.43
+        },
+        "yes_no": {
+          "count": 208,
+          "pct": 11.79
+        },
+        "unanswerable": {
+          "count": 163,
+          "pct": 9.24
+        }
+      },
+      "annotations_per_question": {
+        "1": {
+          "count": 261,
+          "pct": 25.97
+        },
+        "2": {
+          "count": 729,
+          "pct": 72.54
+        },
+        "3": {
+          "count": 15,
+          "pct": 1.49
+        }
+      },
+      "answer_type_agreement": {
+        "questions_with_single_annotation": 261,
+        "questions_all_annotators_same_type": 483,
+        "questions_annotators_differ_in_type": 261
+      },
+      "questions_per_paper": {
+        "min": 1,
+        "max": 12,
+        "mean": 3.577
+      },
+      "evidence": {
+        "evidence_items": 2808,
+        "figure_or_table_evidence (FLOAT SELECTED)": 253,
+        "paragraph_evidence_found_verbatim_in_full_text": 2349,
+        "paragraph_evidence_not_found_in_full_text": 206,
+        "answerable_annotations_without_evidence": 49,
+        "answerable_annotations": 1601
+      },
+      "missing_values": {
+        "paper_level": {
+          "title": {
+            "missing": 0,
+            "total": 281,
+            "missing_pct": 0.0
+          },
+          "abstract": {
+            "missing": 0,
+            "total": 281,
+            "missing_pct": 0.0
+          },
+          "full_text": {
+            "missing": 0,
+            "total": 281,
+            "missing_pct": 0.0
+          },
+          "figures_and_tables": {
+            "missing": 6,
+            "total": 281,
+            "missing_pct": 2.14
+          },
+          "questions": {
+            "missing": 0,
+            "total": 281,
+            "missing_pct": 0.0
+          }
+        },
+        "question_level": {
+          "question": {
+            "missing": 0,
+            "total": 1005,
+            "missing_pct": 0.0
+          },
+          "answers": {
+            "missing": 0,
+            "total": 1005,
+            "missing_pct": 0.0
+          },
+          "nlp_background": {
+            "missing": 289,
+            "total": 1005,
+            "missing_pct": 28.76
+          },
+          "topic_background": {
+            "missing": 356,
+            "total": 1005,
+            "missing_pct": 35.42
+          },
+          "paper_read": {
+            "missing": 356,
+            "total": 1005,
+            "missing_pct": 35.42
+          },
+          "search_query": {
+            "missing": 733,
+            "total": 1005,
+            "missing_pct": 72.94
+          },
+          "question_writer": {
+            "missing": 0,
+            "total": 1005,
+            "missing_pct": 0.0
+          }
+        },
+        "answer_level": {
+          "annotation_id": {
+            "missing": 0,
+            "total": 1764,
+            "missing_pct": 0.0
+          },
+          "worker_id": {
+            "missing": 0,
+            "total": 1764,
+            "missing_pct": 0.0
+          },
+          "answer_type (no answer content)": {
+            "missing": 0,
+            "total": 1764,
+            "missing_pct": 0.0
+          },
+          "extractive_spans": {
+            "missing": 802,
+            "total": 1764,
+            "missing_pct": 45.46
+          },
+          "free_form_answer": {
+            "missing": 1333,
+            "total": 1764,
+            "missing_pct": 75.57
+          },
+          "yes_no": {
+            "missing": 1556,
+            "total": 1764,
+            "missing_pct": 88.21
+          },
+          "evidence": {
+            "missing": 212,
+            "total": 1764,
+            "missing_pct": 12.02
+          },
+          "highlighted_evidence": {
+            "missing": 209,
+            "total": 1764,
+            "missing_pct": 11.85
+          }
+        }
+      }
+    },
+    "test": {
+      "papers": 416,
+      "questions": 1451,
+      "unique_question_ids": 1451,
+      "answer_annotations": 3554,
+      "answer_type_distribution": {
+        "extractive": {
+          "count": 1817,
+          "pct": 51.13
+        },
+        "abstractive": {
+          "count": 878,
+          "pct": 24.7
+        },
+        "yes_no": {
+          "count": 493,
+          "pct": 13.87
+        },
+        "unanswerable": {
+          "count": 366,
+          "pct": 10.3
+        }
+      },
+      "annotations_per_question": {
+        "1": {
+          "count": 24,
+          "pct": 1.65
+        },
+        "2": {
+          "count": 837,
+          "pct": 57.68
+        },
+        "3": {
+          "count": 516,
+          "pct": 35.56
+        },
+        "4": {
+          "count": 65,
+          "pct": 4.48
+        },
+        "5": {
+          "count": 6,
+          "pct": 0.41
+        },
+        "6": {
+          "count": 3,
+          "pct": 0.21
+        }
+      },
+      "answer_type_agreement": {
+        "questions_with_single_annotation": 24,
+        "questions_all_annotators_same_type": 858,
+        "questions_annotators_differ_in_type": 569
+      },
+      "questions_per_paper": {
+        "min": 1,
+        "max": 10,
+        "mean": 3.488
+      },
+      "evidence": {
+        "evidence_items": 5744,
+        "figure_or_table_evidence (FLOAT SELECTED)": 459,
+        "paragraph_evidence_found_verbatim_in_full_text": 4855,
+        "paragraph_evidence_not_found_in_full_text": 430,
+        "answerable_annotations_without_evidence": 78,
+        "answerable_annotations": 3188
+      },
+      "missing_values": {
+        "paper_level": {
+          "title": {
+            "missing": 0,
+            "total": 416,
+            "missing_pct": 0.0
+          },
+          "abstract": {
+            "missing": 0,
+            "total": 416,
+            "missing_pct": 0.0
+          },
+          "full_text": {
+            "missing": 0,
+            "total": 416,
+            "missing_pct": 0.0
+          },
+          "figures_and_tables": {
+            "missing": 8,
+            "total": 416,
+            "missing_pct": 1.92
+          },
+          "questions": {
+            "missing": 0,
+            "total": 416,
+            "missing_pct": 0.0
+          }
+        },
+        "question_level": {
+          "question": {
+            "missing": 0,
+            "total": 1451,
+            "missing_pct": 0.0
+          },
+          "answers": {
+            "missing": 0,
+            "total": 1451,
+            "missing_pct": 0.0
+          },
+          "nlp_background": {
+            "missing": 413,
+            "total": 1451,
+            "missing_pct": 28.46
+          },
+          "topic_background": {
+            "missing": 435,
+            "total": 1451,
+            "missing_pct": 29.98
+          },
+          "paper_read": {
+            "missing": 435,
+            "total": 1451,
+            "missing_pct": 29.98
+          },
+          "search_query": {
+            "missing": 1045,
+            "total": 1451,
+            "missing_pct": 72.02
+          },
+          "question_writer": {
+            "missing": 0,
+            "total": 1451,
+            "missing_pct": 0.0
+          }
+        },
+        "answer_level": {
+          "annotation_id": {
+            "missing": 0,
+            "total": 3554,
+            "missing_pct": 0.0
+          },
+          "worker_id": {
+            "missing": 0,
+            "total": 3554,
+            "missing_pct": 0.0
+          },
+          "answer_type (no answer content)": {
+            "missing": 0,
+            "total": 3554,
+            "missing_pct": 0.0
+          },
+          "extractive_spans": {
+            "missing": 1737,
+            "total": 3554,
+            "missing_pct": 48.87
+          },
+          "free_form_answer": {
+            "missing": 2676,
+            "total": 3554,
+            "missing_pct": 75.3
+          },
+          "yes_no": {
+            "missing": 3061,
+            "total": 3554,
+            "missing_pct": 86.13
+          },
+          "evidence": {
+            "missing": 444,
+            "total": 3554,
+            "missing_pct": 12.49
+          },
+          "highlighted_evidence": {
+            "missing": 431,
+            "total": 3554,
+            "missing_pct": 12.13
+          }
+        }
+      }
+    }
+  },
+  "conversion": {
+    "papers_skipped": 0,
+    "questions_skipped": 0,
+    "data_quality_issue_counts": {
+      "answerable_without_evidence": 213,
+      "full_text_missing": 1,
+      "section_name_missing": 20
+    },
+    "unmapped_fields": []
+  }
+}

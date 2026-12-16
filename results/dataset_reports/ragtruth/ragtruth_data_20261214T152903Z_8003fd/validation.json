@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "raw_integrity_before": true,
+    "raw_integrity_after": true,
+    "every_raw_line_accounted_for": true,
+    "response_text_and_labels_verbatim": true,
+    "source_prompt_and_context_verbatim": true,
+    "all_spans_valid_against_response": true,
+    "offset_convention_identified": true,
+    "derived_label_consistent_with_annotation": true,
+    "official_readme_statistics_reproduced": true,
+    "each_source_in_exactly_one_split": true,
+    "paper_test_design_reproduced": true,
+    "no_cross_split_duplicate_source_content": true,
+    "deterministic_rerun": true
+  },
+  "passed": true,
+  "note": "A failed check is reported, never auto-fixed. 'all_spans_valid' and the official-statistics check describe the data; they are expected to pass for the pinned release."
+}

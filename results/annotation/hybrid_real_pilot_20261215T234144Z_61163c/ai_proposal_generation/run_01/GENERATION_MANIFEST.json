@@ -1,0 +1,35 @@
+{
+  "generator_version": "m7o-proposal-generation-v1",
+  "run_id": "hybrid_real_pilot_20261215T234144Z_61163c",
+  "prepared_at": "2026-12-16T16:47:58.972178+00:00",
+  "export_sha256": "528aa07b5c862d1542da1610b77de9e23bf6c72269ecaa8f55ed8c6c383ba32d",
+  "batch_manifest_sha256": "908b33c649fa69374d88ab8dd2095527f4aa02cc98f75179b0373fcfebef264e",
+  "instructions_version": "m7m-proposal-instructions-v1",
+  "blind_fields": [
+    "annotation_id",
+    "task_type",
+    "instruction_prompt",
+    "question",
+    "context_text",
+    "structured_data",
+    "response_text",
+    "response_sha256",
+    "guidelines_version"
+  ],
+  "n_items": 180,
+  "files": {
+    "inputs/batch_01_input.jsonl": "842af48361e0b7a8aa9c3b646a27ab95fe194eda510b5a9b18ef849c2465d2c7",
+    "inputs/batch_02_input.jsonl": "b4f0900e4db9b9938cc734277c02e4ef66ef63971c972b57ad21553bde580bdc",
+    "inputs/batch_03_input.jsonl": "be002508e2d0791165607037b84427a5ec7b2757d688ad2f2fb433d701c0d68d",
+    "inputs/batch_04_input.jsonl": "8e39940468612d64412368379931e3b1519b946c8c22d5a46e568cf7715d6f1c",
+    "inputs/batch_05_input.jsonl": "928fd53cacde7fc7d421f8900f346481e634337e35d555bf6ed56479f724424e",
+    "inputs/batch_06_input.jsonl": "75a7bea03413b6e29df6d7b5c47bde6aab52e340a6e522cc0984223043e80046",
+    "inputs/batch_07_input.jsonl": "16a39d15a7a8241563e2dac82c6c42abe5537d953b28013f5e2b081b28a3d26d",
+    "inputs/batch_08_input.jsonl": "e05c0f8df078bad225d3ad53ec94b102033665121ad37a380b278186854286ed",
+    "inputs/batch_09_input.jsonl": "efcab70602905a9c1adf91af0466002b8c6435041e6df47b77a2c05daaf7e20b",
+    "docs/ai_proposal_instructions.md": "c2daadbeff9fb9ee4cd37ce7b4f1a15db303d3e9738e0f17dbb8ad4f8165a465",
+    "docs/annotation_guidelines.md": "7d2740c09df35761ede431bb9cfb3d35d46340e6b92e46fe8f779543f0c2cc75",
+    "docs/ai_annotation_proposal_schema.json": "29963ba0868abeb68431465d8c4f1bcf23915a82bb4d07c85912e2a70138b582"
+  },
+  "reads": "verified export + stored batch_manifest.json + design docs only; never human annotation data"
+}
