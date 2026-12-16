@@ -1,0 +1,231 @@
+{
+  "analysis": "pilot-exploratory-v1",
+  "api_calls_made": 0,
+  "design": "design (fixed before looking at results):\n  A. Pilot, descriptive: for each operational feature, hallucinated vs not-hallucinated medians and\n     univariate ROC-AUC (Summary task; pooled task-stratified), bootstrap CI (2,000 reps, seed 42).\n  B. Pilot, exploratory detection on the Summary task (60 responses, 14 positives; QA has 2 and Data2txt 0\n     positives, so they are not modelled): quality-only, operational-only and hybrid logistic regression,\n     fixed hyper-parameters (L2, C=0.1, class_weight='balanced', standardisation fitted in-fold),\n     repeated stratified 5-fold cross-validation (20 repeats, seeds 0..19); out-of-fold AP and ROC-AUC\n     averaged over repeats; 95% bootstrap CI over responses (2,000 reps, seed 42) and paired differences.\n     Each source has one response, so response-level resampling = source-level resampling.\n  C. QASPER: Spearman correlation of operational signals with per-question Answer-F1 / Evidence-F1\n     (answered n=77), paper-level cluster bootstrap CI (2,000 reps, seed 42).\nLabels are read from the locked human records only to evaluate; they never enter a feature matrix\n(build_matrix rejects any extra key). AI proposals are not read.",
+  "descriptive": {
+    "Data2txt": {
+      "n": 60,
+      "positives": 0,
+      "features": {
+        "op_end_to_end_latency_ms": {
+          "median_hallucinated": null,
+          "median_not": 3353.8790205
+        },
+        "op_input_tokens": {
+          "median_hallucinated": null,
+          "median_not": 710.5
+        },
+        "op_output_tokens": {
+          "median_hallucinated": null,
+          "median_not": 218.0
+        },
+        "op_output_input_token_ratio": {
+          "median_hallucinated": null,
+          "median_not": 0.2985481979124355
+        },
+        "op_output_tokens_per_second": {
+          "median_hallucinated": null,
+          "median_not": 65.52215803233914
+        }
+      }
+    },
+    "QA": {
+      "n": 60,
+      "positives": 2,
+      "features": {
+        "op_end_to_end_latency_ms": {
+          "median_hallucinated": 1295.3668539999999,
+          "median_not": 1568.1716040000001
+        },
+        "op_input_tokens": {
+          "median_hallucinated": 511.5,
+          "median_not": 365.5
+        },
+        "op_output_tokens": {
+          "median_hallucinated": 61.5,
+          "median_not": 69.5
+        },
+        "op_output_input_token_ratio": {
+          "median_hallucinated": 0.11936379653745978,
+          "median_not": 0.1740083469643029
+        },
+        "op_output_tokens_per_second": {
+          "median_hallucinated": 47.11066405519583,
+          "median_not": 44.41357973600485
+        }
+      }
+    },
+    "Summary": {
+      "n": 60,
+      "positives": 14,
+      "features": {
+        "op_end_to_end_latency_ms": {
+          "median_hallucinated": 2281.875833,
+          "median_not": 2601.5939584999996,
+          "auc": 0.4782608695652174,
+          "ci": [
+            0.29856770833333335,
+            0.6662779106858053
+          ]
+        },
+        "op_input_tokens": {
+          "median_hallucinated": 530.0,
+          "median_not": 563.5,
+          "auc": 0.514751552795031,
+          "ci": [
+            0.33505839156314704,
+            0.6900420755304216
+          ]
+        },
+        "op_output_tokens": {
+          "median_hallucinated": 127.0,
+          "median_not": 138.0,
+          "auc": 0.5186335403726708,
+          "ci": [
+            0.3459981481481481,
+            0.6938956690630796
+          ]
+        },
+        "op_output_input_token_ratio": {
+          "median_hallucinated": 0.2198425070074136,
+          "median_not": 0.22328621259408848,
+          "auc": 0.4627329192546584,
+          "ci": [
+            0.2844444444444445,
+            0.6366668861680161
+          ]
+        },
+        "op_output_tokens_per_second": {
+          "median_hallucinated": 56.95773613946368,
+          "median_not": 52.99498962604137,
+          "auc": 0.5931677018633541,
+          "ci": [
+            0.42716474296574425,
+            0.7451923076923077
+          ]
+        }
+      }
+    }
+  },
+  "detection_summary_task": {
+    "task": "Summary",
+    "n": 60,
+    "positives": 14,
+    "prevalence": 0.23333333333333334,
+    "n_features": {
+      "quality_only": 32,
+      "operational_only": 8,
+      "hybrid": 40
+    },
+    "families": {
+      "quality_only": {
+        "ap_mean_over_repeats": 0.28181391121035776,
+        "ap_sd": 0.03514599723626928,
+        "auc_mean_over_repeats": 0.562111801242236,
+        "auc_sd": 0.047149771585990624,
+        "ap_of_mean_score": 0.29889316633387,
+        "ap_ci": [
+          0.16238241586667096,
+          0.5346433515679992
+        ]
+      },
+      "operational_only": {
+        "ap_mean_over_repeats": 0.19689386315838597,
+        "ap_sd": 0.023015359892363776,
+        "auc_mean_over_repeats": 0.3606366459627329,
+        "auc_sd": 0.06959029848161807,
+        "ap_of_mean_score": 0.17961165486147085,
+        "ap_ci": [
+          0.10634068148782416,
+          0.2989120607706609
+        ]
+      },
+      "hybrid": {
+        "ap_mean_over_repeats": 0.2652261176750522,
+        "ap_sd": 0.030771721972515313,
+        "auc_mean_over_repeats": 0.5302018633540373,
+        "auc_sd": 0.05373988950785249,
+        "ap_of_mean_score": 0.27006425118360966,
+        "ap_ci": [
+          0.15248574180710225,
+          0.4857523062343254
+        ]
+      }
+    },
+    "paired": {
+      "hybrid_minus_quality": {
+        "mean": -0.03152606369824917,
+        "ci": [
+          -0.10130088617378681,
+          0.018113624002841968
+        ]
+      },
+      "hybrid_minus_operational": {
+        "mean": 0.10562019234843564,
+        "ci": [
+          -0.007918642960486014,
+          0.2648570056298702
+        ]
+      },
+      "quality_minus_operational": {
+        "mean": 0.13714625604668482,
+        "ci": [
+          -0.002308191863805049,
+          0.32190465636125565
+        ]
+      }
+    }
+  },
+  "qasper_operational_quality": {
+    "latency_ms~answer_f1_answered": {
+      "rho": -0.2702196014904571,
+      "ci": [
+        -0.5610356375772169,
+        0.024429326655508187
+      ],
+      "n": 77
+    },
+    "latency_ms~evidence_f1_answered": {
+      "rho": -0.20444231325485607,
+      "ci": [
+        -0.5016806327347901,
+        0.07636938273635797
+      ],
+      "n": 77
+    },
+    "output_tokens~answer_f1_answered": {
+      "rho": -0.25149475713295977,
+      "ci": [
+        -0.570123513314491,
+        0.05779897492372006
+      ],
+      "n": 77
+    },
+    "output_tokens~evidence_f1_answered": {
+      "rho": -0.24197296339329516,
+      "ci": [
+        -0.5290269368716713,
+        0.03648792610252402
+      ],
+      "n": 77
+    },
+    "input_tokens~answer_f1_answered": {
+      "rho": -0.01797098135867566,
+      "ci": [
+        -0.2738037904155472,
+        0.18190209933842807
+      ],
+      "n": 77
+    },
+    "input_tokens~evidence_f1_answered": {
+      "rho": -0.1537986056390581,
+      "ci": [
+        -0.3918743675235194,
+        0.07054808954539418
+      ],
+      "n": 77
+    },
+    "output_tokens_median_not_answerable_claim": 74.5,
+    "output_tokens_median_answerable_claim": 148.0
+  }
+}

@@ -61,3 +61,24 @@ All entries below are **V** or **V-meta** (bibliographic data verified). Cite on
 - Unverified results (ScholarStack, SARA) are excluded from `references.bib`.
 - Metric families are never ranked together: answer token F1, evidence F1, retrieval F1, LLM-judge correctness, Hit@k and answerability F1.
 - Preprints are labelled as preprints in the text.
+
+## D. Second workbook (`QASPER_SummEval_RAGTruth_Literature_Review.xlsx`), checked 2026-12-16
+
+| Item | Status | Verified facts used in Chapter 2 |
+|---|---|---|
+| Zhong et al. 2022 (UniEval). EMNLP 2022, 2023–2038. doi:10.18653/v1/2022.emnlp-main.131 | V (abstract) | Boolean-QA evaluator; 23 % higher correlation on summarisation than the best earlier unified evaluators. The abstract does not name SummEval |
+| Jain et al. 2023 (in-context evaluation). Findings of ACL 2023, 8487–8495. doi:10.18653/v1/2023.findings-acl.537 | V (abstract) | Competitive with learned evaluators; SOTA on relevance and factual consistency. The workbook's correlation values are not used (tables not checked) |
+| Liu et al. 2023 (G-Eval). EMNLP 2023, 2511–2522. doi:10.18653/v1/2023.emnlp-main.153 | V | Spearman 0.514 on summarisation; possible bias towards LLM-generated text |
+| Braun et al. 2022. NAACL 2022, 2425–2435. doi:10.18653/v1/2022.naacl-main.173 | V | SummEval translated to 7 languages; limited reuse potential |
+| Casola et al. 2025. INLG 2025, 274–291 (no DOI on the Anthology page) | V | Reference-set variation destabilises metrics; ROUGE rankings change |
+| Zhu et al. 2024 (CoUDA). NAACL 2024, 967–978. doi:10.18653/v1/2024.naacl-long.55 | V (abstract) | 233M parameters; surpasses GPT-3.5/4-based coherence metrics |
+| Liu, Shi & Lipani 2024 (SummEQuAL). NLRSE @ACL 2024, 46–55 | V (abstract) | +19.7 % sample-level Pearson over QuestEval on SummEval consistency |
+| Winata et al. 2025 (MetaMetrics). ICLR 2025 | V | Calibrated combination of metrics against human preferences |
+| Itkin 2026. arXiv:2608.18115 (preprint) | V (abstract) | Text statistics + NLI + surprisal, 33 features per token; BiGRU AUC 0.840, about 11 points above LR; token-level |
+| Song et al. 2024 (RAG-HAT). EMNLP 2024 Industry, 1548–1558. doi:10.18653/v1/2024.emnlp-industry.113 | V | Detect, rewrite with GPT-4 Turbo, then DPO |
+| Multi-view attention features (2025, ResearchGate copy) | **UNVERIFIED** | Authors and venue unknown; excluded |
+| RL4HS study (2026, under review) | **UNVERIFIED** | Title not confirmed; values flagged in the workbook itself; excluded |
+| Verdha 2025 (master's thesis) | Not used | Not peer-reviewed; derivative German dataset |
+| TPA leaderboard entry (SOTA2) | **Excluded** | Third-party leaderboard; the primary source is not identified |
+
+The workbook's per-metric correlation values (UniEval 0.575 and others) were **not** used, because they were not checked against the papers' tables.
